@@ -85,3 +85,9 @@ def gridimg(img,out,step=20,z=1,box=None):
     for x in range(0,c.width,100): d.text((x+2,2),str(x+ox),fill=(255,0,0))
     for y in range(0,c.height,100): d.text((2,y+2),str(y+oy),fill=(255,0,0))
     c=c.resize((c.width*z,c.height*z),Image.LANCZOS); c.save(out)
+def rerase(im,cx,cy,w,h,ang,r=6):
+    """apaga o retângulo girado inteiro por inpaint (preenche com o fundo em volta)"""
+    a=np.array(im); m=np.zeros(a.shape[:2],np.uint8)
+    cv2.fillPoly(m,[np.array(rquad(cx,cy,w,h,ang),np.int32)],255)
+    bgr=cv2.cvtColor(np.ascontiguousarray(a[...,:3]),cv2.COLOR_RGB2BGR)
+    res=cv2.inpaint(bgr,m,r,cv2.INPAINT_TELEA); a[...,:3]=cv2.cvtColor(res,cv2.COLOR_BGR2RGB); im.paste(Image.fromarray(a))
