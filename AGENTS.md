@@ -20,3 +20,33 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## Regras permanentes de SEO e mídia (valem para qualquer mudança no site)
+
+**Portões obrigatórios antes de qualquer commit que toque páginas ou imagens:**
+`npm run build` e `node scripts/auditar-imagens.mjs`, os dois APROVADOS.
+O `node scripts/auditar-paginas.mjs` passa a ser portão quando entrar no `deploy.yml`. Até lá, nenhuma mudança pode aumentar o número de falhas dele.
+Não publique e não faça merge sem aprovação expressa da Viviane.
+
+**Imagens**
+- Abra e veja cada imagem antes de usar. Nada é dado como pronto sem o arquivo aberto.
+- Nome: `busca-o-que-mostra-aurora-premium.webp`, em minúsculas, sem acento, com hífens. A marca só no fim.
+- ALT de 90 a 150 caracteres, fiel ao que aparece. O segmento aparece uma vez. A marca no máximo uma vez e nunca no início. Arquivos diferentes nunca com o mesmo ALT.
+- Pureza de segmento: nada de outro segmento. Nomes fictícios oficiais: Salão Lírio, Barbearia Ferro & Navalha, Estética Pele Viva, Esmalteria Mãos de Seda, Studio Arco Sobrancelhas, Spa Água Clara, Odonto Sorriso Leve, Consultório Bem-te-vi, Clínica Veterinária Bicho Bom e Pet Shop Rabo Abanando. Sem marcas reais, sem CNPJ, CRM, CRO ou CRMV.
+- Fidelidade ao produto: o lembrete do WhatsApp só confirma presença (não existe reagendar nem remarcar) e sai 24 h e cerca de 3 h antes. Não existe app de iPhone enquanto `stores.mjs` mantiver a App Store desligada.
+- Depois de `node scripts/optimize-images.mjs` (srcset, width e height), aplique o XMP com exiftool: Creator, Rights, Credit, Description = ALT e DigitalSourceType (screenCapture para telas reais, compositeWithTrainedAlgorithmicMedia para arte feita com IA).
+- A primeira imagem da página leva `fetchpriority="high"` e não começa com opacidade 0. As outras levam `loading="lazy"` e `decoding="async"`.
+
+**Páginas**
+- Uma busca principal por página, presente no title, no H1, no 1º parágrafo e na meta description. Nenhuma outra página começa o title ou o H1 com ela.
+- Title de até 70 caracteres terminando em ` | Aurora Premium`. Meta description de 110 a 160 caracteres.
+- Canonical `https://aurorapremium.com/<endereço>/` (sem www, com barra no fim), igual ao og:url. `og:image` de 1200×630 com `og:image:alt`.
+- Registre a página em `src/data/lastmod.json` e `src/data/llms.mjs`. O sitemap (páginas e imagens) é gerado sozinho: não edite à mão.
+- JSON-LD: a mesma Organization pelo `@id`, BreadcrumbList, FAQPage com as perguntas visíveis no texto, e ImageObject gerado do body.html. Nunca use aggregateRating ou Review sem avaliação real exibida na página.
+- Nunca copie texto de outra página trocando o segmento: o verificador reprova texto mais de 30% igual.
+- Antes de mexer numa página que já tem resultado, registre a linha de base do Search Console, separando Web de Imagem.
+
+**Como aplicar (scripts da frente de imagens, 29/11/2026)**
+- ALTs: `scripts/alts.json` (um por arquivo) e `scripts/alts-gerais.json` (versão sem segmento para páginas gerais); aplicar com `python3 scripts/aplicar-alts.py`. ALT do compartilhamento em `scripts/og-alts.json`.
+- Sequência depois de imagem nova: `node scripts/optimize-images.mjs` → `python3 scripts/aplicar-xmp.py <exiftool>` → `node scripts/ld-imagens.mjs` (ImageObject no ld.json) → `npm run build` → `node scripts/auditar-imagens.mjs`.
+- Cópias com nomes antigos em `scripts/imagens-legadas.txt`: apagar em 01/03/2027. Retoques das artes em `scripts/artes/`.
