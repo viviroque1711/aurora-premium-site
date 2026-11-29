@@ -65,7 +65,11 @@ async function info(src) {
     if (!fs.existsSync(file)) { meta.set(src, null); return null; }
     const m = await sharp(file).metadata();
     const md5 = crypto.createHash('md5').update(fs.readFileSync(file)).digest('hex');
-    meta.set(src, { w: m.width, h: m.height, md5, xmp: !!m.xmp });
+    // dHash 8x8: impressão digital visual. Pega a mesma arte com só o texto trocado, que o md5 não pega.
+    const px = await sharp(file).flatten({ background: '#ffffff' }).grayscale().resize(9, 8, { fit: 'fill' }).raw().toBuffer();
+    let dh = 0n;
+    for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) dh = (dh << 1n) | (px[y * 9 + x] > px[y * 9 + x + 1] ? 1n : 0n);
+    meta.set(src, { w: m.width, h: m.height, md5, xmp: !!m.xmp, dh });
   }
   return meta.get(src);
 }
@@ -149,6 +153,28 @@ for (const [src, segs] of uso) {
   const s = [...segs].filter((x) => x !== 'generico');
   const fams = new Set(s.map(familia));
   if (fams.size > 1) add('FALHA', 'arte-usada-em-familias-diferentes', src, [...segs].join(', '));
+}
+// arte quase idêntica (mesmo desenho com o texto trocado) em segmentos diferentes
+// Até 8 bits diferentes em 64 = FALHA; de 9 a 12 = AVISO (abrir as duas e comparar a olho). Exceção só com aprovação da Viviane, um par por linha em
+// scripts/artes-parecidas-aprovadas.txt, no formato: /img/a.webp | /img/b.webp | motivo
+const LIM_DH = 12, LIM_FALHA = 8;
+const aprovadosTxt = path.join(root, 'scripts', 'artes-parecidas-aprovadas.txt');
+const aprovados = new Set((fs.existsSync(aprovadosTxt) ? fs.readFileSync(aprovadosTxt, 'utf8') : '').split('\n')
+  .map((l) => l.split('|').map((x) => x.trim())).filter((p) => p.length >= 2 && p[0] && p[1]).map((p) => [p[0], p[1]].sort().join(' ~ ')));
+const bits = (v) => { let c = 0; while (v) { c += Number(v & 1n); v >>= 1n; } return c; };
+const comDh = [...meta].filter(([src, i0]) => i0 && i0.dh !== undefined && uso.has(src));
+for (let i = 0; i < comDh.length; i++) for (let j = i + 1; j < comDh.length; j++) {
+  const [a, ia] = comDh[i], [b, ib] = comDh[j];
+  if (ia.md5 === ib.md5) continue; // já coberto pela regra de binário idêntico
+  const dist = bits(ia.dh ^ ib.dh);
+  if (dist > LIM_DH) continue;
+  const sa = [...uso.get(a)].filter((x) => x !== 'generico'), sb = [...uso.get(b)].filter((x) => x !== 'generico');
+  const mesmoSegmento = sa.length && sb.length && sa.some((x) => sb.includes(x));
+  const par = [a, b].sort().join(' ~ ');
+  if (aprovados.has(par)) continue;
+  if (!mesmoSegmento && dist > LIM_FALHA) add('AVISO', 'arte-parecida-em-segmentos-diferentes', par, `${dist}/64 bits de diferença (${sa.join(',') || 'geral'} × ${sb.join(',') || 'geral'}): abrir as duas e comparar`);
+  else if (!mesmoSegmento) add('FALHA', 'arte-quase-identica-em-segmentos-diferentes', par, `${dist}/64 bits de diferença (${sa.join(',') || 'geral'} × ${sb.join(',') || 'geral'}): refazer uma das artes ou registrar aprovação em scripts/artes-parecidas-aprovadas.txt`);
+  else if (dist <= 4) add('AVISO', 'arte-quase-identica-no-mesmo-segmento', par, `${dist}/64 bits de diferença`);
 }
 for (const [alt, srcs] of altGlobal) if (srcs.size > 1) add('FALHA', 'mesmo-alt-em-arquivos-diferentes', [...srcs].join(' | '), alt);
 
