@@ -1,0 +1,16 @@
+import sys; sys.path.insert(0,'.')
+from lib_rt import *
+N='sistema-para-pet-shop-site-com-agendamento-aurora-premium'
+PK=(236,40,170); BL=(40,40,200)
+im=abrir(N)
+rerase(im,504,194,64,40,0)
+rtext(im,475,183,'Pet Shop',F(700,8),BL,0)
+rtext(im,474,197,'Rabo',F(800,15),PK,0)
+rtext(im,474,211,'Abanando',F(800,14),PK,0,sx=0.85)
+rerase(im,1188,331,56,40,0)
+rtext(im,1163,318,'Pet Shop',F(700,6),BL,0)
+rtext(im,1162,330,'Rabo',F(800,11),PK,0)
+rtext(im,1162,342,'Abanando',F(800,10),PK,0,sx=0.85)
+ver(im,'p1',(440,160,600,230),3); ver(im,'p2',(1130,295,1230,355),4)
+s=Image.new('RGB',(480,450),'white'); s.paste(Image.open('v_p1.png'),(0,0)); s.paste(Image.open('v_p2.png'),(0,215)); s.save('zv.png')
+salvar(im,N,86)
