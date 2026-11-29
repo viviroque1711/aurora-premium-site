@@ -1,2 +1,14 @@
 # Pares de artes parecidas entre segmentos aprovados pela Viviane.
 # Formato: /img/a.webp | /img/b.webp | motivo. Só entra par com aprovação expressa dela.
+/img/sistema-para-clinica-medica-visao-geral-aurora-premium.webp | /img/sistema-para-clinica-odontologica-visao-geral-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-clinica-medica-confirmacao-whatsapp-aurora-premium.webp | /img/sistema-para-clinica-odontologica-confirmacao-whatsapp-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-clinica-medica-controle-financeiro-aurora-premium.webp | /img/sistema-para-clinica-odontologica-controle-financeiro-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-clinica-medica-pacientes-aurora-premium.webp | /img/sistema-para-clinica-odontologica-pacientes-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-clinica-medica-relatorios-ia-aurora-premium.webp | /img/sistema-para-clinica-odontologica-relatorios-ia-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-clinica-medica-site-com-agendamento-aurora-premium.webp | /img/sistema-para-clinica-odontologica-site-com-agendamento-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-designer-de-sobrancelhas-gestao-de-equipe-aurora-premium.webp | /img/sistema-para-esmalteria-gestao-de-equipe-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-designer-de-sobrancelhas-gestao-de-equipe-aurora-premium.webp | /img/sistema-para-salao-de-beleza-gestao-de-equipe-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-designer-de-sobrancelhas-gestao-de-clientes-aurora-premium.webp | /img/sistema-para-esmalteria-gestao-de-clientes-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/agenda-para-clinica-de-estetica-sistema-para-clinica-de-estetica-aurora-premium.webp | /img/agenda-para-spa-sistema-para-spa-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-clinica-de-estetica-lembrete-whatsapp-aurora-premium.webp | /img/sistema-para-spa-lembrete-whatsapp-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
+/img/sistema-para-rede-de-clinicas-veterinarias-varias-unidades-aurora-premium.webp | /img/sistema-para-rede-de-pet-shops-varias-unidades-aurora-premium.webp | aprovado pela Viviane em 29/11/2026: avatar reaproveitado, baixo impacto de SEO
