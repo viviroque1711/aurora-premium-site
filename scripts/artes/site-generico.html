@@ -1,0 +1,115 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;color:#1d1a5c;background:#fff}
+:root{--p:#3a1fe6;--pl:#efeaff;--ink:#1b1760}
+.ic{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#lap{width:1500px;height:1000px;padding:34px 56px;position:relative;overflow:hidden}
+.nav{display:flex;align-items:center;gap:30px}
+.brand{display:flex;align-items:center;gap:14px;margin-right:auto}
+.logo{width:72px;height:72px;border-radius:22px;background:var(--pl);display:grid;place-items:center;color:var(--p);font-size:42px}
+.bn{font-family:Gelasio,serif;font-weight:700;font-size:38px;color:var(--ink);letter-spacing:-.5px}
+.bs{font-size:14px;letter-spacing:4px;color:#5b55a0;font-weight:600}
+.nav a{font-size:20px;color:var(--ink);text-decoration:none}
+.cta{background:var(--p);color:#fff;border-radius:40px;padding:18px 34px;font-size:22px;font-weight:600;display:inline-flex;gap:12px;align-items:center}
+.hero{display:grid;grid-template-columns:1fr 600px;gap:40px;margin-top:60px}
+.eyb{font-size:16px;letter-spacing:5px;color:var(--p);font-weight:700}
+h1{font-family:Gelasio,serif;font-size:76px;line-height:1.02;color:var(--ink);margin:18px 0 20px;letter-spacing:-1px}
+.sub{font-size:26px;line-height:1.35;color:#3a3680}
+.btns{display:flex;gap:20px;margin-top:34px}
+.out{border:2px solid var(--p);color:var(--ink);border-radius:40px;padding:16px 32px;font-size:22px;font-weight:600}
+.card{background:linear-gradient(160deg,#f4f0ff,#e9e2ff);border-radius:34px;padding:30px 34px;box-shadow:0 20px 50px rgba(58,31,230,.12)}
+.ct{font-size:24px;font-weight:700;display:flex;align-items:center;gap:12px;color:var(--ink)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:18px 0 18px;text-align:center;font-size:18px}
+.cal b{font-weight:600;color:#7a74b8;font-size:15px}
+.cal span{padding:8px 0;border-radius:12px;color:#3a3680}
+.cal .s{background:var(--p);color:#fff;font-weight:700}
+.cal .o{color:#c2bde2}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.slots span{background:#fff;border:2px solid #d9d0ff;border-radius:16px;padding:12px 0;text-align:center;font-size:21px;font-weight:600;color:var(--ink)}
+.slots .x{background:transparent;color:#bdb7e0;border-style:dashed;text-decoration:line-through}
+.slots .y{background:var(--p);border-color:var(--p);color:#fff}
+.how{margin-top:64px}
+.how h2{font-family:Gelasio,serif;font-size:38px;color:var(--ink);display:flex;justify-content:space-between;align-items:baseline}
+.how h2 small{font-family:'DM Sans';font-size:22px;color:var(--p);font-weight:600}
+.row{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:20px}
+.it{background:#f7f5ff;border-radius:24px;padding:40px 18px 44px;text-align:center}
+.it .ic{font-size:60px;color:var(--p);stroke-width:1.8}
+.it h3{font-size:27px;margin:12px 0 6px;color:var(--ink)}
+.it p{font-size:21px;color:#4c4790;line-height:1.3}
+/* celular */
+#ph{width:430px;height:1020px;padding:24px 26px;background:#fff;position:relative;overflow:hidden}
+.sb{display:flex;justify-content:space-between;font-weight:700;font-size:20px;padding:4px 10px 0}
+.pb{display:flex;align-items:center;gap:12px;margin-top:40px}
+.pb .logo{width:56px;height:56px;font-size:32px;border-radius:16px}
+.pb .bn{font-size:26px}.pb .bs{font-size:10px;letter-spacing:2.5px}
+.menu{margin-left:auto;font-size:34px;color:var(--p)}
+#ph h1{font-size:52px;text-align:center;margin:40px 0 16px}
+#ph .sub{font-size:23px;text-align:center}
+#ph .cta{width:100%;justify-content:center;margin-top:34px;font-size:26px;padding:22px}
+.pt{display:flex;gap:10px;align-items:center;font-weight:700;font-size:24px;margin:34px 0 14px}
+.pt .ic{color:var(--p);font-size:30px}
+.ps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ps span{background:var(--pl);border-radius:18px;padding:18px 0;text-align:center;font-size:16px;color:#4c4790;line-height:1.25}
+.ps b{display:block;font-size:30px;color:var(--ink)}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.pg div{background:#f7f5ff;border-radius:20px;padding:24px 0;text-align:center;font-size:19px;color:#4c4790}
+.pg .ic{font-size:42px;color:var(--p);display:block;margin:0 auto 6px}
+.bar{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);width:150px;height:6px;border-radius:4px;background:#111}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M8.5 15.5l2 2 4-4"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3"/><circle cx="4.5" cy="12" r="1.3"/><circle cx="4.5" cy="18" r="1.3"/></symbol>
+ <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+ <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5.5 6.5-5.5s5.5 2 6.5 5.5"/><circle cx="17" cy="9" r="2.8"/><path d="M16.5 14.6c2.6.2 4.4 2 5 5"/></symbol>
+ <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+ <symbol id="chat" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z"/><path d="M8.5 12l2.2 2.2 4.5-4.5"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+<div id="lap">
+ <div class="nav">
+  <div class="brand"><div class="logo"><svg class="ic"><use href="#cal"/></svg></div><div><div class="bn">Agenda Online</div><div class="bs">AGENDAMENTO PELO LINK</div></div></div>
+  <a>Início</a><a>Serviços</a><a>Equipe</a><a>Horários</a><a>Contato</a>
+  <span class="cta">Agendar horário</span>
+ </div>
+ <div class="hero">
+  <div>
+   <div class="eyb">AGENDE SEM PRECISAR LIGAR</div>
+   <h1>Agende seu horário em poucos cliques</h1>
+   <p class="sub">Escolha o serviço, o profissional e um horário livre. O lembrete chega no seu WhatsApp.</p>
+   <div class="btns"><span class="cta">Agendar agora <svg class="ic"><use href="#arrow"/></svg></span><span class="out">Ver horários livres</span></div>
+  </div>
+  <div class="card">
+   <div class="ct"><svg class="ic" style="color:#3a1fe6;font-size:30px"><use href="#cal"/></svg> Escolha o dia e o horário</div>
+   <div class="cal"><b>dom</b><b>seg</b><b>ter</b><b>qua</b><b>qui</b><b>sex</b><b>sáb</b>
+    <span class="o">8</span><span class="o">9</span><span>10</span><span>11</span><span class="s">12</span><span>13</span><span>14</span>
+    <span class="o">15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span></div>
+   <div class="slots"><span>09:00</span><span class="x">10:30</span><span>11:00</span><span class="x">13:00</span><span class="y">14:30</span><span>15:00</span><span>16:00</span><span>17:30</span></div>
+  </div>
+ </div>
+ <div class="how"><h2>Como funciona <small>Ver serviços →</small></h2>
+  <div class="row">
+   <div class="it"><svg class="ic"><use href="#list"/></svg><h3>Serviço</h3><p>Escolha o que<br>você quer fazer</p></div>
+   <div class="it"><svg class="ic"><use href="#user"/></svg><h3>Profissional</h3><p>Com quem você<br>prefere</p></div>
+   <div class="it"><svg class="ic"><use href="#clock"/></svg><h3>Horário livre</h3><p>Só aparece o que<br>está disponível</p></div>
+   <div class="it"><svg class="ic"><use href="#chat"/></svg><h3>Lembrete</h3><p>Chega no WhatsApp<br>antes do horário</p></div>
+   <div class="it"><svg class="ic"><use href="#pin"/></svg><h3>Endereço</h3><p>Como chegar<br>e contato</p></div>
+  </div></div>
+</div>
+<div id="ph">
+ <div class="sb"><span>9:41</span><span>●●● ▮</span></div>
+ <div class="pb"><div class="logo"><svg class="ic"><use href="#cal"/></svg></div><div><div class="bn">Agenda Online</div><div class="bs">AGENDAMENTO PELO LINK</div></div><span class="menu">≡</span></div>
+ <h1>Agende seu horário</h1>
+ <p class="sub">Escolha o serviço, o profissional e um horário livre.</p>
+ <span class="cta">Agendar agora <svg class="ic"><use href="#arrow"/></svg></span>
+ <div class="pt"><svg class="ic"><use href="#cal"/></svg> Próximos horários livres</div>
+ <div class="ps"><span>Hoje<b>14:30</b></span><span>Hoje<b>16:00</b></span><span>Amanhã<b>09:00</b></span></div>
+ <div class="pg">
+  <div><svg class="ic"><use href="#list"/></svg>Serviços</div><div><svg class="ic"><use href="#users"/></svg>Equipe</div><div><svg class="ic"><use href="#clock"/></svg>Horários</div>
+  <div><svg class="ic"><use href="#chat"/></svg>Lembrete</div><div><svg class="ic"><use href="#phone"/></svg>Contato</div><div><svg class="ic"><use href="#pin"/></svg>Localização</div>
+ </div>
+ <div class="bar"></div>
+</div>
+</body></html>

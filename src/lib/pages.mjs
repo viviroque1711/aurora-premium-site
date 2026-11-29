@@ -33,3 +33,23 @@ export function pageParts(dir) {
 export function pageDirs() {
   return [...new Set(Object.keys(parts).map((f) => f.split('/').slice(-2, -1)[0]))];
 }
+
+const NAO_CONTEUDO = /^(aurora-premium-logo-onda|selo-google-play|og-)/;
+const decodeAttr = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+
+/** Imagens de conteúdo de uma página, na ordem em que aparecem no body.html (sem logotipo, selo e og-).
+ * Lidas sempre do body.html: o sitemap de imagens e o JSON-LD ImageObject nunca ficam desatualizados. */
+export function contentImages(dir) {
+  const body = pageParts(dir).body || '';
+  const seen = new Set();
+  const out = [];
+  for (const m of body.matchAll(/<img\b[^>]*>/g)) {
+    const a = Object.fromEntries([...m[0].matchAll(/([\w-]+)="([^"]*)"/g)].map((x) => [x[1], decodeAttr(x[2])]));
+    if (!a.src || !a.src.startsWith('/img/')) continue;
+    const name = a.src.split('/').pop();
+    if (NAO_CONTEUDO.test(name) || seen.has(a.src)) continue;
+    seen.add(a.src);
+    out.push({ src: a.src, alt: (a.alt || '').trim(), width: +a.width || undefined, height: +a.height || undefined });
+  }
+  return out;
+}

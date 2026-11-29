@@ -149,6 +149,32 @@
           }
         }
       ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/sobre/#webpage",
+      "url": "https://aurorapremium.com/sobre/",
+      "name": "Sobre o Aurora Premium e a Fundadora Viviane Roque",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/sistema-de-agendamento-online-visao-geral-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/sistema-de-agendamento-online-visao-geral-aurora-premium.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Sistema de agendamento online e gestão com visão geral, agenda da equipe, fluxo de caixa, estoque e página de agendamento no notebook e no celular",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
     }
   ]
 }

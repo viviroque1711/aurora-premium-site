@@ -58,6 +58,14 @@ for (const d of fs.readdirSync(pagesDir)) {
     if (src && !/-\d+w\.[a-z]+$/.test(src) && fs.existsSync(path.join(pub, src))) {
       const { w, h } = await dims(src);
       if (!/\swidth="/.test(tag)) tag = tag.replace(/\ssrc=/, ` width="${w}" height="${h}" src=`);
+      // srcset que já existe: recria as variantes que faltarem (ex.: depois de refazer a arte e apagar as antigas)
+      const set = (tag.match(/\ssrcset="([^"]+)"/) || [])[1];
+      if (set) {
+        for (const part of set.split(',')) {
+          const m2 = part.trim().split(/\s+/)[0].match(/-(\d+)w\.[a-z]+$/);
+          if (m2 && !fs.existsSync(path.join(pub, part.trim().split(/\s+/)[0]))) { await variant(src, +m2[1]); variants++; }
+        }
+      }
       if (!/\ssrcset="/.test(tag)) {
         const list = WIDTHS.filter((x) => x < w - 40);
         if (list.length) {

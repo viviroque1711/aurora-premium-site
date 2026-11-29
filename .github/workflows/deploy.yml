@@ -29,6 +29,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Auditoria das imagens
+        run: node scripts/auditar-imagens.mjs
       - run: npm run build
       - name: Checa que os robôs de busca e de IA entram em todo o site (só em produção)
         if: env.SITE_ENV == 'production'
