@@ -53,7 +53,7 @@
       "operatingSystem": "Web, Android",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/sistema-para-esmalteria/",
-      "dateModified": "2026-10-13",
+      "dateModified": "2026-11-30",
       "description": "Sistema para esmalteria e nail designer com agenda por manicure, agendamento online, lembrete pelo WhatsApp, pacote de manutenção, ficha de anamnese, comissão, caixa, estoque de esmaltes e relatórios com IA. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#software"
@@ -172,7 +172,7 @@
           "name": "Tem aplicativo para manicure?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. O Aurora Premium funciona no navegador do celular, sem instalar nada: cada manicure vê a própria agenda, os próximos horários e quanto tem de comissão a receber. Na recepção, o mesmo sistema funciona como programa no computador."
+            "text": "Sim. O Aurora Premium tem aplicativo para Android no Google Play e também funciona no navegador do celular, sem instalar nada: cada manicure vê a própria agenda, os próximos horários e quanto tem de comissão a receber. Na recepção, o mesmo sistema funciona como programa no computador."
           }
         },
         {
@@ -221,6 +221,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Sim. O site da esmalteria tem agendamento online 24 horas, com link para cada manicure e QR code para o balcão. A cliente escolhe o serviço, a profissional e o horário, e só aparecem horários livres de verdade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como organizar a agenda da esmalteria no fim de ano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Troque a lista de horários mandada pelo WhatsApp por um link de agendamento, cadastre o tempo real de cada serviço e deixe o lembrete avisar a cliente. No Aurora Premium, a cliente escolhe o serviço, a manicure e um horário livre pelo link da esmalteria; mão, pé, gel e alongamento têm duração própria, com intervalo para limpar a mesa; e o lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, incluído em todos os planos. Quem tem pacote de manutenção do gel já sai com a próxima manutenção na agenda, contada da última visita."
           }
         },
         {
