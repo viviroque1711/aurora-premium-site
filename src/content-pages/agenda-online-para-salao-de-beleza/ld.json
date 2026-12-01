@@ -1,0 +1,222 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aurorapremium.com/#org",
+      "name": "Aurora Premium",
+      "alternateName": [
+        "Aurora Premium sistema de agendamento",
+        "Aurora Premium Agendamento CRM"
+      ],
+      "url": "https://aurorapremium.com/",
+      "logo": "https://aurorapremium.com/android-chrome-512x512.png",
+      "email": "contato@aurorapremium.com",
+      "telephone": "+55-11-97396-7161",
+      "foundingDate": "2025",
+      "description": "Sistema de agendamento online e gestão para negócios de serviço: salões de beleza, barbearias, clínicas, spas, pet shops e estúdios.",
+      "founder": {
+        "@id": "https://viviroque.com.br/#viviane-roque"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://roquebusinessevolution.com/#org",
+        "name": "Roque Business Evolution",
+        "url": "https://roquebusinessevolution.com/",
+        "legalName": "Roque Business Evolution Serviços Ltda.",
+        "taxID": "47.308.584/0001-20",
+        "founder": {
+          "@id": "https://viviroque.com.br/#viviane-roque"
+        },
+        "sameAs": [
+          "https://www.instagram.com/roquebusinessevolution/",
+          "https://www.youtube.com/@roquebusinessevolution"
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55-11-97396-7161",
+        "email": "contato@aurorapremium.com",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/aurorapremium.oficial/",
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Aurora Premium: agenda online para salão de beleza",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Agenda online para salão de beleza",
+      "description": "Agenda online para salão de beleza com link de agendamento do salão e de cada profissional, coluna por profissional com escala e folgas, recorrência, pacotes de sessões e lembrete pelo WhatsApp com botão de confirmar presença.",
+      "operatingSystem": "Web, Android",
+      "inLanguage": "pt-BR",
+      "url": "https://aurorapremium.com/agenda-online-para-salao-de-beleza/",
+      "dateModified": "2026-11-30",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "BRL",
+        "lowPrice": "39.90",
+        "url": "https://aurorapremium.com/planos/"
+      },
+      "featureList": [
+        "Link de agendamento do salão e de cada profissional",
+        "Coluna por profissional com escala, intervalos e folgas",
+        "Horários que respeitam a duração de cada serviço",
+        "Lembrete pelo WhatsApp 24 horas e cerca de 3 horas antes",
+        "Recorrência e pacotes de sessões",
+        "Sincronização com o Google Agenda"
+      ],
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/agenda-online-para-salao-de-beleza-sistema-para-salao-de-beleza-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/agenda-online-para-salao-de-beleza-sistema-para-salao-de-beleza-aurora-premium.webp",
+          "width": 1300,
+          "height": 867,
+          "caption": "Agenda online para salão de beleza com os atendimentos do dia por profissional no notebook e os próximos horários no celular",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-site-com-agendamento-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-site-com-agendamento-aurora-premium.webp",
+          "width": 1300,
+          "height": 867,
+          "caption": "Site para salão de beleza com botão Agendar agora e vitrine de serviços no notebook e no celular",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-gestao-de-equipe-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-gestao-de-equipe-aurora-premium.webp",
+          "width": 990,
+          "height": 1100,
+          "caption": "Gestão de equipe para salão de beleza com lista de profissionais, desempenho individual, escala semanal de folgas, metas e treinamentos",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://aurorapremium.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistema para salão de beleza",
+          "item": "https://aurorapremium.com/sistema-para-salao-de-beleza/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agenda online",
+          "item": "https://aurorapremium.com/agenda-online-para-salao-de-beleza/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "A cliente precisa baixar algum aplicativo para marcar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A cliente abre o link do salão no navegador do celular, escolhe serviço, profissional e horário e pronto. Só a equipe do salão usa o aplicativo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso ter um link para cada profissional?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Além do link do salão, cada profissional tem o próprio link, bom para quem divulga o trabalho no Instagram pessoal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como a agenda evita dois horários iguais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O link mostra só os horários livres de cada profissional, e na grade da recepção o sistema não deixa marcar em cima de outro atendimento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quando o lembrete pelo WhatsApp é enviado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O lembrete sai 24 horas e cerca de 3 horas antes do horário, com o botão para confirmar a presença. Ele vem incluído em todos os planos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para bloquear a agenda no dia de folga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A escala de cada profissional define os dias, os horários e os intervalos de trabalho, e o link de agendamento respeita essa escala."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto custa a agenda online para salão de beleza?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A agenda vem em todos os planos do Aurora Premium, que começam em R$ 39,90 por mês, com 14 dias de teste grátis e sem cartão de crédito."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/agenda-online-para-salao-de-beleza/#webpage",
+      "url": "https://aurorapremium.com/agenda-online-para-salao-de-beleza/",
+      "name": "Agenda Online para Salão de Beleza pelo Link | Aurora Premium",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/agenda-online-para-salao-de-beleza-sistema-para-salao-de-beleza-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/agenda-online-para-salao-de-beleza-sistema-para-salao-de-beleza-aurora-premium.webp",
+        "width": 1300,
+        "height": 867,
+        "caption": "Agenda online para salão de beleza com os atendimentos do dia por profissional no notebook e os próximos horários no celular",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
+    }
+  ]
+}

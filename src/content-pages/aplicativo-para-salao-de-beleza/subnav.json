@@ -1,0 +1,26 @@
+[
+ {
+  "href": "#dona",
+  "label": "Para a dona"
+ },
+ {
+  "href": "#profissional",
+  "label": "Para a equipe"
+ },
+ {
+  "href": "#cliente",
+  "label": "Para a cliente"
+ },
+ {
+  "href": "#instalar",
+  "label": "Como instalar"
+ },
+ {
+  "href": "#dados",
+  "label": "Segurança"
+ },
+ {
+  "href": "#faq",
+  "label": "Dúvidas"
+ }
+]
