@@ -1,0 +1,223 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aurorapremium.com/#org",
+      "name": "Aurora Premium",
+      "alternateName": [
+        "Aurora Premium sistema de agendamento",
+        "Aurora Premium Agendamento CRM"
+      ],
+      "url": "https://aurorapremium.com/",
+      "logo": "https://aurorapremium.com/android-chrome-512x512.png",
+      "email": "contato@aurorapremium.com",
+      "telephone": "+55-11-97396-7161",
+      "foundingDate": "2025",
+      "description": "Sistema de agendamento online e gestão para negócios de serviço: salões de beleza, barbearias, clínicas, spas, pet shops e estúdios.",
+      "founder": {
+        "@id": "https://viviroque.com.br/#viviane-roque"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
+        "name": "Roque Business Evolution",
+        "url": "https://roquebusinessevolution.com/",
+        "legalName": "Roque Business Evolution Serviços Ltda.",
+        "taxID": "47.308.584/0001-20",
+        "founder": {
+          "@id": "https://viviroque.com.br/#viviane-roque"
+        },
+        "sameAs": [
+          "https://www.instagram.com/roquebusinessevolution/",
+          "https://www.youtube.com/@roquebusinessevolution"
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55-11-97396-7161",
+        "email": "contato@aurorapremium.com",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/aurorapremium.oficial/",
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Aurora Premium",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Agenda para banho e tosa",
+      "description": "Agenda para banho e tosa com agendamento online pelo link do pet shop, coluna por banhista e tosador, hotelzinho, day care e táxi dog na mesma agenda, pacotes de banho com saldo e lembrete pelo WhatsApp para o tutor.",
+      "operatingSystem": "Web, Android",
+      "inLanguage": "pt-BR",
+      "url": "https://aurorapremium.com/agenda-para-banho-e-tosa/",
+      "dateModified": "2026-11-30",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "BRL",
+        "lowPrice": "39.90",
+        "url": "https://aurorapremium.com/planos/"
+      },
+      "featureList": [
+        "Agendamento online pelo link do pet shop",
+        "Coluna por banhista e tosador",
+        "Hotelzinho, day care e táxi dog na mesma agenda",
+        "Pacotes de banho com saldo de sessões",
+        "Banho recorrente",
+        "Lembrete pelo WhatsApp para o tutor"
+      ],
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/agenda-para-banho-e-tosa-sistema-para-pet-shop-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/agenda-para-banho-e-tosa-sistema-para-pet-shop-aurora-premium.webp",
+          "width": 1400,
+          "height": 933,
+          "caption": "Agenda para banho e tosa com horários da semana por profissional, próximos agendamentos, serviços mais agendados e status no notebook",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/sistema-para-pet-shop-site-com-agendamento-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/sistema-para-pet-shop-site-com-agendamento-aurora-premium.webp",
+          "width": 1300,
+          "height": 867,
+          "caption": "Site com agendamento online para pet shop com banho, tosa, táxi dog, day care e hotel pet no notebook e no celular",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/sistema-para-pet-shop-cadastro-de-clientes-e-pets-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/sistema-para-pet-shop-cadastro-de-clientes-e-pets-aurora-premium.webp",
+          "width": 1062,
+          "height": 1400,
+          "caption": "Cadastro de clientes e pets com funil de clientes, retenção, programa de fidelidade e ficha de cada pet no notebook e no celular",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://aurorapremium.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistema para pet shop",
+          "item": "https://aurorapremium.com/sistema-para-pet-shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agenda de banho e tosa",
+          "item": "https://aurorapremium.com/agenda-para-banho-e-tosa/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O tutor precisa de aplicativo para marcar o banho?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O tutor abre o link do pet shop no navegador do celular e escolhe o serviço, o profissional e o horário."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para colocar day care e táxi dog na agenda de banho e tosa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Hotelzinho, day care e táxi dog são cadastrados como serviços, com duração e preço, e entram na mesma agenda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o pacote de banhos na agenda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O pacote guarda o saldo de sessões do pet, e falta ou cancelamento não desconta sessão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O tempo do banho muda pelo porte do pet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Você cadastra cada serviço com a duração que ele leva, por exemplo banho de porte pequeno e de porte grande, e a agenda reserva esse tempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quando o tutor recebe o lembrete do banho?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, com o botão para confirmar a presença."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A agenda para banho e tosa tem teste grátis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. São 14 dias grátis, sem cartão de crédito."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/agenda-para-banho-e-tosa/#webpage",
+      "url": "https://aurorapremium.com/agenda-para-banho-e-tosa/",
+      "name": "Agenda para Banho e Tosa e Pet Shop Online | Aurora Premium",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/agenda-para-banho-e-tosa-sistema-para-pet-shop-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/agenda-para-banho-e-tosa-sistema-para-pet-shop-aurora-premium.webp",
+        "width": 1400,
+        "height": 933,
+        "caption": "Agenda para banho e tosa com horários da semana por profissional, próximos agendamentos, serviços mais agendados e status no notebook",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
+    }
+  ]
+}

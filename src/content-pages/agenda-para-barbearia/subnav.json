@@ -1,0 +1,26 @@
+[
+ {
+  "href": "#agendamento-online",
+  "label": "Agendamento online"
+ },
+ {
+  "href": "#colunas",
+  "label": "Cada barbeiro"
+ },
+ {
+  "href": "#lembrete",
+  "label": "Lembrete"
+ },
+ {
+  "href": "#retorno",
+  "label": "Cliente que sumiu"
+ },
+ {
+  "href": "#sabado",
+  "label": "Sábado cheio"
+ },
+ {
+  "href": "#faq",
+  "label": "Dúvidas"
+ }
+]

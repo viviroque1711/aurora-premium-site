@@ -1,0 +1,223 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aurorapremium.com/#org",
+      "name": "Aurora Premium",
+      "alternateName": [
+        "Aurora Premium sistema de agendamento",
+        "Aurora Premium Agendamento CRM"
+      ],
+      "url": "https://aurorapremium.com/",
+      "logo": "https://aurorapremium.com/android-chrome-512x512.png",
+      "email": "contato@aurorapremium.com",
+      "telephone": "+55-11-97396-7161",
+      "foundingDate": "2025",
+      "description": "Sistema de agendamento online e gestão para negócios de serviço: salões de beleza, barbearias, clínicas, spas, pet shops e estúdios.",
+      "founder": {
+        "@id": "https://viviroque.com.br/#viviane-roque"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
+        "name": "Roque Business Evolution",
+        "url": "https://roquebusinessevolution.com/",
+        "legalName": "Roque Business Evolution Serviços Ltda.",
+        "taxID": "47.308.584/0001-20",
+        "founder": {
+          "@id": "https://viviroque.com.br/#viviane-roque"
+        },
+        "sameAs": [
+          "https://www.instagram.com/roquebusinessevolution/",
+          "https://www.youtube.com/@roquebusinessevolution"
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55-11-97396-7161",
+        "email": "contato@aurorapremium.com",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/aurorapremium.oficial/",
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Aurora Premium",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Agenda para barbearia",
+      "description": "Agenda para barbearia com agendamento online pelo link da barbearia e de cada barbeiro, uma coluna por barbeiro, encaixe, recorrência, lembrete pelo WhatsApp com botão de confirmar presença e lista de clientes sem retorno.",
+      "operatingSystem": "Web, Android",
+      "inLanguage": "pt-BR",
+      "url": "https://aurorapremium.com/agenda-para-barbearia/",
+      "dateModified": "2026-11-30",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "BRL",
+        "lowPrice": "39.90",
+        "url": "https://aurorapremium.com/planos/"
+      },
+      "featureList": [
+        "Link de agendamento da barbearia e de cada barbeiro",
+        "Uma coluna por barbeiro, por dia, semana ou mês",
+        "Encaixe sem sobrepor atendimentos",
+        "Horário recorrente para o cliente fiel",
+        "Lembrete pelo WhatsApp 24 horas e cerca de 3 horas antes",
+        "Clientes sem retorno há 30 e 60 dias"
+      ],
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/agenda-para-barbearia-agenda-por-barbeiro-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/agenda-para-barbearia-agenda-por-barbeiro-aurora-premium.webp",
+          "width": 1055,
+          "height": 622,
+          "caption": "Agenda para barbearia com uma coluna por barbeiro e os horários de corte, barba, degradê e pigmentação de barba do dia",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/agenda-para-barbearia-escolha-de-horario-pelo-link-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/agenda-para-barbearia-escolha-de-horario-pelo-link-aurora-premium.webp",
+          "width": 357,
+          "height": 634,
+          "caption": "Tela em que o cliente da barbearia escolhe a data no calendário e um dos horários disponíveis para marcar pelo link",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/agenda-para-barbearia-clientes-sem-retorno-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/agenda-para-barbearia-clientes-sem-retorno-aurora-premium.webp",
+          "width": 1335,
+          "height": 686,
+          "caption": "Clientes da barbearia sem retorno, com último atendimento, dias sem voltar, barbeiro responsável e aviso de 30 ou 60 dias",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://aurorapremium.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistema para barbearia",
+          "item": "https://aurorapremium.com/sistema-para-barbearia/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agenda",
+          "item": "https://aurorapremium.com/agenda-para-barbearia/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O cliente precisa baixar aplicativo para marcar o corte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Ele abre o link da barbearia no navegador do celular e escolhe serviço, barbeiro e horário. O aplicativo é só para a equipe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cada barbeiro pode ter o próprio link de agendamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Além do link da barbearia, cada barbeiro tem um link próprio, útil para quem divulga o trabalho no Instagram pessoal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para encaixar o cliente que chegou sem horário?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Na grade do dia você vê quem está livre e cria o atendimento com um clique no espaço vazio da coluna do barbeiro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o agendamento recorrente na barbearia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para o cliente que corta sempre no mesmo intervalo, você marca o horário como recorrente e ele já fica reservado nas próximas semanas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O lembrete do horário pelo WhatsApp é cobrado à parte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O lembrete com o botão de confirmar presença vem em todos os planos e sai 24 horas e cerca de 3 horas antes do horário."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso testar a agenda antes de assinar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. São 14 dias grátis, sem cartão de crédito, com os seus barbeiros e serviços de verdade."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/agenda-para-barbearia/#webpage",
+      "url": "https://aurorapremium.com/agenda-para-barbearia/",
+      "name": "Agenda para Barbearia com Agendamento Online | Aurora Premium",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/agenda-para-barbearia-agenda-por-barbeiro-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/agenda-para-barbearia-agenda-por-barbeiro-aurora-premium.webp",
+        "width": 1055,
+        "height": 622,
+        "caption": "Agenda para barbearia com uma coluna por barbeiro e os horários de corte, barba, degradê e pigmentação de barba do dia",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
+    }
+  ]
+}

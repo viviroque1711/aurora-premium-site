@@ -1,0 +1,223 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aurorapremium.com/#org",
+      "name": "Aurora Premium",
+      "alternateName": [
+        "Aurora Premium sistema de agendamento",
+        "Aurora Premium Agendamento CRM"
+      ],
+      "url": "https://aurorapremium.com/",
+      "logo": "https://aurorapremium.com/android-chrome-512x512.png",
+      "email": "contato@aurorapremium.com",
+      "telephone": "+55-11-97396-7161",
+      "foundingDate": "2025",
+      "description": "Sistema de agendamento online e gestão para negócios de serviço: salões de beleza, barbearias, clínicas, spas, pet shops e estúdios.",
+      "founder": {
+        "@id": "https://viviroque.com.br/#viviane-roque"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
+        "name": "Roque Business Evolution",
+        "url": "https://roquebusinessevolution.com/",
+        "legalName": "Roque Business Evolution Serviços Ltda.",
+        "taxID": "47.308.584/0001-20",
+        "founder": {
+          "@id": "https://viviroque.com.br/#viviane-roque"
+        },
+        "sameAs": [
+          "https://www.instagram.com/roquebusinessevolution/",
+          "https://www.youtube.com/@roquebusinessevolution"
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55-11-97396-7161",
+        "email": "contato@aurorapremium.com",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/aurorapremium.oficial/",
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Aurora Premium",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Aplicativo para manicure",
+      "description": "Aplicativo Android para manicure autônoma e esmalteria: agenda do dia, ficha das clientes, comissão e caixa no celular, com permissões por perfil e aviso de agendamento novo.",
+      "operatingSystem": "Android",
+      "inLanguage": "pt-BR",
+      "url": "https://aurorapremium.com/aplicativo-para-manicure/",
+      "dateModified": "2026-11-30",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "BRL",
+        "lowPrice": "39.90",
+        "url": "https://aurorapremium.com/planos/"
+      },
+      "featureList": [
+        "Agenda da manicure no celular",
+        "Ficha e histórico das clientes",
+        "Caixa do dia",
+        "Comissão de cada manicure",
+        "Permissões por perfil",
+        "Aviso de agendamento novo no Android"
+      ],
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/aplicativo-para-manicure-agenda-do-dia-no-celular-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/aplicativo-para-manicure-agenda-do-dia-no-celular-aurora-premium.webp",
+          "width": 952,
+          "height": 1061,
+          "caption": "Agenda do dia no aplicativo para manicure, com as colunas de Carol e Bia e horários de esmaltação em gel e manutenção do gel",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/aplicativo-para-manicure-clientes-no-celular-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/aplicativo-para-manicure-clientes-no-celular-aurora-premium.webp",
+          "width": 952,
+          "height": 1860,
+          "caption": "Resumo das clientes da esmalteria no aplicativo para manicure, com total de clientes, ativas, leads e quem está há 30 dias sem atendimento",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/aplicativo-para-manicure-caixa-no-celular-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/aplicativo-para-manicure-caixa-no-celular-aurora-premium.webp",
+          "width": 952,
+          "height": 1860,
+          "caption": "Recebimentos do mês no aplicativo para manicure, por forma de pagamento, com vendas de pé e mão e alongamento em gel no celular",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://aurorapremium.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistema para esmalteria",
+          "item": "https://aurorapremium.com/sistema-para-esmalteria/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Aplicativo para manicure",
+          "item": "https://aurorapremium.com/aplicativo-para-manicure/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O aplicativo para manicure é grátis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ele vem incluído em todos os planos do Aurora Premium, que começam em R$ 39,90 por mês, e dá para testar 14 dias grátis, sem cartão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tem o aplicativo para manicure no iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ainda não. O aplicativo é para Android, no Google Play, e a versão para iPhone ainda não está disponível na App Store."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A manicure da equipe vê o faturamento da esmalteria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Só se você permitir. As permissões são por perfil, e cada manicure vê o que for liberado para ela."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A cliente precisa baixar o aplicativo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O aplicativo é da manicure e da esmalteria; a cliente marca pelo link e recebe o lembrete no WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para usar o aplicativo sem a internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Aurora Premium precisa de internet para mostrar a agenda atualizada, porque o celular e o computador usam os mesmos dados ao mesmo tempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os dados do aplicativo e do computador são os mesmos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. É a mesma conta: o que a recepção marca aparece no celular, e o que a manicure conclui entra no caixa e na comissão."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/aplicativo-para-manicure/#webpage",
+      "url": "https://aurorapremium.com/aplicativo-para-manicure/",
+      "name": "Aplicativo para Manicure: Agenda e Clientes | Aurora Premium",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/aplicativo-para-manicure-agenda-do-dia-no-celular-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/aplicativo-para-manicure-agenda-do-dia-no-celular-aurora-premium.webp",
+        "width": 952,
+        "height": 1061,
+        "caption": "Agenda do dia no aplicativo para manicure, com as colunas de Carol e Bia e horários de esmaltação em gel e manutenção do gel",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
+    }
+  ]
+}
