@@ -173,7 +173,7 @@
           "name": "Tem aplicativo para manicure?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. O Aurora Premium funciona no navegador do celular, sem instalar nada: cada manicure vê a própria agenda, os próximos horários e quanto tem de comissão a receber. Na recepção, o mesmo sistema funciona como programa no computador."
+            "text": "Sim. O Aurora Premium tem aplicativo para Android no Google Play, e cada manicure vê a própria agenda, os próximos horários e a comissão a receber. A versão para iPhone ainda não está disponível na App Store; quem preferir usa o mesmo sistema pelo navegador. Veja o aplicativo para manicure."
           }
         },
         {
@@ -213,7 +213,7 @@
           "name": "O lembrete pelo WhatsApp está incluso?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. O lembrete e a confirmação de horário pelo WhatsApp estão incluídos em todos os planos, junto com o e-mail e as notificações no sistema. A conversa com o cliente pelo WhatsApp, para atendimento, é um complemento à parte, feito pela EngageBot, parceira do Aurora Premium. Veja como funciona o lembrete (https://aurorapremium.com/lembrete-de-agendamento-whatsapp/)."
+            "text": "Está, em todos os planos. A esmalteria manda a confirmação e o lembrete do horário sem pagar pacote de mensagens, e também pode avisar por e-mail e notificação. Para conversar com a cliente pelo WhatsApp, o atendimento é um complemento à parte, feito pela EngageBot, parceira do Aurora Premium. Veja como funciona o lembrete."
           }
         },
         {
@@ -237,7 +237,7 @@
           "name": "O Aurora Premium emite nota fiscal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Não. O Aurora Premium estima o imposto de cada serviço e produto nos relatórios, e a emissão continua no sistema da prefeitura ou do seu contador."
+            "text": "Não emite. Os relatórios da esmalteria mostram uma estimativa do imposto por serviço e por produto vendido, e a nota continua saindo pelo sistema da prefeitura ou pelo seu contador."
           }
         },
         {
@@ -254,7 +254,7 @@
       "@type": "WebPage",
       "@id": "https://aurorapremium.com/sistema-para-esmalteria/#webpage",
       "url": "https://aurorapremium.com/sistema-para-esmalteria/",
-      "name": "Sistema para Esmalteria e Agenda para Manicure | Aurora Premium",
+      "name": "Sistema para Esmalteria e Manicure com Comissão | Aurora Premium",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#website"

@@ -1,0 +1,26 @@
+[
+ {
+  "href": "#agendamento-online",
+  "label": "Agendamento online"
+ },
+ {
+  "href": "#por-veterinario",
+  "label": "Por veterinário"
+ },
+ {
+  "href": "#vacinas",
+  "label": "Vacinas"
+ },
+ {
+  "href": "#lembrete",
+  "label": "Lembrete ao tutor"
+ },
+ {
+  "href": "#plantao",
+  "label": "Rotina da clínica"
+ },
+ {
+  "href": "#faq",
+  "label": "Dúvidas"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "href": "#agendamento-online",
+  "label": "Agendamento online"
+ },
+ {
+  "href": "#equipe",
+  "label": "Banhistas e tosadores"
+ },
+ {
+  "href": "#lembrete",
+  "label": "Lembrete"
+ },
+ {
+  "href": "#retorno",
+  "label": "Retorno do pet"
+ },
+ {
+  "href": "#sabado",
+  "label": "Sábado cheio"
+ },
+ {
+  "href": "#faq",
+  "label": "Dúvidas"
+ }
+]

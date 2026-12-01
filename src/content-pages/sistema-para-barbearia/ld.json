@@ -197,7 +197,7 @@
           "name": "Existe aplicativo para barbearia no celular?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. O Aurora Premium funciona no navegador do celular como um aplicativo para barbearia, sem instalar nada: o dono acompanha agenda e caixa, e cada barbeiro vê a própria agenda e a comissão."
+            "text": "Sim. O Aurora Premium tem aplicativo para Android no Google Play: o dono acompanha agenda e caixa, e cada barbeiro vê a própria agenda e a comissão. A versão para iPhone ainda não está disponível na App Store, e quem preferir usa o mesmo sistema pelo navegador. Veja o aplicativo para barbearia."
           }
         },
         {
@@ -254,7 +254,7 @@
       "@type": "WebPage",
       "@id": "https://aurorapremium.com/sistema-para-barbearia/#webpage",
       "url": "https://aurorapremium.com/sistema-para-barbearia/",
-      "name": "Sistema para Barbearia: Agenda e Comissão | Aurora Premium",
+      "name": "Sistema para Barbearia: Agendamento e Comissão | Aurora Premium",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#website"

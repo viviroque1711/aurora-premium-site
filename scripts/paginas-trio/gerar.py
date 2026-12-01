@@ -277,6 +277,24 @@ def ld(p, data):
     ]}
 
 
+def gerar_og(p):
+    """Imagem de compartilhamento própria (1200×630) e o ALT dela em scripts/og-alts.json."""
+    import subprocess, tempfile
+    from PIL import Image
+    titulo, sub, arte, modo, alt = p['og']
+    src = os.path.join(RAIZ, 'public', 'img', arte)
+    if modo == 'celular':  # recorta só a tela do celular da moldura
+        im = Image.open(src); w, h = im.size
+        tmp = os.path.join(tempfile.gettempdir(), 'og-' + p['slug'] + '.png')
+        im.crop((int(w * .09), int(h * .05), int(w * .91), int(min(h * .95, w * 1.7)))).save(tmp); src = tmp
+    subprocess.run(['node', os.path.join(RAIZ, 'scripts', 'paginas-trio', 'og.cjs'), p['slug'], titulo, sub, src] + (['celular'] if modo else []), check=True, cwd=RAIZ)
+    f = os.path.join(RAIZ, 'scripts', 'og-alts.json'); s = open(f).read().rstrip(); j = json.loads(s)
+    chave = 'og-' + p['slug'] + '.jpg'
+    if chave not in j:
+        s = s[:-1].rstrip() + ',\n%s: %s\n}\n' % (json.dumps(chave, ensure_ascii=False), json.dumps(alt, ensure_ascii=False))
+        json.loads(s); open(f, 'w').write(s); OG_ALTS[chave] = alt
+
+
 def escrever(p, data):
     d = os.path.join(PAGES, p['slug'])
     os.makedirs(d, exist_ok=True)
@@ -297,4 +315,6 @@ if __name__ == '__main__':
         m = importlib.import_module('seg_' + chave)
         for p in (m.AGENDA, m.APP):
             if p:
+                if p.get('og'):
+                    gerar_og(p)
                 escrever(p, hoje)
