@@ -79,7 +79,7 @@ AGENDA = {
         'lead': 'O banho marcado aqui já entra no caixa, na comissão do banhista e no histórico do pet.',
         'cards': [
             ('Sistema para pet shop', 'Cadastro de tutores e pets, estoque, caixa e comissão.', '/sistema-para-pet-shop/', 'Ver o sistema para pet shop'),
-            ('Lembrete pelo WhatsApp', 'Como o tutor confirma o banho com um toque.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
+            ('Aplicativo para pet shop', 'Os banhos do dia, a ficha do pet e a comissão no celular de cada banhista.', '/aplicativo-para-pet-shop/', 'Ver o aplicativo para pet shop'),
             ('Planos', 'A partir de R$ 39,90 por mês para quem atende sozinho e R$ 157 para pet shops com equipe.', '/planos/', 'Ver os planos'),
         ],
     },

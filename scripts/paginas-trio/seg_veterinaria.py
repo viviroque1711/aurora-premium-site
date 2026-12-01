@@ -79,7 +79,7 @@ AGENDA = {
         'lead': 'O atendimento marcado aqui abre o prontuário do pet e entra no caixa e na comissão da equipe.',
         'cards': [
             ('Sistema para clínica veterinária', 'Prontuário, carteira de vacinação, estoque e financeiro.', '/sistema-para-clinica-veterinaria/', 'Ver o sistema para clínica veterinária'),
-            ('Lembrete pelo WhatsApp', 'Como o tutor confirma a presença com um toque.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
+            ('Aplicativo para clínica veterinária', 'A agenda de cada veterinário, o tutor e o histórico do pet no celular Android.', '/aplicativo-para-clinica-veterinaria/', 'Ver o aplicativo para clínica veterinária'),
             ('Planos', 'A partir de R$ 39,90 por mês para quem atende sozinho e R$ 157 para clínicas com equipe.', '/planos/', 'Ver os planos'),
         ],
     },
