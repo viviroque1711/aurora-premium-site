@@ -21,6 +21,7 @@
       "parentOrganization": {
         "@type": "Organization",
         "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://roquebusinessevolution.com/img/roque-logo-fundo-claro.png",
         "name": "Roque Business Evolution",
         "url": "https://roquebusinessevolution.com/",
         "legalName": "Roque Business Evolution Serviços Ltda.",
@@ -47,7 +48,7 @@
     },
     {
       "@type": "SoftwareApplication",
-      "name": "Aurora Premium: aplicativo para salão de beleza",
+      "name": "Aurora Premium",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Aplicativo para salão de beleza",
       "description": "Aplicativo Android para salão de beleza: agenda de todas as profissionais, caixa do dia, comissão por profissional, clientes inativas e estoque baixo no celular, com permissões por perfil e notificação de novo agendamento.",
@@ -77,11 +78,11 @@
       "screenshot": [
         {
           "@type": "ImageObject",
-          "contentUrl": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-visao-geral-aurora-premium.webp",
-          "url": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-visao-geral-aurora-premium.webp",
-          "width": 1300,
-          "height": 867,
-          "caption": "Painel de sistema para salão de beleza com agenda do dia, faturamento, fluxo de caixa, estoque e clientes no notebook, tablet e celular",
+          "contentUrl": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp",
+          "width": 1080,
+          "height": 1920,
+          "caption": "Tela do aplicativo para salão de beleza no Android com a visão rápida do dia: agenda de hoje, alertas, receita e serviços ativos",
           "creator": {
             "@id": "https://aurorapremium.com/#org"
           },
@@ -90,11 +91,11 @@
         },
         {
           "@type": "ImageObject",
-          "contentUrl": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-controle-financeiro-aurora-premium.webp",
-          "url": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-controle-financeiro-aurora-premium.webp",
-          "width": 1300,
-          "height": 867,
-          "caption": "Controle financeiro para salão de beleza com fluxo de caixa, receitas por categoria e despesas",
+          "contentUrl": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-financeiro-no-celular-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-financeiro-no-celular-aurora-premium.webp",
+          "width": 1080,
+          "height": 1920,
+          "caption": "Painel financeiro no aplicativo para salão de beleza com saldo atual, receitas, despesas, contas a receber e a pagar no celular",
           "creator": {
             "@id": "https://aurorapremium.com/#org"
           },
@@ -103,11 +104,11 @@
         },
         {
           "@type": "ImageObject",
-          "contentUrl": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-comissao-de-cabeleireiro-aurora-premium.webp",
-          "url": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-comissao-de-cabeleireiro-aurora-premium.webp",
-          "width": 1300,
-          "height": 867,
-          "caption": "Controle de comissão para salão de beleza com comissão por profissional, por categoria de serviço e status de pagamento",
+          "contentUrl": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-agenda-da-equipe-no-celular-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-agenda-da-equipe-no-celular-aurora-premium.webp",
+          "width": 1080,
+          "height": 1920,
+          "caption": "Agenda da equipe no aplicativo Android do salão de beleza, com uma coluna por profissional e o botão Novo Agendamento",
           "creator": {
             "@id": "https://aurorapremium.com/#org"
           },
@@ -196,7 +197,7 @@
       "@type": "WebPage",
       "@id": "https://aurorapremium.com/aplicativo-para-salao-de-beleza/#webpage",
       "url": "https://aurorapremium.com/aplicativo-para-salao-de-beleza/",
-      "name": "Aplicativo para Salão de Beleza no Android | Aurora Premium",
+      "name": "Aplicativo para Salão de Beleza: Agenda no Celular | Aurora Premium",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#website"
@@ -206,11 +207,11 @@
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "contentUrl": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-visao-geral-aurora-premium.webp",
-        "url": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-visao-geral-aurora-premium.webp",
-        "width": 1300,
-        "height": 867,
-        "caption": "Painel de sistema para salão de beleza com agenda do dia, faturamento, fluxo de caixa, estoque e clientes no notebook, tablet e celular",
+        "contentUrl": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp",
+        "width": 1080,
+        "height": 1920,
+        "caption": "Tela do aplicativo para salão de beleza no Android com a visão rápida do dia: agenda de hoje, alertas, receita e serviços ativos",
         "creator": {
           "@id": "https://aurorapremium.com/#org"
         },

@@ -21,6 +21,7 @@
       "parentOrganization": {
         "@type": "Organization",
         "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://roquebusinessevolution.com/img/roque-logo-fundo-claro.png",
         "name": "Roque Business Evolution",
         "url": "https://roquebusinessevolution.com/",
         "legalName": "Roque Business Evolution Serviços Ltda.",
@@ -247,7 +248,7 @@
       "@type": "WebPage",
       "@id": "https://aurorapremium.com/sistema-para-salao-de-beleza/#webpage",
       "url": "https://aurorapremium.com/sistema-para-salao-de-beleza/",
-      "name": "Sistema para Salão de Beleza: Agenda e Comissão | Aurora Premium",
+      "name": "Sistema para Salão de Beleza: Agendamento e Comissão | Aurora Premium",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#website"

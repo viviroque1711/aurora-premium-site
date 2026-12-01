@@ -21,6 +21,7 @@
    "parentOrganization": {
     "@type": "Organization",
     "@id": "https://roquebusinessevolution.com/#org",
+    "logo": "https://roquebusinessevolution.com/img/roque-logo-fundo-claro.png",
     "name": "Roque Business Evolution",
     "url": "https://roquebusinessevolution.com/",
     "legalName": "Roque Business Evolution Serviços Ltda.",

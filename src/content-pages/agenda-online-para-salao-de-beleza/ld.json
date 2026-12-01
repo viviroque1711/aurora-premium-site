@@ -21,6 +21,7 @@
       "parentOrganization": {
         "@type": "Organization",
         "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://roquebusinessevolution.com/img/roque-logo-fundo-claro.png",
         "name": "Roque Business Evolution",
         "url": "https://roquebusinessevolution.com/",
         "legalName": "Roque Business Evolution Serviços Ltda.",
@@ -47,7 +48,7 @@
     },
     {
       "@type": "SoftwareApplication",
-      "name": "Aurora Premium: agenda online para salão de beleza",
+      "name": "Aurora Premium",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Agenda online para salão de beleza",
       "description": "Agenda online para salão de beleza com link de agendamento do salão e de cada profissional, coluna por profissional com escala e folgas, recorrência, pacotes de sessões e lembrete pelo WhatsApp com botão de confirmar presença.",
@@ -196,7 +197,7 @@
       "@type": "WebPage",
       "@id": "https://aurorapremium.com/agenda-online-para-salao-de-beleza/#webpage",
       "url": "https://aurorapremium.com/agenda-online-para-salao-de-beleza/",
-      "name": "Agenda Online para Salão de Beleza pelo Link | Aurora Premium",
+      "name": "Agenda Online para Salão de Beleza e Cabeleireiro | Aurora Premium",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#website"

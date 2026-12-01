@@ -105,7 +105,7 @@ def secao(s, cor):
   <div class="wrap"><h2 data-m="up" class="sec-h">{s['h2']}</h2><div class="split split--below{' split--rev' if s.get('rev') else ''}"><div class="stack">
 {corpo}
       </div>
-      <div class="media" data-m="left">{img(src, alt)}</div>
+      <div class="media" data-m="left"{' style="max-width:340px;margin-inline:auto"' if s.get('retrato') else ''}>{img(src, alt)}</div>
     </div>{s.get('depois', '')}
   </div>
 </section>'''
@@ -184,7 +184,7 @@ def body(p):
 {cta(p, extra=extra_hero)}
       <p class="crumb" data-m="up" style="--dl:.42s">{h['rodape']}</p>
     </div>
-    <div class="hero-art">
+    <div class="hero-art"{' style="max-width:340px;margin-inline:auto"' if h.get('retrato') else ''}>
       <div class="halo" aria-hidden="true"></div>
       {img(h['img'][0], h['img'][1], primeira=True)}
     </div>

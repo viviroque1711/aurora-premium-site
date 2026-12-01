@@ -8,19 +8,19 @@ AGENDA = {
     'slug': 'agenda-online-para-salao-de-beleza',
     'mae': MAE, 'wa': WA, 'og': OG,
     'crumb': 'Agenda online',
-    'title': 'Agenda Online para Salão de Beleza pelo Link | Aurora Premium',
-    'desc': 'Agenda online para salão de beleza: a cliente marca pelo link, cada profissional tem a sua coluna e o lembrete com botão de confirmar sai pelo WhatsApp.',
+    'title': 'Agenda Online para Salão de Beleza e Cabeleireiro | Aurora Premium',
+    'desc': 'Agenda online para salão de beleza: a cliente agenda pelo link, recebe lembrete no WhatsApp e você vê a agenda de cada cabeleireira. Teste 14 dias grátis.',
     'hero': {
-        'h1': 'Agenda online para salão de beleza com link para a cliente marcar sozinha',
+        'h1': 'Agenda online para salão de beleza com agendamento online 24 horas',
         'lead': 'A agenda online para salão de beleza do Aurora Premium recebe horários pelo link do salão a qualquer hora, organiza cabeleireiras, manicures e coloristas lado a lado e manda o lembrete pelo WhatsApp antes de cada atendimento.',
-        'sub': 'Você para de responder “tem horário amanhã?” no meio de uma escova. A cliente vê só os horários que cabem no serviço escolhido, e a recepção enxerga o dia inteiro em uma tela.',
+        'sub': 'Você para de responder “tem horário amanhã?” no meio de uma escova. A cliente vê só os horários livres de cada profissional, e a recepção enxerga o dia inteiro em uma tela.',
         'rodape': 'Hoje a agenda está no caderno ou em outro sistema? A Central de Migração traz as clientes e os serviços.',
         'img': (I + 'agenda-online-para-salao-de-beleza-sistema-para-salao-de-beleza-aurora-premium.webp', ''),
     },
     'secoes': [
         {
             'id': 'como-marca', 'menu': 'Como a cliente marca',
-            'h2': 'Como a cliente marca horário no salão pelo link',
+            'h2': 'Agendamento online no salão de beleza: como a cliente marca pelo link',
             'lead': 'O link de agendamento vai na bio do Instagram, no status do WhatsApp e num QR code no balcão. Do outro lado, a cliente faz tudo em poucos toques, sem baixar aplicativo.',
             'passos': [
                 ('Escolhe o serviço.', 'Corte, escova, coloração, pé e mão: cada um com a duração que você cadastrou.'),
@@ -32,7 +32,7 @@ AGENDA = {
         },
         {
             'id': 'colunas', 'menu': 'Colunas da equipe',
-            'h2': 'Uma coluna para cada cabeleireira, manicure e colorista',
+            'h2': 'Agenda para cabeleireiro, manicure e colorista: uma coluna para cada',
             'lead': 'Na grade do dia, cada profissional ocupa uma coluna com os próprios horários, intervalos e folgas. A recepção encaixa a cliente que chegou sem hora olhando onde há espaço, e o sistema não deixa marcar um atendimento em cima de outro.',
             'itens': [
                 ('Folga e intervalo respeitados:', 'a terça de folga da manicure não aparece no link.'),
@@ -59,7 +59,7 @@ AGENDA = {
         },
         {
             'id': 'datas-cheias', 'menu': 'Datas cheias',
-            'h2': 'Como montar a agenda do salão para dezembro, Dia das Mães e formaturas',
+            'h2': 'Agenda para salão de beleza em dezembro, Dia das Mães e formaturas',
             'lead': 'Nas semanas mais procuradas, o que esvazia a cadeira é horário mal calculado e cliente que esquece. Quatro ajustes resolvem a maior parte:',
             'passos': [
                 ('Abra a agenda do mês com antecedência', 'e mande o link para as clientes fiéis antes de divulgar para todo mundo.'),
@@ -72,7 +72,7 @@ AGENDA = {
     ],
     'tabela': {
         'id': 'comparativo',
-        'h2': 'Caderno, WhatsApp ou agenda online para salão de beleza?',
+        'h2': 'Caderno, WhatsApp ou agenda online salão de beleza: o que muda no dia',
         'lead': 'A diferença aparece nos detalhes de cada dia.',
         'canto': 'Situação', 'colunas': ('Caderno e WhatsApp', 'Agenda online do Aurora Premium'),
         'linhas': [
@@ -106,7 +106,7 @@ AGENDA = {
         'h2': 'Abra a agenda online do seu salão ainda hoje',
         'lead': 'Cadastre os serviços com a duração real, monte a escala da equipe e coloque o link na bio do Instagram.',
     },
-    'ld_nome': 'Aurora Premium: agenda online para salão de beleza',
+    'ld_nome': 'Aurora Premium',
     'ld_sub': 'Agenda online para salão de beleza',
     'ld_desc': 'Agenda online para salão de beleza com link de agendamento do salão e de cada profissional, coluna por profissional com escala e folgas, recorrência, pacotes de sessões e lembrete pelo WhatsApp com botão de confirmar presença.',
     'ld_os': 'Web, Android',
@@ -118,19 +118,19 @@ APP = {
     'mae': MAE, 'wa': WA, 'og': OG,
     'crumb': 'Aplicativo',
     'play_no_fim': True,
-    'title': 'Aplicativo para Salão de Beleza no Android | Aurora Premium',
-    'desc': 'Aplicativo para salão de beleza no Android: agenda, caixa do dia e comissão no celular da dona e de cada profissional. Baixe no Google Play e teste grátis.',
+    'title': 'Aplicativo para Salão de Beleza: Agenda no Celular | Aurora Premium',
+    'desc': 'Aplicativo para salão de beleza no Android: agenda da equipe, clientes, comissão e caixa do dia no celular. Baixe no Google Play e teste 14 dias grátis.',
     'hero': {
-        'h1': 'Aplicativo para salão de beleza no celular da dona e de cada profissional',
+        'h1': 'Aplicativo para salão de beleza: agenda, clientes e caixa no celular',
         'lead': 'O Aurora Premium é um aplicativo para salão de beleza disponível no Google Play para Android. Pelo celular você acompanha a agenda, o caixa do dia e as clientes, e cada profissional vê os próprios horários e a própria comissão.',
         'sub': 'É o mesmo sistema que a recepção usa no computador: o que entra no balcão aparece no celular na hora. No iPhone, a versão da App Store está em revisão na Apple; enquanto isso, o sistema abre no navegador do iPhone.',
         'rodape': 'Baixe o aplicativo, entre com o mesmo e-mail da conta e o seu salão já aparece.',
-        'img': (I + 'sistema-para-salao-de-beleza-visao-geral-aurora-premium.webp', ''),
+        'img': (I + 'aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp', ''), 'retrato': True,
     },
     'secoes': [
         {
             'id': 'dona', 'menu': 'Para a dona',
-            'h2': 'O que a dona do salão acompanha pelo aplicativo',
+            'h2': 'O que a dona acompanha no app para salão de beleza',
             'lead': 'Você não precisa estar no salão para saber como o dia está indo.',
             'itens': [
                 ('Agenda de todas as profissionais,', 'com quem confirmou pelo WhatsApp e quem ainda não respondeu.'),
@@ -139,11 +139,11 @@ APP = {
                 ('Clientes que sumiram:', 'a lista de quem passou do prazo de voltar, pronta para uma mensagem.'),
                 ('Estoque baixo:', 'aviso antes de faltar coloração ou esmalte.'),
             ],
-            'img': (I + 'sistema-para-salao-de-beleza-controle-financeiro-aurora-premium.webp', ''),
+            'img': (I + 'aplicativo-para-salao-de-beleza-financeiro-no-celular-aurora-premium.webp', ''), 'retrato': True,
         },
         {
             'id': 'profissional', 'menu': 'Para a equipe',
-            'h2': 'O que cada cabeleireira e manicure vê no próprio celular',
+            'h2': 'Aplicativo para cabeleireiro e manicure: o que cada profissional vê',
             'lead': 'Cada profissional entra com o próprio acesso e vê o que é dela. Você decide, por perfil, o que cada pessoa da equipe pode abrir.',
             'itens': [
                 ('Os horários do dia', 'com o serviço e o nome da cliente.'),
@@ -152,12 +152,12 @@ APP = {
                 ('Avisos no celular', 'quando entra um agendamento novo, se ela ativar as notificações.'),
             ],
             'nota': 'Quem não quiser instalar nada pode usar o mesmo acesso pelo navegador do celular.',
-            'img': (I + 'sistema-para-salao-de-beleza-comissao-de-cabeleireiro-aurora-premium.webp', ''),
+            'img': (I + 'aplicativo-para-salao-de-beleza-agenda-da-equipe-no-celular-aurora-premium.webp', ''), 'retrato': True,
             'rev': True,
         },
         {
             'id': 'cliente', 'menu': 'Para a cliente',
-            'h2': 'A cliente do salão não precisa instalar nada',
+            'h2': 'Aplicativo de agendamento para salão de beleza: a cliente não instala nada',
             'lead': 'O aplicativo é da equipe. A cliente marca pelo link do salão no navegador e recebe o lembrete no WhatsApp que ela já usa, com o botão para confirmar a presença.',
             'link': ('/agenda-online-para-salao-de-beleza/', 'Veja como funciona a agenda online para salão de beleza'),
             'img': (I + 'sistema-para-salao-de-beleza-lembrete-whatsapp-aurora-premium.webp', ''),
@@ -183,6 +183,7 @@ APP = {
                 ('O aplicativo não processa pagamentos:', 'a cliente continua pagando na maquininha ou no Pix do salão.'),
             ],
             'link': ('/excluir-conta/', 'Como pedir a exclusão da conta e dos dados'),
+            'img': (I + 'aplicativo-para-salao-de-beleza-lista-de-clientes-no-celular-aurora-premium.webp', ''), 'retrato': True, 'rev': True,
         },
     ],
     'trio': {
@@ -208,7 +209,7 @@ APP = {
         'h2': 'Coloque o salão no seu bolso hoje',
         'lead': 'Baixe o aplicativo no Google Play, crie a conta com 14 dias grátis e cadastre a equipe.',
     },
-    'ld_nome': 'Aurora Premium: aplicativo para salão de beleza',
+    'ld_nome': 'Aurora Premium',
     'ld_sub': 'Aplicativo para salão de beleza',
     'ld_desc': 'Aplicativo Android para salão de beleza: agenda de todas as profissionais, caixa do dia, comissão por profissional, clientes inativas e estoque baixo no celular, com permissões por perfil e notificação de novo agendamento.',
     'ld_os': 'Android',
