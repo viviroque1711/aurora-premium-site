@@ -10,7 +10,7 @@ export function conviteApp(pathname) {
   const lojas = lojasAtivas().filter((l) => l.selo);
   if (lojas.length === 0) return '';
   const pagina = paginaParaMedicao(pathname);
-  const frase = lojas.length > 1 ? 'Prefere testar pelo celular? Baixe o app e crie sua conta.' : 'Prefere testar pelo celular? Baixe o app Android e crie sua conta.';
+  const frase = lojas.length > 1 ? 'Quer usar no celular? Crie sua conta pelo site e baixe o app.' : 'Prefere testar pelo celular? Baixe o app Android e crie sua conta.';
   const selos = lojas
     .map(
       (l) =>

@@ -34,7 +34,7 @@ export function pageDirs() {
   return [...new Set(Object.keys(parts).map((f) => f.split('/').slice(-2, -1)[0]))];
 }
 
-const NAO_CONTEUDO = /^(aurora-premium-logo-onda|selo-google-play|og-)/;
+const NAO_CONTEUDO = /^(aurora-premium-logo-onda|selo-google-play|selo-app-store|og-)/;
 const decodeAttr = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 
 /** Imagens de conteúdo de uma página, na ordem em que aparecem no body.html (sem logotipo, selo e og-).

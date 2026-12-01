@@ -163,6 +163,7 @@ for (const dir of fs.readdirSync(PAGES)) {
       if (appStoreDesligada && /"operatingSystem"\s*:\s*"[^"]*(iOS|iPhone)/i.test(s)) falha(p, 'operatingSystem cita iOS com a App Store desligada em stores.mjs');
     }
   } else if (kw) falha(p, 'sem ld.json');
+  if (!appStoreDesligada && /(iphone|app store)[^.]{0,60}(ainda n[aã]o|em breve|em an[aá]lise|em revis[aã]o)|ainda n[aã]o[^.]{0,60}(iphone|app store)/i.test(txt)) falha(p, 'texto diz que não há app para iPhone, mas a App Store está ligada em stores.mjs');
   if (appStoreDesligada && /(dispon[ií]vel|baixe|baixar)[^.]{0,60}(iphone|app store|ios)/i.test(txt) && !/(em breve|em revis[aã]o|ainda n[aã]o)/i.test(txt)) aviso(p, 'texto promete iPhone/App Store com a App Store desligada');
 
   // registros do site

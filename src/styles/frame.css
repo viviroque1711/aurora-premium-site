@@ -475,3 +475,15 @@ body.ap-has-wa { padding-bottom: calc(56px + 20px + env(safe-area-inset-bottom, 
 .ap-footer-roque strong { color: var(--ap-title); font: 700 16px/1.3 var(--ap-title-font); }
 .ap-footer-roque a:hover { color: var(--ap-title); }
 .ap-footer-roque + .ap-footer-end { margin-top: 0; }
+
+/* Selo da App Store (01/12/2026): o do Google traz margem dentro da imagem; o da Apple não. Alturas igualam o desenho. */
+.ap-nav > a.ap-nav-selo img[src$="selo-app-store-pt-br.svg"] { height: 40px; }
+.ap-store-selo img[src$="selo-app-store-pt-br.svg"] { height: 48px; }
+.app-invite-selo img[src$="selo-app-store-pt-br.svg"] { height: 46px; }
+.ap-appstrip .ap-store-selo img[src$="selo-app-store-pt-br.svg"] { height: 43px; }
+.app-invite { flex-wrap: wrap; }
+.app-invite-selo { align-items: center; }
+.ap-stores { align-items: center; }
+.ap-stores li { display: flex; align-items: center; }
+/* os dois selos juntos, na mesma linha, centralizados */
+.app-badges { flex-basis: 100%; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 12px; }

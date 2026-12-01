@@ -1,10 +1,21 @@
-// Lojas de aplicativos (App Store e Google Play). DESLIGADO de propósito: os selos só aparecem no rodapé
+// Lojas de aplicativos (App Store e Google Play). Os selos só aparecem no site
 // quando `live` for true E houver o endereço real do app na loja. Ligar = trocar `live` e `url` de UMA loja
 // (ou das duas) depois que o app estiver PUBLICADO e instalável. Nunca ligar antes disso, nem com "em breve".
 //
 // Trava de build: se `live` for true com um endereço que não seja da loja certa, o build falha em vez de
 // publicar um selo que leva a erro (ver `lojasAtivas`).
 export const LOJAS = {
+  appStore: {
+    // LIGADO em 01/12/2026: versão 1.0 aprovada e página conferida na loja do Brasil. O selo é o oficial da Apple em português
+    // (public/img/selo-app-store-pt-br.svg, baixado de toolbox.marketingtools.apple.com, sem alteração). No iPhone não há
+    // cadastro dentro do app: a conta é criada pelo site.
+    live: true,
+    url: 'https://apps.apple.com/br/app/aurora-premium/id6835588984',
+    selo: { src: '/img/selo-app-store-pt-br.svg', width: 120, height: 40 },
+    label: 'Baixar o Aurora Premium na App Store',
+    texto: 'App Store',
+    prefixo: 'Baixar na',
+  },
   googlePlay: {
     // LIGADO em 16/11/2026: versão 5 publicada no Brasil e página conferida (HTTP 200, nome do app). O selo é o oficial do Google
     // (public/img/selo-google-play-pt-br.png, baixado da página de marcas do Google, sem alteração).
@@ -14,15 +25,6 @@ export const LOJAS = {
     label: 'Baixar o Aurora Premium no Google Play',
     texto: 'Google Play',
     prefixo: 'Disponível no',
-  },
-  appStore: {
-    // DESLIGADO até a Apple aprovar e a versão estar PUBLICADA (enviada em 16/11/2026, em revisão). Endereço já preparado com o
-    // número real do app (6835588984): quando a Apple liberar, ligar = trocar `live` para true (e conferir a página no ar).
-    live: false,
-    url: 'https://apps.apple.com/br/app/aurora-premium/id6835588984',
-    label: 'Baixar o Aurora Premium na App Store',
-    texto: 'App Store',
-    prefixo: 'Baixar na',
   },
 };
 

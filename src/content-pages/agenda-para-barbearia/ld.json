@@ -52,7 +52,7 @@
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Agenda para barbearia",
       "description": "Agenda para barbearia com agendamento online pelo link da barbearia e de cada barbeiro, uma coluna por barbeiro, encaixe, recorrência, lembrete pelo WhatsApp com botão de confirmar presença e lista de clientes sem retorno.",
-      "operatingSystem": "Web, Android",
+      "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/agenda-para-barbearia/",
       "dateModified": "2026-11-30",
