@@ -21,6 +21,7 @@
       "parentOrganization": {
         "@type": "Organization",
         "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
         "name": "Roque Business Evolution",
         "url": "https://roquebusinessevolution.com/",
         "legalName": "Roque Business Evolution Serviços Ltda.",
@@ -149,7 +150,7 @@
       "@type": "WebPage",
       "@id": "https://aurorapremium.com/blog/reduzir-faltas-no-show-agenda-online/#webpage",
       "url": "https://aurorapremium.com/blog/reduzir-faltas-no-show-agenda-online/",
-      "name": "Como Reduzir Faltas no Salão e na Clínica (No-show): 9 Ações | Aurora Premium",
+      "name": "Como Reduzir Faltas no Salão e Clínica: 9 Ações | Aurora Premium",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#website"

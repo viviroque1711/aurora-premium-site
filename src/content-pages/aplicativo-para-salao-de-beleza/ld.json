@@ -1,0 +1,223 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aurorapremium.com/#org",
+      "name": "Aurora Premium",
+      "alternateName": [
+        "Aurora Premium sistema de agendamento",
+        "Aurora Premium Agendamento CRM"
+      ],
+      "url": "https://aurorapremium.com/",
+      "logo": "https://aurorapremium.com/android-chrome-512x512.png",
+      "email": "contato@aurorapremium.com",
+      "telephone": "+55-11-97396-7161",
+      "foundingDate": "2025",
+      "description": "Sistema de agendamento online e gestão para negócios de serviço: salões de beleza, barbearias, clínicas, spas, pet shops e estúdios.",
+      "founder": {
+        "@id": "https://viviroque.com.br/#viviane-roque"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
+        "name": "Roque Business Evolution",
+        "url": "https://roquebusinessevolution.com/",
+        "legalName": "Roque Business Evolution Serviços Ltda.",
+        "taxID": "47.308.584/0001-20",
+        "founder": {
+          "@id": "https://viviroque.com.br/#viviane-roque"
+        },
+        "sameAs": [
+          "https://www.instagram.com/roquebusinessevolution/",
+          "https://www.youtube.com/@roquebusinessevolution"
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55-11-97396-7161",
+        "email": "contato@aurorapremium.com",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/aurorapremium.oficial/",
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Aurora Premium",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Aplicativo para salão de beleza",
+      "description": "Aplicativo Android para salão de beleza: agenda de todas as profissionais, caixa do dia, comissão por profissional, clientes inativas e estoque baixo no celular, com permissões por perfil e notificação de novo agendamento.",
+      "operatingSystem": "Android",
+      "inLanguage": "pt-BR",
+      "url": "https://aurorapremium.com/aplicativo-para-salao-de-beleza/",
+      "dateModified": "2026-11-30",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "BRL",
+        "lowPrice": "39.90",
+        "url": "https://aurorapremium.com/planos/"
+      },
+      "featureList": [
+        "Agenda de todas as profissionais no celular",
+        "Caixa do dia e comissões da equipe",
+        "Minhas comissões para cada profissional",
+        "Permissões por perfil",
+        "Notificação de novo agendamento no Android",
+        "Mesmos dados do sistema no computador"
+      ],
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp",
+          "width": 1080,
+          "height": 1920,
+          "caption": "Tela do aplicativo para salão de beleza no Android com a visão rápida do dia: agenda de hoje, alertas, receita e serviços ativos",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-financeiro-no-celular-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-financeiro-no-celular-aurora-premium.webp",
+          "width": 1080,
+          "height": 1920,
+          "caption": "Painel financeiro no aplicativo para salão de beleza com saldo atual, receitas, despesas, contas a receber e a pagar no celular",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-agenda-da-equipe-no-celular-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-agenda-da-equipe-no-celular-aurora-premium.webp",
+          "width": 1080,
+          "height": 1920,
+          "caption": "Agenda da equipe no aplicativo Android do salão de beleza, com uma coluna por profissional e o botão Novo Agendamento",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://aurorapremium.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistema para salão de beleza",
+          "item": "https://aurorapremium.com/sistema-para-salao-de-beleza/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Aplicativo",
+          "item": "https://aurorapremium.com/aplicativo-para-salao-de-beleza/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O aplicativo para salão de beleza é pago à parte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O aplicativo vem em todos os planos do Aurora Premium, que começam em R$ 39,90 por mês, com 14 dias de teste grátis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tem aplicativo para iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ainda não. Por enquanto, o aplicativo do Aurora Premium é para Android e está no Google Play. A versão para iPhone ainda não está disponível na App Store."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cada profissional precisa de um celular próprio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não é obrigatório. Quem tem celular instala o aplicativo e vê a própria agenda e a comissão; quem não tem consulta pelo computador da recepção."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A profissional vê o faturamento do salão?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Só se você permitir. As permissões são por perfil, então cada pessoa da equipe vê apenas o que você liberar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O aplicativo avisa quando entra um agendamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, no Android, se as notificações estiverem ativadas no aparelho. Elas podem ser desligadas a qualquer momento nas configurações do celular."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os dados do computador e do aplicativo são os mesmos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. É o mesmo sistema: o que a recepção marca no computador aparece no aplicativo, e o que a profissional conclui no celular entra no caixa e na comissão."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/aplicativo-para-salao-de-beleza/#webpage",
+      "url": "https://aurorapremium.com/aplicativo-para-salao-de-beleza/",
+      "name": "Aplicativo para Salão de Beleza: Agenda no Celular | Aurora Premium",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp",
+        "width": 1080,
+        "height": 1920,
+        "caption": "Tela do aplicativo para salão de beleza no Android com a visão rápida do dia: agenda de hoje, alertas, receita e serviços ativos",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
+    }
+  ]
+}

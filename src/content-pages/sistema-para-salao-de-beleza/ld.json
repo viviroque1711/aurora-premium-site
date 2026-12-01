@@ -21,6 +21,7 @@
       "parentOrganization": {
         "@type": "Organization",
         "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
         "name": "Roque Business Evolution",
         "url": "https://roquebusinessevolution.com/",
         "legalName": "Roque Business Evolution Serviços Ltda.",
@@ -214,7 +215,7 @@
           "name": "Existe aplicativo para salão de beleza no celular?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "O Aurora Premium funciona no navegador do celular e do computador, sem instalar nada, e cada profissional acompanha a própria agenda e as comissões pelo celular."
+            "text": "Sim. O Aurora Premium tem aplicativo para Android no Google Play, e a versão para iPhone ainda não está disponível na App Store. Cada profissional acompanha a própria agenda e as comissões pelo celular, e quem preferir usa o mesmo sistema pelo navegador, sem instalar nada. Veja o aplicativo para salão de beleza."
           }
         },
         {
@@ -247,7 +248,7 @@
       "@type": "WebPage",
       "@id": "https://aurorapremium.com/sistema-para-salao-de-beleza/#webpage",
       "url": "https://aurorapremium.com/sistema-para-salao-de-beleza/",
-      "name": "Sistema para Salão de Beleza: Agenda e Comissão | Aurora Premium",
+      "name": "Sistema para Salão de Beleza: Agendamento e Comissão | Aurora Premium",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#website"
