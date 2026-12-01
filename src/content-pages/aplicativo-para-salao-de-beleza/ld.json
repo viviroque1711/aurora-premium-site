@@ -21,7 +21,7 @@
       "parentOrganization": {
         "@type": "Organization",
         "@id": "https://roquebusinessevolution.com/#org",
-        "logo": "https://roquebusinessevolution.com/img/roque-logo-fundo-claro.png",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
         "name": "Roque Business Evolution",
         "url": "https://roquebusinessevolution.com/",
         "legalName": "Roque Business Evolution Serviços Ltda.",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "@type": "SoftwareApplication",
+      "@type": "MobileApplication",
       "name": "Aurora Premium",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Aplicativo para salão de beleza",
@@ -156,7 +156,7 @@
           "name": "Tem aplicativo para iPhone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A versão para iPhone foi enviada à App Store e está em revisão na Apple. Enquanto isso, quem usa iPhone acessa o mesmo sistema pelo navegador, com as mesmas informações."
+            "text": "Ainda não. Por enquanto, o aplicativo do Aurora Premium é para Android e está no Google Play. A versão para iPhone ainda não está disponível na App Store."
           }
         },
         {

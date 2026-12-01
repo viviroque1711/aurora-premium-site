@@ -1,6 +1,6 @@
 // Fase F: acrescenta ao ld.json de cada página, gerado a partir do body.html (nunca à mão):
 //  - WebPage (@id <url>#webpage) com primaryImageOfPage = 1ª imagem de conteúdo
-//  - screenshot do SoftwareApplication = até 3 imagens da página
+//  - screenshot do SoftwareApplication/MobileApplication = até 3 imagens da página
 // Pode rodar de novo: refaz o que gerou. Uso: node scripts/ld-imagens.mjs
 import fs from 'node:fs'; import path from 'node:path'; import sharp from 'sharp';
 const root = path.resolve(import.meta.dirname, '..'), pub = path.join(root, 'public'), pd = path.join(root, 'src', 'content-pages');
@@ -27,7 +27,7 @@ for (const d of fs.readdirSync(pd)) {
   const u = url(d), title = ((fs.existsSync(fh) ? fs.readFileSync(fh, 'utf8') : '').match(/<title>([^<]*)<\/title>/) || [])[1];
   const out = g.filter((x) => x['@id'] !== u + '#webpage');
   out.push({ '@type': 'WebPage', '@id': u + '#webpage', url: u, ...(title ? { name: dec(title) } : {}), inLanguage: 'pt-BR', isPartOf: { '@id': SITE + '/#website' }, publisher: { '@id': ORG }, primaryImageOfPage: obj(imgs[0]) });
-  for (const x of out) if (x['@type'] === 'SoftwareApplication') x.screenshot = imgs.slice(0, 3).map(obj);
+  for (const x of out) if (x['@type'] === 'SoftwareApplication' || x['@type'] === 'MobileApplication') x.screenshot = imgs.slice(0, 3).map(obj);
   const res = j['@graph'] ? { ...j, '@graph': out } : out;
   fs.writeFileSync(fl, JSON.stringify(res, null, 2) + '\n'); n++;
 }

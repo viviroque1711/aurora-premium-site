@@ -15,7 +15,11 @@ RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 PAGES = os.path.join(RAIZ, 'src', 'content-pages')
 SITE = 'https://aurorapremium.com'
 SIGNUP = 'https://app.aurorapremium.com/auth?mode=signup'
-PLAY = 'https://play.google.com/store/apps/details?id=com.aurorapremium.app'
+import re as _re
+_ST = open(os.path.join(RAIZ, 'src', 'data', 'stores.mjs')).read()
+PLAY = _re.search(r"googlePlay:\s*\{[\s\S]*?url:\s*'([^']+)'", _ST).group(1)  # sempre o endereço de stores.mjs
+PLAY_LIVE = bool(_re.search(r"googlePlay:\s*\{[\s\S]*?live:\s*true", _ST))
+OG_ALTS = json.load(open(os.path.join(RAIZ, 'scripts', 'og-alts.json')))
 SEGMENTOS = ['salao']
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -52,6 +56,8 @@ def cta(p, branco=False, extra=''):
 
 
 def selo_play(slug, local='pagina'):
+    if not PLAY_LIVE:
+        return ''
     return (f'<a class="play-badge" href="{esc(play_link(slug, local))}" rel="noopener" style="display:inline-block;margin-top:4px">'
             f'<img src="/img/selo-google-play-pt-br.png" width="646" height="250" style="width:168px;height:auto" '
             f'loading="lazy" decoding="async" alt="Disponível no Google Play"></a>')
@@ -95,9 +101,8 @@ def secao(s, cor):
         corpo.append(f'        <p class="note" data-m="up">{s["nota"]}</p>')
     if s.get('extra'):
         corpo.append('        ' + s['extra'])
-    if s.get('link'):
-        href, rot = s['link']
-        corpo.append(f'        <a class="link" data-m="up" style="--dl:.46s" href="{href}">{rot}</a>')
+    for href, rot in ([s['link']] if s.get('link') else []) + s.get('links', []):
+        corpo.append(f'        <a class="link" data-m="up" style="--dl:.46s;display:block;margin-top:8px" href="{href}">{rot}</a>')
     corpo = '\n'.join(corpo)
     if s.get('img'):
         src, alt = s['img']
@@ -230,10 +235,10 @@ def head(p):
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
-<meta property="og:image" content="{SITE}/{p['og'][0]}">
+<meta property="og:image" content="{SITE}/og-{p['slug']}.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{esc(p['og'][1])}">
+<meta property="og:image:alt" content="{esc(OG_ALTS['og-' + p['slug'] + '.jpg'])}">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Aurora Premium">
 <meta name="twitter:card" content="summary_large_image">
@@ -248,7 +253,7 @@ def ld(p, data):
     mae = json.load(open(os.path.join(PAGES, p['mae'][0], 'ld.json')))
     org = next(n for n in mae['@graph'] if n.get('@type') == 'Organization')
     app = {
-        '@type': 'SoftwareApplication',
+        '@type': p.get('ld_tipo', 'SoftwareApplication'),
         'name': p['ld_nome'],
         'applicationCategory': 'BusinessApplication',
         'applicationSubCategory': p['ld_sub'],
@@ -259,8 +264,7 @@ def ld(p, data):
         'dateModified': data,
         'offers': {'@type': 'AggregateOffer', 'priceCurrency': 'BRL', 'lowPrice': '39.90', 'url': f'{SITE}/planos/'},
         'featureList': p['ld_features'],
-        'downloadUrl': PLAY,
-        'installUrl': PLAY,
+        **({'downloadUrl': PLAY, 'installUrl': PLAY} if PLAY_LIVE else {}),
         'publisher': {'@id': f'{SITE}/#org'},
     }
     crumbs = [('Início', f'{SITE}/'), (p['mae'][1], f'{SITE}/{p["mae"][0]}/'), (p['crumb'], url)]

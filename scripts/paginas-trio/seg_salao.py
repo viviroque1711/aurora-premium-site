@@ -3,6 +3,8 @@ MAE = ('sistema-para-salao-de-beleza', 'Sistema para salão de beleza')
 WA = 'Olá! Tenho um salão de beleza e quero implantar o Aurora Premium hoje.'
 OG = ('og-sistema-para-salao-de-beleza.jpg', 'Arte de compartilhamento com cabeleireiras, painel do salão no notebook e no celular e o título “Sistema para salão de beleza”')
 I = '/img/'
+import os as _os
+GRADE = open(_os.path.join(_os.path.dirname(__file__), 'grade_salao.html')).read()
 
 AGENDA = {
     'slug': 'agenda-online-para-salao-de-beleza',
@@ -31,7 +33,7 @@ AGENDA = {
             'img': (I + 'sistema-para-salao-de-beleza-site-com-agendamento-aurora-premium.webp', ''),
         },
         {
-            'id': 'colunas', 'menu': 'Colunas da equipe',
+            'id': 'colunas', 'menu': 'Colunas da equipe', 'depois': GRADE,
             'h2': 'Agenda para cabeleireiro, manicure e colorista: uma coluna para cada',
             'lead': 'Na grade do dia, cada profissional ocupa uma coluna com os próprios horários, intervalos e folgas. A recepção encaixa a cliente que chegou sem hora olhando onde há espaço, e o sistema não deixa marcar um atendimento em cima de outro.',
             'itens': [
@@ -47,14 +49,8 @@ AGENDA = {
         {
             'id': 'lembrete', 'menu': 'Lembrete',
             'h2': 'Lembrete de horário pelo WhatsApp com botão de confirmar',
-            'lead': 'Cada horário marcado gera o lembrete pelo WhatsApp, enviado 24 horas e cerca de 3 horas antes. A cliente toca em “Confirmar presença” e a confirmação aparece na agenda do salão.',
-            'itens': [
-                ('Incluído em todos os planos,', 'sem pacote de mensagens à parte.'),
-                ('Número dedicado e API oficial do WhatsApp,', 'sem usar o celular da recepção.'),
-                ('Falta registrada:', 'o status “não compareceu” mostra quem costuma faltar.'),
-            ],
-            'nota': 'O lembrete serve para confirmar a presença. Se a cliente precisar mudar o horário, ela fala com o salão como já faz hoje.',
-            'link': ('/blog/reduzir-faltas-no-show-agenda-online/', 'Leia também: como reduzir faltas com a agenda online'),
+            'lead': 'Cada horário marcado gera o lembrete pelo WhatsApp, enviado 24 horas e cerca de 3 horas antes, com o botão “Confirmar presença”. Ele vem incluído em todos os planos e só confirma a presença: se a cliente precisar mudar o horário, ela fala com o salão como já faz hoje. Quem falta fica com o status “não compareceu” na ficha.',
+            'links': [('/lembrete-de-agendamento-whatsapp/', 'Como funciona o lembrete de agendamento pelo WhatsApp'), ('/blog/reduzir-faltas-no-show-agenda-online/', 'Como reduzir faltas no salão com a agenda online')],
             'img': (I + 'sistema-para-salao-de-beleza-lembrete-whatsapp-aurora-premium.webp', ''),
         },
         {
@@ -123,7 +119,7 @@ APP = {
     'hero': {
         'h1': 'Aplicativo para salão de beleza: agenda, clientes e caixa no celular',
         'lead': 'O Aurora Premium é um aplicativo para salão de beleza disponível no Google Play para Android. Pelo celular você acompanha a agenda, o caixa do dia e as clientes, e cada profissional vê os próprios horários e a própria comissão.',
-        'sub': 'É o mesmo sistema que a recepção usa no computador: o que entra no balcão aparece no celular na hora. No iPhone, a versão da App Store está em revisão na Apple; enquanto isso, o sistema abre no navegador do iPhone.',
+        'sub': 'É o mesmo sistema que a recepção usa no computador: o que entra no balcão aparece no celular na hora. O aplicativo é para Android; a versão para iPhone ainda não está na App Store.',
         'rodape': 'Baixe o aplicativo, entre com o mesmo e-mail da conta e o seu salão já aparece.',
         'img': (I + 'aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp', ''), 'retrato': True,
     },
@@ -159,7 +155,7 @@ APP = {
             'id': 'cliente', 'menu': 'Para a cliente',
             'h2': 'Aplicativo de agendamento para salão de beleza: a cliente não instala nada',
             'lead': 'O aplicativo é da equipe. A cliente marca pelo link do salão no navegador e recebe o lembrete no WhatsApp que ela já usa, com o botão para confirmar a presença.',
-            'link': ('/agenda-online-para-salao-de-beleza/', 'Veja como funciona a agenda online para salão de beleza'),
+            'links': [('/agenda-online-para-salao-de-beleza/', 'Veja como funciona a agenda online para salão de beleza'), ('/lembrete-de-agendamento-whatsapp/', 'Lembrete de agendamento pelo WhatsApp')],
             'img': (I + 'sistema-para-salao-de-beleza-lembrete-whatsapp-aurora-premium.webp', ''),
         },
         {
@@ -199,7 +195,7 @@ APP = {
     'faq_h2': 'Perguntas frequentes sobre o aplicativo para salão de beleza',
     'faq': [
         ('O aplicativo para salão de beleza é pago à parte?', 'Não. O aplicativo vem em todos os planos do Aurora Premium, que começam em R$ 39,90 por mês, com 14 dias de teste grátis.'),
-        ('Tem aplicativo para iPhone?', 'A versão para iPhone foi enviada à App Store e está em revisão na Apple. Enquanto isso, quem usa iPhone acessa o mesmo sistema pelo navegador, com as mesmas informações.'),
+        ('Tem aplicativo para iPhone?', 'Ainda não. Por enquanto, o aplicativo do Aurora Premium é para Android e está no Google Play. A versão para iPhone ainda não está disponível na App Store.'),
         ('Cada profissional precisa de um celular próprio?', 'Não é obrigatório. Quem tem celular instala o aplicativo e vê a própria agenda e a comissão; quem não tem consulta pelo computador da recepção.'),
         ('A profissional vê o faturamento do salão?', 'Só se você permitir. As permissões são por perfil, então cada pessoa da equipe vê apenas o que você liberar.'),
         ('O aplicativo avisa quando entra um agendamento?', 'Sim, no Android, se as notificações estiverem ativadas no aparelho. Elas podem ser desligadas a qualquer momento nas configurações do celular.'),
@@ -213,6 +209,7 @@ APP = {
     'ld_sub': 'Aplicativo para salão de beleza',
     'ld_desc': 'Aplicativo Android para salão de beleza: agenda de todas as profissionais, caixa do dia, comissão por profissional, clientes inativas e estoque baixo no celular, com permissões por perfil e notificação de novo agendamento.',
     'ld_os': 'Android',
+    'ld_tipo': 'MobileApplication',
     'ld_features': ['Agenda de todas as profissionais no celular', 'Caixa do dia e comissões da equipe', 'Minhas comissões para cada profissional', 'Permissões por perfil', 'Notificação de novo agendamento no Android', 'Mesmos dados do sistema no computador'],
 }
 
