@@ -206,7 +206,7 @@
           "name": "O Aurora Premium atende convênio odontológico?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim, no atendimento. Você cadastra os convênios aceitos, o convênio de cada paciente com número e validade da carteirinha, e o financeiro separa o que entrou por convênio e por particular. O envio de guias e o faturamento para a operadora continuam no portal de cada convênio."
+            "text": "Sim, na parte do atendimento: os planos aceitos, a carteirinha de cada paciente e o caixa separado entre plano e particular. Guias e faturamento para a operadora continuam no portal de cada plano odontológico."
           }
         },
         {
@@ -222,7 +222,7 @@
           "name": "Qual a diferença entre programa, software e aplicativo para dentista?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Na prática, são nomes diferentes para a mesma ferramenta. O Aurora Premium é um software odontológico que funciona no navegador do computador e do celular: serve como programa na recepção e como aplicativo no celular dos dentistas, sem instalar nada."
+            "text": "Na prática, são nomes diferentes para a mesma ferramenta. O Aurora Premium é um software odontológico usado como programa no computador da recepção e como aplicativo no celular dos dentistas, com o aplicativo Android no Google Play ou pelo navegador. Veja o aplicativo para dentista."
           }
         },
         {
@@ -246,7 +246,7 @@
           "name": "O Aurora Premium emite nota fiscal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Não. O Aurora Premium estima o imposto nos relatórios, e a emissão continua no sistema da prefeitura ou do seu contador. Os relatórios exportam em PDF e Excel."
+            "text": "Não emite. A clínica vê nos relatórios uma estimativa do imposto dos procedimentos, e a nota sai pelo sistema da prefeitura ou pelo contador. Os relatórios saem em PDF e Excel."
           }
         },
         {

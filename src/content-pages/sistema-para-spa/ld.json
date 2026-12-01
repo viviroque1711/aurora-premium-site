@@ -244,6 +244,30 @@
             "@type": "Answer",
             "text": "Sim. A Central de Migração traz clientes, serviços, pacotes, atendimentos e profissionais, e cada migração pode ser revisada ou desfeita."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "O sistema para spa organiza as salas e os terapeutas ao mesmo tempo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. No sistema para spa do Aurora Premium, cada atendimento ocupa um terapeuta e uma sala, e a agenda não deixa marcar dois horários na mesma sala."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O sistema para spa funciona no celular?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Funciona. A recepção usa no computador e cada terapeuta acompanha a própria agenda no celular, pelo aplicativo Android ou pelo navegador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O sistema para spa controla os pacotes de massagem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Controla. O pacote guarda quantas sessões a cliente comprou e quantas já fez, e a falta não desconta sessão."
+          }
         }
       ]
     },
