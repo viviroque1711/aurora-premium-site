@@ -54,7 +54,7 @@
       "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/sistema-para-spa/",
-      "dateModified": "2026-10-13",
+      "dateModified": "2026-12-02",
       "description": "Sistema de gestão para spa e day spa com agenda por sala e terapeuta, pacotes de sessões, lembrete pelo WhatsApp, comissão, estoque e financeiro. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#software"
@@ -171,6 +171,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Sim. Cada sala, cabine ou ofurô é cadastrado com os serviços que comporta, e cada terapeuta tem a própria agenda. O sistema só oferece horários em que a sala e a terapeuta estão livres ao mesmo tempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como organizar a agenda do spa no fim de ano sem conflito de sala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ligue cada serviço à sala que ele usa, mantenha a agenda de cada terapeuta com intervalos e folgas e reserve o tempo de preparo da sala entre um atendimento e outro. No day spa, marque as etapas em sequência, cada uma na sua sala e com a sua terapeuta. No Aurora Premium, a agenda só oferece horários em que a sala e a terapeuta estão livres juntas, e o lembrete pelo WhatsApp sai antes de cada horário, incluído em todos os planos."
           }
         },
         {
