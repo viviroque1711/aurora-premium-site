@@ -70,8 +70,14 @@
         "Aviso de agendamento novo no Android",
         "Mesmos dados do sistema no computador"
       ],
-      "downloadUrl": ["https://play.google.com/store/apps/details?id=com.aurorapremium.app", "https://apps.apple.com/br/app/aurora-premium/id6835588984"],
-      "installUrl": ["https://play.google.com/store/apps/details?id=com.aurorapremium.app", "https://apps.apple.com/br/app/aurora-premium/id6835588984"],
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
+      "installUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
       "publisher": {
         "@id": "https://aurorapremium.com/#org"
       },

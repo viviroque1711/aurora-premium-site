@@ -85,7 +85,7 @@ AGENDA = {
         'lead': 'A agenda é a porta de entrada. O mesmo cadastro alimenta a comissão, o caixa e o aplicativo de cada profissional.',
         'cards': [
             ('Sistema completo para o salão', 'Comissão por serviço, caixa do dia, estoque e relatórios ligados à agenda.', '/sistema-para-salao-de-beleza/', 'Ver o sistema para salão de beleza'),
-            ('Aplicativo no celular', 'A dona acompanha o dia e cada profissional vê a própria agenda pelo aplicativo Android.', '/aplicativo-para-salao-de-beleza/', 'Ver o aplicativo para salão de beleza'),
+            ('Aplicativo no celular', 'A dona acompanha o dia e cada profissional vê a própria agenda pelo aplicativo.', '/aplicativo-para-salao-de-beleza/', 'Ver o aplicativo para salão de beleza'),
             ('Planos', 'A partir de R$ 39,90 por mês para quem atende sozinha e R$ 157 para salões com equipe.', '/planos/', 'Ver os planos'),
         ],
     },
@@ -105,7 +105,7 @@ AGENDA = {
     'ld_nome': 'Aurora Premium',
     'ld_sub': 'Agenda online para salão de beleza',
     'ld_desc': 'Agenda online para salão de beleza com link de agendamento do salão e de cada profissional, coluna por profissional com escala e folgas, recorrência, pacotes de sessões e lembrete pelo WhatsApp com botão de confirmar presença.',
-    'ld_os': 'Web, Android',
+    'ld_os': 'Web, Android, iOS',
     'ld_features': ['Link de agendamento do salão e de cada profissional', 'Coluna por profissional com escala, intervalos e folgas', 'Horários que respeitam a duração de cada serviço', 'Lembrete pelo WhatsApp 24 horas e cerca de 3 horas antes', 'Recorrência e pacotes de sessões', 'Sincronização com o Google Agenda'],
 }
 
@@ -115,11 +115,11 @@ APP = {
     'crumb': 'Aplicativo',
     'play_no_fim': True,
     'title': 'Aplicativo para Salão de Beleza: Agenda no Celular | Aurora Premium',
-    'desc': 'Aplicativo para salão de beleza no Android: agenda da equipe, clientes, comissão e caixa do dia no celular. Baixe no Google Play e teste 14 dias grátis.',
+    'desc': 'Aplicativo para salão de beleza no Android e iPhone: agenda da equipe, clientes, comissão e caixa do dia no celular. Teste 14 dias grátis.',
     'hero': {
         'h1': 'Aplicativo para salão de beleza: agenda, clientes e caixa no celular',
-        'lead': 'O Aurora Premium é um aplicativo para salão de beleza disponível no Google Play para Android. Pelo celular você acompanha a agenda, o caixa do dia e as clientes, e cada profissional vê os próprios horários e a própria comissão.',
-        'sub': 'É o mesmo sistema que a recepção usa no computador: o que entra no balcão aparece no celular na hora. O aplicativo é para Android; a versão para iPhone ainda não está na App Store.',
+        'lead': 'O Aurora Premium é um aplicativo para salão de beleza disponível no Google Play e na App Store. Pelo celular você acompanha a agenda, o caixa do dia e as clientes, e cada profissional vê os próprios horários e a própria comissão.',
+        'sub': 'É o mesmo sistema que a recepção usa no computador: o que entra no balcão aparece no celular na hora. O aplicativo está no Google Play, para Android, e na App Store, para iPhone.',
         'rodape': 'Baixe o aplicativo, entre com o mesmo e-mail da conta e o seu salão já aparece.',
         'img': (I + 'aplicativo-para-salao-de-beleza-visao-do-dia-no-celular-aurora-premium.webp', ''), 'retrato': True,
     },
@@ -195,7 +195,7 @@ APP = {
     'faq_h2': 'Perguntas frequentes sobre o aplicativo para salão de beleza',
     'faq': [
         ('O aplicativo para salão de beleza é pago à parte?', 'Não. O aplicativo vem em todos os planos do Aurora Premium, que começam em R$ 39,90 por mês, com 14 dias de teste grátis.'),
-        ('Tem aplicativo para iPhone?', 'Ainda não. Por enquanto, o aplicativo do Aurora Premium é para Android e está no Google Play. A versão para iPhone ainda não está disponível na App Store.'),
+        ('Tem aplicativo para iPhone?', 'Sim. O aplicativo está na App Store, para iPhone, e no Google Play, para Android. No iPhone, a conta é criada pelo site.'),
         ('Cada profissional precisa de um celular próprio?', 'Não é obrigatório. Quem tem celular instala o aplicativo e vê a própria agenda e a comissão; quem não tem consulta pelo computador da recepção.'),
         ('A profissional vê o faturamento do salão?', 'Só se você permitir. As permissões são por perfil, então cada pessoa da equipe vê apenas o que você liberar.'),
         ('O aplicativo avisa quando entra um agendamento?', 'Sim, no Android, se as notificações estiverem ativadas no aparelho. Elas podem ser desligadas a qualquer momento nas configurações do celular.'),
@@ -203,12 +203,12 @@ APP = {
     ],
     'final': {
         'h2': 'Coloque o salão no seu bolso hoje',
-        'lead': 'Baixe o aplicativo no Google Play, crie a conta com 14 dias grátis e cadastre a equipe.',
+        'lead': 'Crie a conta com 14 dias grátis, baixe o aplicativo e cadastre a equipe.',
     },
     'ld_nome': 'Aurora Premium',
     'ld_sub': 'Aplicativo para salão de beleza',
-    'ld_desc': 'Aplicativo Android para salão de beleza: agenda de todas as profissionais, caixa do dia, comissão por profissional, clientes inativas e estoque baixo no celular, com permissões por perfil e notificação de novo agendamento.',
-    'ld_os': 'Android',
+    'ld_desc': 'Aplicativo para salão de beleza no Android e no iPhone: agenda de todas as profissionais, caixa do dia, comissão por profissional, clientes inativas e estoque baixo no celular, com permissões por perfil e notificação de novo agendamento.',
+    'ld_os': 'Android, iOS',
     'ld_tipo': 'MobileApplication',
     'ld_features': ['Agenda de todas as profissionais no celular', 'Caixa do dia e comissões da equipe', 'Minhas comissões para cada profissional', 'Permissões por perfil', 'Notificação de novo agendamento no Android', 'Mesmos dados do sistema no computador'],
 }

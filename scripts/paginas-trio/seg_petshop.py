@@ -79,7 +79,7 @@ AGENDA = {
         'lead': 'O banho marcado aqui já entra no caixa, na comissão do banhista e no histórico do pet.',
         'cards': [
             ('Sistema para pet shop', 'Cadastro de tutores e pets, estoque, caixa e comissão.', '/sistema-para-pet-shop/', 'Ver o sistema para pet shop'),
-            ('Lembrete pelo WhatsApp', 'Como o tutor confirma o banho com um toque.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
+            ('Aplicativo para pet shop', 'Os banhos do dia, a ficha do pet e a comissão no celular de cada banhista.', '/aplicativo-para-pet-shop/', 'Ver o aplicativo para pet shop'),
             ('Planos', 'A partir de R$ 39,90 por mês para quem atende sozinho e R$ 157 para pet shops com equipe.', '/planos/', 'Ver os planos'),
         ],
     },
@@ -99,7 +99,7 @@ AGENDA = {
     'ld_nome': 'Aurora Premium',
     'ld_sub': 'Agenda para banho e tosa',
     'ld_desc': 'Agenda para banho e tosa com agendamento online pelo link do pet shop, coluna por banhista e tosador, hotelzinho, day care e táxi dog na mesma agenda, pacotes de banho com saldo e lembrete pelo WhatsApp para o tutor.',
-    'ld_os': 'Web, Android',
+    'ld_os': 'Web, Android, iOS',
     'ld_features': ['Agendamento online pelo link do pet shop', 'Coluna por banhista e tosador', 'Hotelzinho, day care e táxi dog na mesma agenda', 'Pacotes de banho com saldo de sessões', 'Banho recorrente', 'Lembrete pelo WhatsApp para o tutor'],
     'og': ('Agenda para|banho e tosa', 'O tutor marca pelo link e recebe o lembrete no WhatsApp', 'agenda-para-banho-e-tosa-sistema-para-pet-shop-aurora-premium.webp', None,
            'Arte de compartilhamento com a agenda de banho e tosa no notebook e o título “Agenda para banho e tosa”'),

@@ -79,7 +79,7 @@ AGENDA = {
         'lead': 'O atendimento marcado aqui abre o prontuário do pet e entra no caixa e na comissão da equipe.',
         'cards': [
             ('Sistema para clínica veterinária', 'Prontuário, carteira de vacinação, estoque e financeiro.', '/sistema-para-clinica-veterinaria/', 'Ver o sistema para clínica veterinária'),
-            ('Lembrete pelo WhatsApp', 'Como o tutor confirma a presença com um toque.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
+            ('Aplicativo para clínica veterinária', 'A agenda de cada veterinário, o tutor e o histórico do pet no celular Android.', '/aplicativo-para-clinica-veterinaria/', 'Ver o aplicativo para clínica veterinária'),
             ('Planos', 'A partir de R$ 39,90 por mês para quem atende sozinho e R$ 157 para clínicas com equipe.', '/planos/', 'Ver os planos'),
         ],
     },
@@ -99,7 +99,7 @@ AGENDA = {
     'ld_nome': 'Aurora Premium',
     'ld_sub': 'Agenda veterinária online',
     'ld_desc': 'Agenda veterinária online com agendamento pelo link da clínica, coluna por veterinário, duração por tipo de atendimento, retorno marcado na saída, alerta de vacina para a clínica e lembrete pelo WhatsApp para o tutor.',
-    'ld_os': 'Web, Android',
+    'ld_os': 'Web, Android, iOS',
     'ld_features': ['Agendamento online pelo link da clínica', 'Coluna por veterinário', 'Duração por consulta, retorno, exame, cirurgia e vacina', 'Retorno marcado na saída da consulta', 'Alerta de vacina no painel da clínica', 'Lembrete pelo WhatsApp para o tutor'],
     'og': ('Agenda veterinária|online', 'Consultas e vacinas por veterinário, com lembrete ao tutor no WhatsApp', 'sistema-para-clinica-veterinaria-site-com-agendamento-aurora-premium.webp', None,
            'Arte de compartilhamento com o site de agendamento da clínica veterinária e o título “Agenda veterinária online”'),
