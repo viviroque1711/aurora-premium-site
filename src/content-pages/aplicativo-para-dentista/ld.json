@@ -51,11 +51,11 @@
       "name": "Aurora Premium",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Aplicativo para dentista",
-      "description": "Aplicativo Android para dentista e clínica odontológica: agenda por dentista, pacientes, retornos, prontuário odontológico e confirmação de consulta pelo WhatsApp no celular, com permissões por perfil.",
-      "operatingSystem": "Android",
+      "description": "Aplicativo para dentista e clínica odontológica no Android e no iPhone: agenda por dentista, pacientes, retornos, prontuário odontológico e confirmação de consulta pelo WhatsApp no celular, com permissões por perfil.",
+      "operatingSystem": "Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/aplicativo-para-dentista/",
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-06",
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "BRL",
@@ -70,8 +70,14 @@
         "Confirmação de consulta pelo WhatsApp",
         "Permissões por perfil"
       ],
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
+      "installUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
       "publisher": {
         "@id": "https://aurorapremium.com/#org"
       },
@@ -151,7 +157,7 @@
           "name": "Tem aplicativo para dentista no iPhone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ainda não. O aplicativo é para Android, no Google Play, e a versão para iPhone ainda não está disponível na App Store."
+            "text": "Tem. O aplicativo está na App Store, para iPhone, e no Google Play, para Android. No iPhone, a conta é aberta pelo site."
           }
         },
         {

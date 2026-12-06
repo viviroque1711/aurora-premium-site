@@ -99,7 +99,7 @@ AGENDA = {
     'ld_nome': 'Aurora Premium',
     'ld_sub': 'Agenda veterinária online',
     'ld_desc': 'Agenda veterinária online com agendamento pelo link da clínica, coluna por veterinário, duração por tipo de atendimento, retorno marcado na saída, alerta de vacina para a clínica e lembrete pelo WhatsApp para o tutor.',
-    'ld_os': 'Web, Android',
+    'ld_os': 'Web, Android, iOS',
     'ld_features': ['Agendamento online pelo link da clínica', 'Coluna por veterinário', 'Duração por consulta, retorno, exame, cirurgia e vacina', 'Retorno marcado na saída da consulta', 'Alerta de vacina no painel da clínica', 'Lembrete pelo WhatsApp para o tutor'],
     'og': ('Agenda veterinária|online', 'Consultas e vacinas por veterinário, com lembrete ao tutor no WhatsApp', 'sistema-para-clinica-veterinaria-site-com-agendamento-aurora-premium.webp', None,
            'Arte de compartilhamento com o site de agendamento da clínica veterinária e o título “Agenda veterinária online”'),

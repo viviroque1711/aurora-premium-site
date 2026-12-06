@@ -51,7 +51,7 @@
       "name": "Aurora Premium para esmalteria",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Sistema de gestão para esmalteria e nail designer",
-      "operatingSystem": "Web, Android",
+      "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/sistema-para-esmalteria/",
       "dateModified": "2026-10-13",
@@ -173,7 +173,7 @@
           "name": "Tem aplicativo para manicure?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. O Aurora Premium tem aplicativo para Android no Google Play, e cada manicure vê a própria agenda, os próximos horários e a comissão a receber. A versão para iPhone ainda não está disponível na App Store; quem preferir usa o mesmo sistema pelo navegador. Veja o aplicativo para manicure."
+            "text": "Sim. O Aurora Premium tem aplicativo no Google Play e na App Store, e cada manicure vê a própria agenda, os próximos horários e a comissão a receber. O aplicativo também está na App Store, para iPhone; quem preferir usa o mesmo sistema pelo navegador. Veja o aplicativo para manicure."
           }
         },
         {

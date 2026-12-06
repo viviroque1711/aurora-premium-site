@@ -19,6 +19,8 @@ import re as _re
 _ST = open(os.path.join(RAIZ, 'src', 'data', 'stores.mjs')).read()
 PLAY = _re.search(r"googlePlay:\s*\{[\s\S]*?url:\s*'([^']+)'", _ST).group(1)  # sempre o endereço de stores.mjs
 PLAY_LIVE = bool(_re.search(r"googlePlay:\s*\{[\s\S]*?live:\s*true", _ST))
+AS_URL = _re.search(r"appStore:\s*\{[\s\S]*?url:\s*'([^']+)'", _ST).group(1)
+AS_LIVE = bool(_re.search(r"appStore:\s*\{[\s\S]*?live:\s*true", _ST))
 OG_ALTS = json.load(open(os.path.join(RAIZ, 'scripts', 'og-alts.json')))
 SEGMENTOS = ['salao']
 
@@ -56,11 +58,17 @@ def cta(p, branco=False, extra=''):
 
 
 def selo_play(slug, local='pagina'):
-    if not PLAY_LIVE:
+    if not PLAY_LIVE and not AS_LIVE:
         return ''
-    return (f'<a class="play-badge" href="{esc(play_link(slug, local))}" rel="noopener" style="display:inline-block;margin-top:4px">'
+    play = (f'<a class="play-badge" href="{esc(play_link(slug, local))}" rel="noopener" style="display:inline-{"flex" if AS_LIVE else "block;margin-top:4px"}">'
             f'<img src="/img/selo-google-play-pt-br.png" width="646" height="250" style="width:168px;height:auto" '
-            f'loading="lazy" decoding="async" alt="Disponível no Google Play"></a>')
+            f'loading="lazy" decoding="async" alt="Disponível no Google Play"></a>') if PLAY_LIVE else ''
+    if not AS_LIVE:
+        return play
+    apple = (f'<a class="app-store-badge" href="{esc(AS_URL)}" rel="noopener" style="display:inline-flex">'
+             f'<img src="/img/selo-app-store-pt-br.svg" width="120" height="40" style="width:auto;height:48px" '
+             f'loading="lazy" decoding="async" alt="Baixar o Aurora Premium na App Store"></a>')
+    return f'<div class="app-badges">{apple}' + (f'\n      {play}' if play else '') + '</div>'
 
 
 ALTS = json.load(open(os.path.join(RAIZ, 'scripts', 'alts.json')))
@@ -264,7 +272,7 @@ def ld(p, data):
         'dateModified': data,
         'offers': {'@type': 'AggregateOffer', 'priceCurrency': 'BRL', 'lowPrice': '39.90', 'url': f'{SITE}/planos/'},
         'featureList': p['ld_features'],
-        **({'downloadUrl': PLAY, 'installUrl': PLAY} if PLAY_LIVE else {}),
+        **(({'downloadUrl': [PLAY, AS_URL], 'installUrl': [PLAY, AS_URL]} if (AS_LIVE and 'Web' not in p['ld_os']) else {'downloadUrl': PLAY, 'installUrl': PLAY}) if PLAY_LIVE else {}),
         'publisher': {'@id': f'{SITE}/#org'},
     }
     crumbs = [('Início', f'{SITE}/'), (p['mae'][1], f'{SITE}/{p["mae"][0]}/'), (p['crumb'], url)]

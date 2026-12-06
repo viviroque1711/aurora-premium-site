@@ -99,7 +99,7 @@ AGENDA = {
     'ld_nome': 'Aurora Premium',
     'ld_sub': 'Agenda para banho e tosa',
     'ld_desc': 'Agenda para banho e tosa com agendamento online pelo link do pet shop, coluna por banhista e tosador, hotelzinho, day care e táxi dog na mesma agenda, pacotes de banho com saldo e lembrete pelo WhatsApp para o tutor.',
-    'ld_os': 'Web, Android',
+    'ld_os': 'Web, Android, iOS',
     'ld_features': ['Agendamento online pelo link do pet shop', 'Coluna por banhista e tosador', 'Hotelzinho, day care e táxi dog na mesma agenda', 'Pacotes de banho com saldo de sessões', 'Banho recorrente', 'Lembrete pelo WhatsApp para o tutor'],
     'og': ('Agenda para|banho e tosa', 'O tutor marca pelo link e recebe o lembrete no WhatsApp', 'agenda-para-banho-e-tosa-sistema-para-pet-shop-aurora-premium.webp', None,
            'Arte de compartilhamento com a agenda de banho e tosa no notebook e o título “Agenda para banho e tosa”'),

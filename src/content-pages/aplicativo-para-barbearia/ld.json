@@ -51,8 +51,8 @@
       "name": "Aurora Premium",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Aplicativo para barbearia",
-      "description": "Aplicativo Android para barbearia: agenda dos barbeiros, clientes, comissão por barbeiro e caixa do dia no celular, com permissões por perfil e aviso de agendamento novo.",
-      "operatingSystem": "Android",
+      "description": "Aplicativo para barbearia no Android e no iPhone: agenda dos barbeiros, clientes, comissão por barbeiro e caixa do dia no celular, com permissões por perfil e aviso de agendamento novo.",
+      "operatingSystem": "Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/aplicativo-para-barbearia/",
       "dateModified": "2026-11-30",
@@ -70,8 +70,14 @@
         "Aviso de agendamento novo no Android",
         "Mesmos dados do sistema no computador"
       ],
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
+      "installUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
       "publisher": {
         "@id": "https://aurorapremium.com/#org"
       },
@@ -156,7 +162,7 @@
           "name": "Tem aplicativo da barbearia para iPhone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ainda não. Por enquanto o aplicativo é para Android, no Google Play; a versão para iPhone ainda não está disponível na App Store."
+            "text": "Sim. O aplicativo está na App Store, para iPhone, e no Google Play, para Android. No iPhone, a conta é criada pelo site."
           }
         },
         {

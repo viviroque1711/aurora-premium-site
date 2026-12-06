@@ -5,7 +5,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import sharp from 'sharp';
 const root = path.resolve(import.meta.dirname, '..'), pub = path.join(root, 'public'), pd = path.join(root, 'src', 'content-pages');
 const SITE = 'https://aurorapremium.com', ORG = SITE + '/#org';
-const NAO = /^(aurora-premium-logo-onda|selo-google-play|og-)/;
+const NAO = /^(aurora-premium-logo-onda|selo-google-play|selo-app-store|og-)/;
 const dec = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const url = (d) => (d === '_home' ? SITE + '/' : `${SITE}/${d.split('__').join('/')}/`);
 let n = 0;

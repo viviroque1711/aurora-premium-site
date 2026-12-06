@@ -51,11 +51,11 @@
       "name": "Aurora Premium",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Aplicativo para clínica veterinária",
-      "description": "Aplicativo Android para clínica veterinária: agenda de consultas, cirurgias e vacinas por veterinário, tutor e histórico do pet, projeção de caixa e comissão no celular, com permissões por perfil.",
-      "operatingSystem": "Android",
+      "description": "Aplicativo para clínica veterinária no Android e no iPhone: agenda de consultas, cirurgias e vacinas por veterinário, tutor e histórico do pet, projeção de caixa e comissão no celular, com permissões por perfil.",
+      "operatingSystem": "Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/aplicativo-para-clinica-veterinaria/",
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-06",
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "BRL",
@@ -70,8 +70,14 @@
         "Permissões por perfil",
         "Aviso de agendamento novo no Android"
       ],
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
+      "installUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
       "publisher": {
         "@id": "https://aurorapremium.com/#org"
       },
@@ -151,7 +157,7 @@
           "name": "Tem aplicativo da clínica veterinária para iPhone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ainda não. O aplicativo é para Android, no Google Play, e a versão para iPhone ainda não está disponível na App Store."
+            "text": "Sim. O aplicativo está na App Store, para iPhone, e no Google Play, para Android. No iPhone, a conta da clínica é criada pelo site."
           }
         },
         {

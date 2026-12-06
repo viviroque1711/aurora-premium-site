@@ -51,7 +51,7 @@
       "name": "Aurora Premium para designer de sobrancelhas",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Sistema de gestão para designer de sobrancelhas e estúdio de sobrancelhas",
-      "operatingSystem": "Web, Android",
+      "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/agenda-para-designer-de-sobrancelhas/",
       "dateModified": "2026-10-13",
@@ -173,7 +173,7 @@
           "name": "Tem aplicativo para designer de sobrancelhas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. O Aurora Premium tem aplicativo para Android no Google Play: a designer vê a agenda, a ficha e as fotos das clientes no celular. A versão para iPhone ainda não está disponível na App Store, e quem preferir usa o mesmo sistema pelo navegador. Veja o aplicativo para designer de sobrancelhas."
+            "text": "Sim. O Aurora Premium tem aplicativo no Google Play, para Android, e na App Store, para iPhone: a designer vê a agenda, a ficha e as fotos das clientes no celular. Quem preferir usa o mesmo sistema pelo navegador. Veja o aplicativo para designer de sobrancelhas."
           }
         },
         {

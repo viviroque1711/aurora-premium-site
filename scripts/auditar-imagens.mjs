@@ -51,7 +51,7 @@ const PROIBIDO_ALT = {
 const familia = (s) => (BELEZA.includes(s) ? 'beleza' : SAUDE.includes(s) ? 'saude' : ANIMAL.includes(s) ? 'animal' : null);
 const segOfDir = (d) => (SEG_DIR.find(([, re]) => re.test(d)) || [null])[0];
 const segsOfFile = (f) => Object.entries(SEG_FILE).filter(([, re]) => re.test(f)).map(([k]) => k);
-const NAO_CONTEUDO = /^(aurora-premium-logo-onda|selo-google-play|og-)/; // fora do escopo
+const NAO_CONTEUDO = /^(aurora-premium-logo-onda|selo-google-play|selo-app-store|og-)/; // fora do escopo
 const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 

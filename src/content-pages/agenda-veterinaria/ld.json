@@ -52,10 +52,10 @@
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Agenda veterinária online",
       "description": "Agenda veterinária online com agendamento pelo link da clínica, coluna por veterinário, duração por tipo de atendimento, retorno marcado na saída, alerta de vacina para a clínica e lembrete pelo WhatsApp para o tutor.",
-      "operatingSystem": "Web, Android",
+      "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/agenda-veterinaria/",
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-06",
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "BRL",

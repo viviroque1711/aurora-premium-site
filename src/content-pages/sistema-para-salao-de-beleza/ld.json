@@ -52,7 +52,7 @@
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Sistema de gestão para salão de beleza",
       "description": "Sistema de gestão para salão de beleza com agenda online, confirmação de horário pelo WhatsApp, comissão por serviço, controle financeiro e estoque. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
-      "operatingSystem": "Web, Android",
+      "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/sistema-para-salao-de-beleza/",
       "dateModified": "2026-11-25",
@@ -215,7 +215,7 @@
           "name": "Existe aplicativo para salão de beleza no celular?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. O Aurora Premium tem aplicativo para Android no Google Play, e a versão para iPhone ainda não está disponível na App Store. Cada profissional acompanha a própria agenda e as comissões pelo celular, e quem preferir usa o mesmo sistema pelo navegador, sem instalar nada. Veja o aplicativo para salão de beleza."
+            "text": "Sim. O Aurora Premium tem aplicativo no Google Play e na App Store. Cada profissional acompanha a própria agenda e as comissões pelo celular, e quem preferir usa o mesmo sistema pelo navegador, sem instalar nada. Veja o aplicativo para salão de beleza."
           }
         },
         {
