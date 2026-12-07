@@ -54,7 +54,7 @@
       "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/agenda-para-designer-de-sobrancelhas/",
-      "dateModified": "2026-10-13",
+      "dateModified": "2026-12-07",
       "description": "Sistema para designer de sobrancelhas e estúdio de sobrancelhas com agenda por profissional, agendamento online, lembrete pelo WhatsApp, retorno no intervalo de cada cliente, ficha de anamnese com fotos de antes e depois, comissão, caixa, estoque de henna e pigmentos e relatórios com IA. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#software"
@@ -182,6 +182,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Com o pacote de sessões você define o intervalo em dias, por exemplo 20 para design com henna, e a próxima sessão entra na agenda quando a anterior é concluída. A tela de retenção mostra quem está há 30 ou 60 dias sem voltar, pronta para chamar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como reduzir faltas na agenda de designer de sobrancelhas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para reduzir faltas na agenda de designer de sobrancelhas, lembre a cliente no momento certo e deixe a confirmação fácil: no Aurora Premium, o lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, com serviço, horário e endereço, e a cliente confirma a presença pela mensagem. Também ajuda deixar a cliente marcar sozinha pelo link, registrar quem não compareceu e encerrar cada atendimento com o retorno já marcado. O sinal pelo Pix do estúdio é opcional: o mais equilibrado é pedir só de quem já faltou mais de uma vez. Veja 9 ações contra as faltas (https://aurorapremium.com/blog/reduzir-faltas-no-show-agenda-online/)."
           }
         },
         {
