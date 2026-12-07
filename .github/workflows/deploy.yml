@@ -34,6 +34,10 @@ jobs:
       - name: Auditoria das páginas
         run: node scripts/auditar-paginas.mjs
       - run: npm run build
+      - name: Navegador para a auditoria de lojas e navegação
+        run: npx playwright install --with-deps chromium
+      - name: Auditoria de lojas e navegação (selos, links das lojas, QR Code, menu, telas de computador e celular)
+        run: node scripts/auditar-lojas.mjs
       - name: Checa que os robôs de busca e de IA entram em todo o site (só em produção)
         if: env.SITE_ENV == 'production'
         run: node scripts/check-robots.mjs dist

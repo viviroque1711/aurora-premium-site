@@ -28,6 +28,13 @@ Consult these guides before working on related tasks:
 O `node scripts/auditar-paginas.mjs` passa a ser portão quando entrar no `deploy.yml`. Até lá, nenhuma mudança pode aumentar o número de falhas dele.
 Não publique e não faça merge sem aprovação expressa da Viviane.
 
+**Lojas, selos, QR Code e menu (auditoria de 06/12/2026)**
+- `node scripts/auditar-lojas.mjs` (depois do build; também roda no `deploy.yml`) abre todas as páginas no computador e no celular e reprova: link de loja diferente de `stores.mjs`, selo que não é o oficial, selos fora de nível ou de tamanhos visíveis diferentes, selo saindo da tela, rolagem lateral, link interno quebrado, página fora do menu e do rodapé, página a mais de 2 cliques da inicial, QR Code que não leva a /app/ ou sem o texto, QR aparecendo no celular, `llms.txt` falando só de Android.
+- Página nova de agenda ou de aplicativo: acrescentar `agenda`/`app` no segmento em `src/data/nav.mjs` (entra sozinha no menu Segmentos e no rodapé "Agenda e aplicativo").
+- O PNG oficial do Google tem margem transparente (arte = 76,8% da altura): para a mesma altura visível, imagem do Google = altura da Apple ÷ 0,768 (ex.: 40 px Apple = 52 px Google).
+- QR Code: um só, gerado no build (`src/lib/qr.mjs`), leva a `/app/` (`src/pages/app.astro`), que manda o iPhone para a App Store e o Android para o Google Play. Só aparece no computador. Não trocar o endereço /app/: ele pode estar impresso.
+- No computador, a página da App Store não oferece download (só "Compartilhar"): é assim na Apple; o caminho do computador para o celular é o QR Code.
+
 **Imagens**
 - Abra e veja cada imagem antes de usar. Nada é dado como pronto sem o arquivo aberto.
 - Nome: `busca-o-que-mostra-aurora-premium.webp`, em minúsculas, sem acento, com hífens. A marca só no fim.
