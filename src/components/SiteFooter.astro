@@ -1,6 +1,9 @@
 ---
 // Rodapé único do site (todas as páginas).
-import { SEGMENTOS, REDES, PLATAFORMA, WHATSAPP, EMAIL, EMPRESA, SOCIAL } from '../data/nav.mjs';
+import { SEGMENTOS, REDES, PLATAFORMA, WHATSAPP, EMAIL, EMPRESA, SOCIAL, AGENDA_E_APP } from '../data/nav.mjs';
+import { blocoQr } from '../lib/qr.mjs';
+import { lojasAtivas } from '../data/stores.mjs';
+const temLoja = lojasAtivas().length > 0;
 import { u } from '../lib/url.mjs';
 import StoreBadges from './StoreBadges.astro';
 
@@ -17,6 +20,7 @@ const updatedBr = `${d}/${m}/${y}`;
       </a>
       <p>O Aurora Premium é um sistema de agendamento online e gestão para salões, barbearias, clínicas e pet shops.</p>
       <StoreBadges />
+      {temLoja && <Fragment set:html={blocoQr('app-qr--rodape')} />}
       {SOCIAL.map((l) => (
         <a class="ap-footer-insta" href={l.href} rel="noopener me" target="_blank" aria-label={l.label}>
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>
@@ -32,6 +36,10 @@ const updatedBr = `${d}/${m}/${y}`;
     <nav class="ap-footer-col" aria-label="Segmentos">
       <p class="ap-footer-h">Segmentos</p>
       <ul>{SEGMENTOS.map((l) => <li><a href={u(l.href)}>{l.label}</a></li>)}</ul>
+    </nav>
+    <nav class="ap-footer-col" aria-label="Agenda e aplicativo por segmento">
+      <p class="ap-footer-h">Agenda e aplicativo</p>
+      <ul>{AGENDA_E_APP.map((l) => <li><a href={u(l.href)}>{l.label}</a></li>)}</ul>
     </nav>
     <nav class="ap-footer-col" aria-label="Redes e franquias">
       <p class="ap-footer-h">Redes e franquias</p>
