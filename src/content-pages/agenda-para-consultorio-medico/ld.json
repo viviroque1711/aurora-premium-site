@@ -54,7 +54,7 @@
       "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/agenda-para-consultorio-medico/",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-09",
       "description": "Sistema de gestão para clínica médica e consultório com agenda médica online, confirmação pelo WhatsApp, prontuário do paciente, convênios, retorno, comissão, estoque e financeiro. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#software"
@@ -200,6 +200,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "O encaixe só cabe onde existe horário livre de verdade. Defina a duração de cada tipo de atendimento, como consulta, retorno e exame, e os intervalos de cada médico; assim a recepção vê na hora onde o paciente cabe, sem empurrar os próximos. Confirme as consultas na véspera pelo WhatsApp: quem avisa que não vem abre espaço para um encaixe. No Aurora Premium, cada médico tem a própria coluna, consultas, retornos e exames têm duração própria e a agenda não deixa marcar dois pacientes no mesmo horário."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como evitar faltas de pacientes nas férias de fim de ano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para evitar faltas de pacientes nas férias de fim de ano, abra a agenda de dezembro e janeiro com antecedência, lembre cada consulta duas vezes pelo WhatsApp e pergunte da viagem antes de marcar o retorno. Nesse período as faltas sobem: um levantamento da Linx publicado pela Medicina S/A em 2023 apontou quase 40% em dezembro e janeiro, contra cerca de 24% no resto do ano. Defina a escala e as folgas de cada médico e bloqueie os feriados, para o paciente só ver horário que existe. Ligue para quem faltou e deixe o paciente marcar pelo site da clínica, a qualquer hora. No Aurora Premium, o lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, incluído em todos os planos, e quem faltou duas vezes aparece no painel do dia da recepção. Veja mais jeitos de reduzir faltas (https://aurorapremium.com/blog/reduzir-faltas-no-show-agenda-online/)."
           }
         },
         {
