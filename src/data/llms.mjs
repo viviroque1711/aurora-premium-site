@@ -18,6 +18,7 @@ export const LLMS_INTRO = {
 export const LLMS = {
   '/': { group: 0, entrega: "Sistema de agendamento online e gestão para salões, barbearias, clínicas e pet shops: agenda, WhatsApp, comissão, financeiro, gestão de suprimentos (estoque e fornecedores) e site com agendamento." },
   '/planos/': { group: 0, entrega: 'Solo R$ 39,90, Essential R$ 157, Growth R$ 497, Scale R$ 1.197, Enterprise sob consulta; 14 dias grátis.' },
+  '/segmentos/': { group: 1, entrega: 'Página de escolha de segmento do Aurora Premium: salão, barbearia, clínica de estética, sobrancelhas, esmalteria, spa, pet shop, veterinária, odontológica, consultório e redes, cada um com agenda online, confirmação pelo WhatsApp e gestão; teste 14 dias grátis.' },
   '/sistema-para-salao-de-beleza/': { group: 1, entrega: "Agenda online, confirmação pelo WhatsApp, comissão, financeiro, gestão de suprimentos (estoque e fornecedores) e relatórios com IA." },
   '/agenda-online-para-salao-de-beleza/': { group: 1, entrega: "Agenda online para salão de beleza: link de agendamento do salão e de cada profissional, coluna por profissional com escala e folgas, recorrência e pacotes de sessões e lembrete pelo WhatsApp 24 horas e cerca de 3 horas antes, com botão de confirmar." },
   '/aplicativo-para-salao-de-beleza/': { group: 1, entrega: "Aplicativo para salão de beleza no Android e no iPhone (Google Play e App Store): agenda da equipe, caixa do dia, comissões, clientes inativas e estoque baixo no celular, com permissões por perfil." },
