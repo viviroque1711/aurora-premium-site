@@ -54,7 +54,7 @@
       "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/agenda-para-clinica-odontologica/",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-14",
       "description": "Sistema de gestão para clínica odontológica e consultório com agenda por dentista e cadeira, confirmação pelo WhatsApp, odontograma, prontuário com radiografias, plano de tratamento, convênios, comissão, suprimentos e financeiro. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#software"
@@ -199,6 +199,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Confirme a consulta na véspera pelo WhatsApp, marque a próxima etapa do tratamento antes de o paciente sair e acompanhe de perto quem faltou. No Aurora Premium, o lembrete com botão para confirmar a presença vem em todos os planos, quem faltou duas vezes em tratamento aparece no painel do dia da recepção e a lista de quem não volta há 30 ou 60 dias fica pronta para chamar pelo WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como confirmar consulta odontológica pelo WhatsApp sem ligar para cada paciente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deixe o lembrete sair sozinho pelo WhatsApp e ligue só para quem não confirmou. No Aurora Premium, o paciente recebe a mensagem cerca de 24 horas antes e de novo cerca de 3 horas antes da consulta, com o dentista, o dia e o horário, e toca em Confirmar presença: a consulta passa de pendente para confirmada na agenda, sem ninguém digitar. No fim da tarde, a recepção abre a agenda de amanhã e telefona apenas para quem ficou pendente; se o paciente não puder vir, a consulta muda de dia nessa ligação e o horário volta para a agenda. Quem faltou duas vezes em tratamento aparece no painel da recepção. O lembrete pelo WhatsApp está incluído em todos os planos."
           }
         },
         {
