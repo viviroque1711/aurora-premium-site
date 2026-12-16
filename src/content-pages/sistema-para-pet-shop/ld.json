@@ -54,7 +54,7 @@
       "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/sistema-para-pet-shop/",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-16",
       "description": "Sistema de gestão para pet shop e banho e tosa com agenda online, lembrete pelo WhatsApp, cadastro de tutores e pets, estoque, financeiro e comissão. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#software"
@@ -195,6 +195,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Sim. O pacote controla o saldo de sessões, e falta ou cancelamento não consome sessão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como fazer o tutor voltar todo mês para o banho e tosa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Marque o próximo banho antes de o pet ir embora e lembre o tutor na hora certa. Anote na ficha o ciclo de banho de cada pet, que muda com o porte, a pelagem e a rotina do tutor, ofereça pacote de banhos e chame de volta quem passou do ciclo. No Aurora Premium, o banho de toda semana fica no automático com agendamentos recorrentes, o pacote controla o saldo de sessões, o lembrete pelo WhatsApp sai cerca de 24 horas e de novo cerca de 3 horas antes de cada horário, em todos os planos, e os tutores aparecem separados por quem voltou há pouco, há 30 dias e há mais de 60, numa lista pronta para chamar de volta."
           }
         },
         {
