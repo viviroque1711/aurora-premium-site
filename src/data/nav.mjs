@@ -1,16 +1,24 @@
 // Links da moldura (cabeçalho e rodapé). Um lugar só: mudou uma página de segmento, muda aqui.
+// agenda/app: páginas próprias de agenda e de aplicativo do segmento (06/12/2026: aparecem no menu e no rodapé,
+// porque sem isso o visitante não encontrava as páginas novas; a auditoria de lojas reprova página fora do menu e do rodapé).
 export const SEGMENTOS = [
-  { label: 'Salões de beleza', href: '/sistema-para-salao-de-beleza/' },
-  { label: 'Barbearias', href: '/sistema-para-barbearia/' },
-  { label: 'Clínicas de estética', href: '/sistema-para-clinica-de-estetica/' },
-  { label: 'Clínicas odontológicas', href: '/agenda-para-clinica-odontologica/' },
+  { label: 'Salões de beleza', href: '/sistema-para-salao-de-beleza/', agenda: '/agenda-online-para-salao-de-beleza/', app: '/aplicativo-para-salao-de-beleza/', nome: 'salão de beleza' },
+  { label: 'Barbearias', href: '/sistema-para-barbearia/', agenda: '/agenda-para-barbearia/', app: '/aplicativo-para-barbearia/', nome: 'barbearia' },
+  { label: 'Clínicas de estética', href: '/sistema-para-clinica-de-estetica/', app: '/aplicativo-para-clinica-de-estetica/', nome: 'clínica de estética' },
+  { label: 'Clínicas odontológicas', href: '/agenda-para-clinica-odontologica/', app: '/aplicativo-para-dentista/', nome: 'dentista' },
   { label: 'Consultórios médicos', href: '/agenda-para-consultorio-medico/' },
-  { label: 'Esmalterias', href: '/sistema-para-esmalteria/' },
-  { label: 'Designers de sobrancelha', href: '/agenda-para-designer-de-sobrancelhas/' },
+  { label: 'Esmalterias', href: '/sistema-para-esmalteria/', agenda: '/agenda-para-manicure/', app: '/aplicativo-para-manicure/', nome: 'manicure' },
+  { label: 'Designers de sobrancelha', href: '/agenda-para-designer-de-sobrancelhas/', app: '/aplicativo-para-designer-de-sobrancelhas/', nome: 'designer de sobrancelhas' },
   { label: 'Spas', href: '/sistema-para-spa/' },
-  { label: 'Clínicas veterinárias', href: '/sistema-para-clinica-veterinaria/' },
-  { label: 'Pet shops', href: '/sistema-para-pet-shop/' },
+  { label: 'Clínicas veterinárias', href: '/sistema-para-clinica-veterinaria/', agenda: '/agenda-veterinaria/', app: '/aplicativo-para-clinica-veterinaria/', nome: 'clínica veterinária', agendaLabel: 'Agenda veterinária' },
+  { label: 'Pet shops', href: '/sistema-para-pet-shop/', agenda: '/agenda-para-banho-e-tosa/', app: '/aplicativo-para-pet-shop/', nome: 'pet shop', agendaLabel: 'Agenda para banho e tosa' },
 ];
+
+/** Lista do rodapé "Agenda e aplicativo": nomes completos (bom para quem lê e para o Google). */
+export const AGENDA_E_APP = SEGMENTOS.flatMap((s) => [
+  ...(s.agenda ? [{ label: s.agendaLabel || (s.agenda.startsWith('/agenda-online') ? `Agenda online para ${s.nome}` : `Agenda para ${s.nome}`), href: s.agenda }] : []),
+  ...(s.app ? [{ label: `Aplicativo para ${s.nome}`, href: s.app }] : []),
+]);
 
 export const REDES_HUB = { label: 'Redes e franquias', href: '/sistema-para-rede-de-saloes-e-clinicas/' };
 
@@ -46,6 +54,7 @@ export const MODULOS = [
 export const PLATAFORMA = [
   { label: 'Módulos', href: '/modulos/' },
   { label: 'Diferenciais', href: '/diferenciais/' },
+  { label: 'Lembrete pelo WhatsApp', href: '/lembrete-de-agendamento-whatsapp/' },
   { label: 'Perguntas frequentes', href: '/faq/' },
   { label: 'Blog', href: '/blog/' },
   { label: 'Planos', href: '/planos/' },

@@ -23,7 +23,17 @@ const pagina = paginaParaMedicao(Astro.url.pathname);
         <button type="button" class="ap-dd-btn" aria-expanded="false" aria-controls="ap-seg-menu" data-ap-dd>Segmentos</button>
         <div class="ap-dd-panel" id="ap-seg-menu" hidden>
           <ul>
-            {SEGMENTOS.map((s) => <li><a href={u(s.href)}>{s.label}</a></li>)}
+            {SEGMENTOS.map((s) => (
+              <li class="ap-dd-seg">
+                <a href={u(s.href)}>{s.label}</a>
+                {(s.agenda || s.app) && (
+                  <span class="ap-dd-sub">
+                    {s.agenda && <a href={u(s.agenda)} aria-label={`Agenda para ${s.nome}`}>Agenda</a>}
+                    {s.app && <a href={u(s.app)} aria-label={`Aplicativo para ${s.nome}`}>App</a>}
+                  </span>
+                )}
+              </li>
+            ))}
           </ul>
           <a class="ap-dd-all" href={u(REDES_HUB.href)}>Redes e franquias</a>
         </div>
@@ -64,7 +74,17 @@ const pagina = paginaParaMedicao(Astro.url.pathname);
       <div class="ap-menu-mobile">
         <p class="ap-menu-h">Segmentos</p>
         <ul>
-          {SEGMENTOS.map((s) => <li><a href={u(s.href)}>{s.label}</a></li>)}
+          {SEGMENTOS.map((s) => (
+            <li class="ap-m-seg">
+              <a href={u(s.href)}>{s.label}</a>
+              {(s.agenda || s.app) && (
+                <span class="ap-m-sub">
+                  {s.agenda && <a href={u(s.agenda)} aria-label={`Agenda para ${s.nome}`}>Agenda</a>}
+                  {s.app && <a href={u(s.app)} aria-label={`Aplicativo para ${s.nome}`}>App</a>}
+                </span>
+              )}
+            </li>
+          ))}
           <li><a href={u(REDES_HUB.href)}>Redes e franquias</a></li>
         </ul>
         <ul class="ap-menu-main">
