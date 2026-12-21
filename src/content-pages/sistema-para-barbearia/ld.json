@@ -54,7 +54,7 @@
       "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/sistema-para-barbearia/",
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-21",
       "description": "Sistema de gestão para barbearia com agenda online por barbeiro, lembrete pelo WhatsApp, comissão, caixa, estoque e fidelização de clientes. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#software"
@@ -182,6 +182,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Marque o próximo corte antes de o cliente sair, lembre o horário na véspera pelo WhatsApp e chame quem passou de 30 dias sem cortar. No Aurora Premium, o agendamento recorrente reserva o próximo horário de quem corta a cada 15 dias, o lembrete com o botão para confirmar vem em todos os planos e a lista de quem está há 30 ou 60 dias sem voltar fica pronta para chamar pelo WhatsApp. O histórico mostra o barbeiro e o serviço preferidos, e o programa de pontos e a mensagem de aniversário dão um motivo para voltar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como encher a agenda da barbearia em janeiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Marque o corte de janeiro enquanto o cliente de dezembro ainda está na cadeira: quem cortou perto do Natal precisa de outro corte logo depois das festas. No Aurora Premium, quem corta a cada 15 dias fica com horário recorrente, a folga de cada barbeiro nas festas não aparece no link de agendamento e o cliente novo marca sozinho pela bio do Instagram ou pelo QR code no espelho. O lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, em todos os planos, e a lista de quem passou de 30 ou 60 dias sem cortar mostra quem chamar primeiro."
           }
         },
         {
