@@ -54,7 +54,7 @@
       "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/sistema-para-clinica-veterinaria/",
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "description": "Sistema de gestão para clínica veterinária com agenda de consultas, lembrete pelo WhatsApp, prontuário do pet, controle de vacinas, estoque e financeiro. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#software"
@@ -187,6 +187,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Anote a data do próximo reforço em cada vacina, confira toda semana o que vai vencer e chame o tutor já com duas opções de horário. No Aurora Premium, a carteira de vacinação fica no prontuário do pet e o alerta de vacina aparece no painel da clínica antes do vencimento; o aviso ao tutor é feito pela recepção. Com o horário marcado, o lembrete pelo WhatsApp sai sozinho 24 horas antes, com um botão para o tutor confirmar a presença."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como organizar a agenda da clínica veterinária no fim de ano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Abra horários antes das viagens, chame quem tem vacina vencendo até janeiro e guarde espaço de encaixe nos dias de festa, quando a comida da ceia e as fugas por medo dos fogos levam mais pets à clínica. No Aurora Premium, os horários e as folgas de cada veterinário ficam na agenda e o link de agendamento mostra só os horários livres, o painel mostra as vacinas que vão vencer e o encaixe de urgência é criado com um clique, sem sobrepor outro horário. O lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, em todos os planos, e em janeiro a lista de tutores com 30 e 60 dias sem voltar mostra quem chamar primeiro."
           }
         },
         {
