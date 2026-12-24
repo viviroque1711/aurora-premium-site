@@ -183,6 +183,30 @@
             "@type": "Answer",
             "text": "Sim. O plano para quem atende sozinho começa em R$ 39,90 por mês, com agenda, lembrete pelo WhatsApp e pacientes no celular."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é o melhor aplicativo para dentista?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O melhor é o que junta agenda, prontuário e confirmação de consulta e funciona igual no celular e no computador. O Aurora Premium reúne os três e pode ser testado por 14 dias, sem cartão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os dados dos pacientes ficam protegidos no celular?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Os dados trafegam criptografados, cada pessoa vê só o que o perfil dela permite, e o Aurora Premium segue a LGPD."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para usar o aplicativo e o computador ao mesmo tempo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. É a mesma conta, e o que a recepção marca aparece para o dentista."
+          }
         }
       ]
     },

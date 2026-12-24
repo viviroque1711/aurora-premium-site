@@ -223,6 +223,22 @@
             "@type": "Answer",
             "text": "Não. Você configura uma vez e o lembrete sai para todos os agendamentos, inclusive os que o cliente marca sozinho pela página de agendamento online."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "O cliente consegue remarcar pelo lembrete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O botão do lembrete serve para confirmar a presença. Para trocar o horário, o cliente fala com o seu negócio, por isso vale colocar o telefone no texto da mensagem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como sei quem confirmou o horário?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quando o cliente toca no botão, a confirmação aparece na agenda. Assim, a recepção liga só para quem ainda não respondeu."
+          }
         }
       ]
     },
@@ -230,7 +246,7 @@
       "@type": "WebPage",
       "@id": "https://aurorapremium.com/lembrete-de-agendamento-whatsapp/#webpage",
       "url": "https://aurorapremium.com/lembrete-de-agendamento-whatsapp/",
-      "name": "Lembrete pelo WhatsApp incluído em todos os planos | Aurora Premium",
+      "name": "Lembrete de Agendamento pelo WhatsApp Incluído | Aurora Premium",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#website"
