@@ -487,3 +487,56 @@ body.ap-has-wa { padding-bottom: calc(56px + 20px + env(safe-area-inset-bottom, 
 .ap-stores li { display: flex; align-items: center; }
 /* os dois selos juntos, na mesma linha, centralizados */
 .app-badges { flex-basis: 100%; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 12px; }
+
+/* ===== 06/12/2026 (auditoria de lojas e navegação) =====
+   Selos sempre juntos, lado a lado e na MESMA altura visível. O PNG oficial do Google tem margem transparente
+   (a arte ocupa 76,8% da altura): Google com 52px de imagem = 40px visíveis = App Store com 40px. */
+.ap-stores { flex-wrap: nowrap; align-items: center; gap: 10px; }
+.ap-stores li { flex: none; }
+.ap-store-selo { min-height: 0; }
+.ap-store-selo img, .ap-appstrip .ap-store-selo img { height: 52px; width: auto; }
+.ap-store-selo img[src$="selo-app-store-pt-br.svg"], .ap-appstrip .ap-store-selo img[src$="selo-app-store-pt-br.svg"] { height: 40px; }
+/* convite da primeira dobra: frase numa linha; selos juntos embaixo; QR Code no computador */
+.app-invite { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 10px; margin-top: 22px; }
+.app-invite p { max-width: none; }
+.app-invite-selos { display: flex; flex-wrap: nowrap; align-items: center; gap: 10px; }
+.app-invite-selo { display: inline-flex; align-items: center; }
+.app-invite-selo img { height: 52px; width: auto; display: block; }
+.app-invite-selo img[src$="selo-app-store-pt-br.svg"] { height: 40px; }
+@media (max-width: 1023.98px) { .app-invite { justify-items: center; text-align: center; gap: 10px; } }
+/* QR Code (só no computador: no celular o visitante toca direto no selo) */
+.app-qr { display: none; }
+@media (min-width: 1024px) and (hover: hover) {
+  .app-qr { display: flex; align-items: center; gap: 14px; margin-top: 4px; }
+  .app-qr-code { flex: none; width: 92px; height: 92px; padding: 7px; background: #fff; border-radius: 12px; box-shadow: 0 0 0 1px rgba(255,255,255,.12); }
+  .app-qr-code svg { display: block; width: 100%; height: 100%; }
+  .app-qr-txt { display: flex; flex-direction: column; gap: 4px; max-width: 15rem; }
+  .app-qr-txt b { font-size: 14px; line-height: 1.35; font-weight: 600; color: var(--sec-title, var(--ap-title)); }
+  .app-qr-txt small { font-size: 13px; color: var(--sec-text, var(--ap-text)); }
+  .app-qr--rodape { margin-top: 16px; }
+}
+/* menu Segmentos: atalhos "Agenda" e "App" de cada segmento */
+.ap-dd-panel { width: 600px; }
+.ap-dd-seg { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.ap-dd-seg > a { flex: 1; }
+.ap-dd-sub { display: inline-flex; gap: 4px; }
+.ap-dd-panel .ap-dd-sub a { min-height: 32px; padding: 0 9px; font-size: 12.5px; font-weight: 600; color: var(--ap-accent); border: 1px solid var(--ap-border); border-radius: 999px; }
+.ap-m-seg { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid var(--ap-border); }
+.ap-menu-mobile .ap-m-seg > a { flex: 1; border-bottom: 0 !important; }
+.ap-m-sub { display: inline-flex; gap: 6px; }
+.ap-menu-mobile .ap-m-sub a { min-height: 40px !important; padding: 0 12px !important; border: 1px solid var(--ap-border) !important; border-radius: 999px; font-size: 14px !important; font-weight: 600 !important; color: var(--ap-accent) !important; }
+/* rodapé: a marca ocupa a linha de cima e as cinco colunas ficam embaixo */
+@media (min-width: 1024px) {
+  .ap-footer-in { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .ap-footer-brand { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 12px 32px; }
+  .ap-footer-brand > .ap-logo, .ap-footer-brand > p { grid-column: 1; }
+  .ap-footer-brand .ap-stores { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+  .ap-footer-brand .app-qr--rodape { grid-column: 3; grid-row: 1 / span 3; margin: 0; }
+  .ap-footer-brand .ap-footer-insta { grid-column: 1; }
+}
+/* faixa do app no celular: a frase encolhe e os selos ficam menores, sempre na mesma altura visível (34px) */
+.ap-appstrip p { flex: 1 1 auto; min-width: 0; font-size: 14px; }
+.ap-appstrip .ap-stores { flex: none; gap: 8px; }
+.ap-appstrip .ap-store-selo img { height: 44px; }
+.ap-appstrip .ap-store-selo img[src$="selo-app-store-pt-br.svg"] { height: 34px; }
+@media (min-width: 1024px) { .ap-footer-brand .ap-footer-insta { justify-self: start; } }

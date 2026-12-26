@@ -1,0 +1,65 @@
+---
+// /app/ (06/12/2026): o endereço do QR Code e do material impresso. Um link só para as duas lojas:
+// no iPhone abre a App Store, no Android abre o Google Play (com a origem "qrcode" para o Play Console) e,
+// em qualquer outro aparelho (computador), mostra os dois selos oficiais e o caminho para criar a conta.
+// Os endereços vêm de src/data/stores.mjs; se trocar lá, o QR já impresso continua valendo.
+import { lojasAtivas, linkComMedicao } from '../data/stores.mjs';
+import { SIGNUP } from '../data/nav.mjs';
+const lojas = lojasAtivas();
+const as = lojas.find((l) => l.chave === 'appStore');
+const gp = lojas.find((l) => l.chave === 'googlePlay');
+const gpQr = gp ? linkComMedicao(gp, 'qrcode', 'app') : '';
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixe o Aurora Premium | Aurora Premium</title>
+<meta name="description" content="Baixe o aplicativo Aurora Premium: App Store para iPhone e Google Play para Android. Crie a conta em aurorapremium.com e entre pelo app.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://aurorapremium.com/app/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<script is:inline define:vars={{ as: as ? as.url : '', gp: gpQr }}>
+  (function () {
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (ios && as) location.replace(as);
+    else if (/Android/i.test(ua) && gp) location.replace(gp);
+  })();
+</script>
+<style>
+  :root { --bg: #0A0A0F; --title: #FFFFFF; --text: #C9C6DA; --accent: #A78BFA; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; background: radial-gradient(60% 45% at 50% 40%, rgba(124,58,237,.35), transparent 70%), var(--bg); color: var(--text); font: 400 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
+  main { max-width: 32rem; }
+  img.logo { width: 120px; height: auto; }
+  h1 { margin: 12px 0 8px; color: var(--title); font: 800 34px/1.15 system-ui, sans-serif; letter-spacing: -.02em; }
+  .selos { display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; margin: 28px 0; }
+  .selos img.as { height: 48px; width: auto; display: block; }
+  .selos img.gp { height: 62px; width: auto; display: block; }
+  .passos { text-align: left; display: inline-block; margin: 0; padding-left: 1.2em; }
+  a { color: var(--accent); }
+  .cta { display: inline-block; margin-top: 22px; padding: 14px 30px; border-radius: 999px; background: linear-gradient(135deg, #7C3AED, #2563EB); color: #fff; font-weight: 700; text-decoration: none; }
+  .legal { margin-top: 32px; font-size: 12px; color: #8E8AA6; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="/aurora-premium-logo-onda.png" width="267" height="105" alt="Aurora Premium">
+  <h1>Baixe o Aurora Premium</h1>
+  <p>Agenda, clientes, comissões e caixa no celular, no iPhone e no Android.</p>
+  <div class="selos">
+    {as && <a href={as.url} rel="noopener" aria-label={as.label}><img class="as" src={as.selo.src} width={as.selo.width} height={as.selo.height} alt={as.label}></a>}
+    {gp && <a href={gpQr} rel="noopener" aria-label={gp.label}><img class="gp" src={gp.selo.src} width={gp.selo.width} height={gp.selo.height} alt={gp.label}></a>}
+  </div>
+  <ol class="passos">
+    <li>Crie a conta em <a href="https://aurorapremium.com/">aurorapremium.com</a> (14 dias grátis, sem cartão).</li>
+    <li>Baixe o app na App Store ou no Google Play.</li>
+    <li>Entre com o e-mail da conta.</li>
+  </ol>
+  <div><a class="cta" href={SIGNUP} rel="noopener">Criar minha conta</a></div>
+  <p class="legal">Apple e o logotipo da Apple são marcas comerciais da Apple Inc. App Store é uma marca de serviço da Apple Inc. Google Play e o logotipo do Google Play são marcas da Google LLC.</p>
+</main>
+</body>
+</html>
