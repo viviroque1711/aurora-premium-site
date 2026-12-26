@@ -1,0 +1,49 @@
+<style>
+.post{max-width:760px;margin-inline:auto}
+.post .crumb{font-size:14px;color:var(--sec-text)}
+.post .crumb a{color:var(--sec-accent)}
+.post h1{font-size:clamp(30px,4.4vw,44px);line-height:1.12;margin:14px 0 14px;color:var(--sec-title)}
+.post .meta{font-size:14.5px;color:var(--sec-text);display:flex;flex-wrap:wrap;gap:4px 14px;margin-bottom:22px}
+.post .meta b{color:var(--sec-title)}
+.post figure{margin:0 0 26px;border-radius:var(--radius-card);overflow:hidden}
+.post figure img{width:100%;height:auto;display:block;max-height:520px;object-fit:contain}
+.post .resumo{font-size:19px;line-height:1.6;color:var(--sec-title);border-left:3px solid var(--sec-accent);padding-left:16px;margin:0 0 26px}
+.post .toc{background:var(--sec-surface);border:1px solid var(--sec-border);border-radius:var(--radius-inner);padding:18px 22px;margin:0 0 30px}
+.post .toc b{display:block;margin-bottom:8px;color:var(--sec-title)}
+.post .toc ol{margin:0;padding-left:20px;display:grid;gap:6px}
+.post .toc a{color:var(--sec-accent);text-decoration:none}
+.post .body{font-size:17.5px;line-height:1.75;color:var(--sec-text)}
+.post .body h2{font-size:clamp(24px,3vw,30px);color:var(--sec-title);margin:44px 0 14px;scroll-margin-top:90px}
+.post .body h3{font-size:20px;color:var(--sec-title);margin:28px 0 8px}
+.post .body p{margin:0 0 16px}
+.post .body ul,.post .body ol{margin:0 0 18px;padding-left:22px;display:grid;gap:8px}
+.post .body b{color:var(--sec-title)}
+.post .tbl{overflow-x:auto;margin:6px 0 22px;border:1px solid var(--sec-border);border-radius:var(--radius-inner)}
+.post table{border-collapse:collapse;width:100%;min-width:480px;font-size:15.5px;line-height:1.5}
+.post th,.post td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--sec-border);vertical-align:top}
+.post th{background:var(--sec-surface);color:var(--sec-title);font-weight:600}
+.post tr:last-child td{border-bottom:0}
+.post .msg{background:var(--sec-surface);border:1px solid var(--sec-border);border-left:3px solid #22C55E;border-radius:var(--radius-inner);padding:14px 18px;margin:0 0 14px}
+.post .msg b{display:block;font-size:14px;margin-bottom:4px}
+.post .msg p{margin:0;font-size:16px}
+.post .formula{background:var(--sec-surface);border-radius:var(--radius-inner);padding:14px 18px;font-weight:600;color:var(--sec-title)}
+.post .pratica{background:linear-gradient(135deg,rgba(124,58,237,.08),rgba(37,99,235,.08));border:1px solid var(--sec-border);border-radius:var(--radius-card);padding:24px 26px;margin:40px 0 10px}
+.post .pratica h2{margin-top:0}
+.post .pratica .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px}
+.post .faq{margin-top:12px}
+.post .autor{display:flex;gap:16px;align-items:flex-start;border-top:1px solid var(--sec-border);padding-top:24px;margin-top:40px;font-size:15.5px;color:var(--sec-text)}
+.post .autor i{flex:0 0 52px;height:52px;border-radius:50%;background:var(--brand-gradient);display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700;font-size:20px}
+.post .autor b{display:block;color:var(--sec-title);font-size:16.5px}
+.rel{display:grid;gap:14px;margin-top:18px}
+@media (min-width:700px){.rel{grid-template-columns:repeat(2,1fr)}}
+.rel a,.cards a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--sec-surface);border:1px solid var(--sec-border);border-radius:var(--radius-card);padding:20px 22px;transition:border-color .2s,transform .25s var(--ease)}
+.rel a:hover,.cards a:hover{border-color:var(--sec-accent);transform:translateY(-2px)}
+.rel a b,.cards a b{font-family:var(--font-title);font-size:19px;line-height:1.25;color:var(--sec-title)}
+.rel a span,.cards a span{font-size:14.5px;color:var(--sec-text)}
+.cards{display:grid;gap:16px;margin-top:34px}
+@media (min-width:760px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.cards{grid-template-columns:repeat(3,1fr)}}
+.cards a small{font-size:13px;font-weight:600;color:var(--sec-accent);text-transform:uppercase;letter-spacing:.04em}
+.cards a em{font-style:normal;font-size:13.5px;color:var(--sec-text);margin-top:auto;padding-top:6px}
+@media (max-width:640px){.post .body{font-size:17px}.post .resumo{font-size:17.5px}}
+</style>
