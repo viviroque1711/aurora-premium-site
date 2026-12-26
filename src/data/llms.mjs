@@ -56,6 +56,8 @@ export const LLMS = {
   "/sistema-para-rede-de-clinicas-medicas/": { group: 2, entrega: "Rede de clínicas médicas: prontuário, exames e convênio do paciente em qualquer unidade, agenda por médico e consultório, comissão de médicos e receita de cada clínica." },
   "/sistema-para-rede-de-spas/": { group: 2, entrega: "Rede de spas e day spas: salas e terapeutas por unidade, pacote de sessões válido em qualquer unidade, comissão de terapeutas e receita de cada endereço." },
   "/blog/": { group: 3, entrega: "Guias práticos de gestão para salões, barbearias, clínicas e pet shops, escritos por Viviane Roque, fundadora do Aurora Premium." },
+  "/blog/como-administrar-salao-de-beleza/": { group: 3, entrega: "Como administrar um salão de beleza: separar o dinheiro, calcular o preço de cada serviço, combinar comissão, organizar agenda e estoque, fazer a cliente voltar e os quatro números da semana." },
+  "/blog/agenda-aberta-salao-de-beleza/": { group: 3, entrega: "Agenda aberta no salão de beleza: quando abrir, como divulgar no Instagram e no WhatsApp, modelos de texto, link de agendamento e como segurar as faltas." },
   "/blog/reduzir-faltas-no-show-agenda-online/": { group: 3, entrega: "Como reduzir faltas no salão e na clínica (no-show): 9 ações, modelos de mensagem de lembrete e como medir a taxa de faltas." },
   "/blog/comissionamento-automatico-fim-planilha/": { group: 3, entrega: "Como calcular comissão de profissional: modelos (percentual, valor fixo, por serviço), exemplos de cálculo e base de cálculo." },
   "/blog/crm-clinicas-nunca-perder-cliente/": { group: 3, entrega: "CRM para clínicas: retorno, tratamentos parados, faixas de 30 e 60 dias, mensagens de retorno e cuidados com dados de saúde." },

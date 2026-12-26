@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aurorapremium.com/#org",
+      "name": "Aurora Premium",
+      "alternateName": [
+        "Aurora Premium sistema de agendamento",
+        "Aurora Premium Agendamento CRM"
+      ],
+      "url": "https://aurorapremium.com/",
+      "logo": "https://aurorapremium.com/android-chrome-512x512.png",
+      "email": "contato@aurorapremium.com",
+      "telephone": "+55-11-97396-7161",
+      "foundingDate": "2025",
+      "description": "Sistema de agendamento online e gestão para negócios de serviço: salões de beleza, barbearias, clínicas, spas, pet shops e estúdios.",
+      "founder": {
+        "@id": "https://viviroque.com.br/#viviane-roque"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
+        "name": "Roque Business Evolution",
+        "url": "https://roquebusinessevolution.com/",
+        "legalName": "Roque Business Evolution Serviços Ltda.",
+        "taxID": "47.308.584/0001-20",
+        "founder": {
+          "@id": "https://viviroque.com.br/#viviane-roque"
+        },
+        "sameAs": [
+          "https://www.instagram.com/roquebusinessevolution/",
+          "https://www.youtube.com/@roquebusinessevolution"
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55-11-97396-7161",
+        "email": "contato@aurorapremium.com",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/aurorapremium.oficial/",
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://aurorapremium.com/blog/agenda-aberta-salao-de-beleza/#post",
+      "headline": "Agenda aberta no salão de beleza: como divulgar os horários e encher a semana",
+      "description": "Agenda aberta no salão de beleza: como divulgar os horários livres no Instagram e no WhatsApp, modelos de post e como a cliente marca sem esperar resposta.",
+      "image": "https://aurorapremium.com/og-blog-agenda-aberta-salao-de-beleza.jpg",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Person",
+        "name": "Viviane Roque",
+        "jobTitle": "Fundadora do Aurora Premium",
+        "worksFor": {
+          "@id": "https://aurorapremium.com/#org"
+        }
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "mainEntityOfPage": "https://aurorapremium.com/blog/agenda-aberta-salao-de-beleza/",
+      "articleSection": "Agenda e agendamento",
+      "wordCount": 786
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://aurorapremium.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://aurorapremium.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agenda aberta no salão de beleza: como divulgar os horários e encher a semana",
+          "item": "https://aurorapremium.com/blog/agenda-aberta-salao-de-beleza/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que significa agenda aberta no salão de beleza?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É o aviso de que o salão liberou horários para um período, como a semana, o mês ou uma data especial, e que as clientes já podem marcar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quando abrir a agenda de dezembro do salão?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Com antecedência maior que a dos outros meses, porque os sábados e a semana do Natal enchem primeiro. Muitos salões abrem dezembro ainda em outubro ou no começo de novembro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como divulgar a agenda aberta no Instagram?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Com stories mostrando os dias livres e o adesivo de link, um post fixado no perfil e o link de agendamento sempre na bio, repetindo o aviso no status do WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como a cliente marca sem mandar mensagem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por um link de agendamento online, em que ela escolhe o serviço, a profissional e o horário livre, e recebe a confirmação na hora pelo WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como evitar faltas com a agenda marcada muito antes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Com lembrete pelo WhatsApp na véspera e no dia do horário e, para quem já faltou mais de uma vez, um sinal pelo Pix na confirmação."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/blog/agenda-aberta-salao-de-beleza/#webpage",
+      "url": "https://aurorapremium.com/blog/agenda-aberta-salao-de-beleza/",
+      "name": "Agenda Aberta no Salão de Beleza: Como Divulgar | Aurora Premium",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-site-com-agendamento-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/sistema-para-salao-de-beleza-site-com-agendamento-aurora-premium.webp",
+        "width": 1300,
+        "height": 867,
+        "caption": "Site para salão de beleza com botão Agendar agora e vitrine de serviços no notebook e no celular",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
+    }
+  ]
+}
