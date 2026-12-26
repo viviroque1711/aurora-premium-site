@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aurorapremium.com/#org",
+      "name": "Aurora Premium",
+      "alternateName": [
+        "Aurora Premium sistema de agendamento",
+        "Aurora Premium Agendamento CRM"
+      ],
+      "url": "https://aurorapremium.com/",
+      "logo": "https://aurorapremium.com/android-chrome-512x512.png",
+      "email": "contato@aurorapremium.com",
+      "telephone": "+55-11-97396-7161",
+      "foundingDate": "2025",
+      "description": "Sistema de agendamento online e gestão para negócios de serviço: salões de beleza, barbearias, clínicas, spas, pet shops e estúdios.",
+      "founder": {
+        "@id": "https://viviroque.com.br/#viviane-roque"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
+        "name": "Roque Business Evolution",
+        "url": "https://roquebusinessevolution.com/",
+        "legalName": "Roque Business Evolution Serviços Ltda.",
+        "taxID": "47.308.584/0001-20",
+        "founder": {
+          "@id": "https://viviroque.com.br/#viviane-roque"
+        },
+        "sameAs": [
+          "https://www.instagram.com/roquebusinessevolution/",
+          "https://www.youtube.com/@roquebusinessevolution"
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55-11-97396-7161",
+        "email": "contato@aurorapremium.com",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/aurorapremium.oficial/",
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Aurora Premium",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Agenda para clínica de estética",
+      "description": "Agenda para clínica de estética com agendamento online pelo link, sala e equipamento reservados junto com a profissional, duração por procedimento, sessões do pacote no intervalo do protocolo e lembrete pelo WhatsApp 24 horas e cerca de 3 horas antes.",
+      "operatingSystem": "Web, Android, iOS",
+      "inLanguage": "pt-BR",
+      "url": "https://aurorapremium.com/agenda-para-clinica-de-estetica/",
+      "dateModified": "2026-12-26",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "BRL",
+        "lowPrice": "39.90",
+        "url": "https://aurorapremium.com/planos/"
+      },
+      "featureList": [
+        "Link de agendamento da clínica",
+        "Agenda por profissional e por sala",
+        "Duração própria por procedimento",
+        "Tempo de preparo entre atendimentos",
+        "Número da sessão do pacote na agenda",
+        "Lista de pacotes parados",
+        "Lembrete pelo WhatsApp 24 horas e cerca de 3 horas antes"
+      ],
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/agenda-para-clinica-de-estetica-sistema-para-clinica-de-estetica-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/agenda-para-clinica-de-estetica-sistema-para-clinica-de-estetica-aurora-premium.webp",
+          "width": 1536,
+          "height": 1024,
+          "caption": "Agenda semanal de estética com limpeza de pele, peeling e radiofrequência por profissional, próximos atendimentos e resumo do dia no notebook",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/sistema-para-clinica-de-estetica-lembrete-whatsapp-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/sistema-para-clinica-de-estetica-lembrete-whatsapp-aurora-premium.webp",
+          "width": 1092,
+          "height": 1440,
+          "caption": "Lembrete de agendamento pelo WhatsApp para cliente de clínica de estética, com o horário da limpeza de pele e o botão Confirmar presença",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://aurorapremium.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistema para clínica de estética",
+          "item": "https://aurorapremium.com/sistema-para-clinica-de-estetica/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agenda para clínica de estética",
+          "item": "https://aurorapremium.com/agenda-para-clinica-de-estetica/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como organizar a agenda de uma clínica de estética?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cadastre cada procedimento com a duração real, ligue-o à sala ou ao aparelho que ele usa e defina os horários e folgas de cada profissional. Depois, deixe a cliente marcar pelo link e use o lembrete pelo WhatsApp para confirmar a presença. No Aurora Premium, a agenda só oferece horários em que a sala e a profissional estão livres juntas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A agenda impede marcar duas clientes na mesma sala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Cada procedimento fica ligado à sala ou ao equipamento que usa, e o horário só aparece livre quando a sala e a profissional estão disponíveis ao mesmo tempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para marcar todas as sessões do pacote de uma vez?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Ao criar o pacote, as próximas sessões podem ser marcadas no intervalo do protocolo, e cada uma mostra o número da sessão na agenda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A cliente pode escolher a esteticista ao agendar online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pode. Pelo link da clínica, ela escolhe o procedimento e, se quiser, a profissional; se não escolher, vê os horários livres de toda a equipe que faz aquele procedimento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo antes a cliente recebe o lembrete da sessão?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cerca de 24 horas e de novo cerca de 3 horas antes, pelo WhatsApp, com o botão para confirmar a presença. A confirmação também sai assim que o horário é marcado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A agenda para clínica de estética tem teste grátis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. São 14 dias grátis, sem cartão de crédito, já com o link de agendamento e o lembrete pelo WhatsApp."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/agenda-para-clinica-de-estetica/#webpage",
+      "url": "https://aurorapremium.com/agenda-para-clinica-de-estetica/",
+      "name": "Agenda para Clínica de Estética Online e por Sala | Aurora Premium",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/agenda-para-clinica-de-estetica-sistema-para-clinica-de-estetica-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/agenda-para-clinica-de-estetica-sistema-para-clinica-de-estetica-aurora-premium.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Agenda semanal de estética com limpeza de pele, peeling e radiofrequência por profissional, próximos atendimentos e resumo do dia no notebook",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
+    }
+  ]
+}

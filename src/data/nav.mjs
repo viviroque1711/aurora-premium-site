@@ -4,12 +4,12 @@
 export const SEGMENTOS = [
   { label: 'Salões de beleza', href: '/sistema-para-salao-de-beleza/', agenda: '/agenda-online-para-salao-de-beleza/', app: '/aplicativo-para-salao-de-beleza/', nome: 'salão de beleza' },
   { label: 'Barbearias', href: '/sistema-para-barbearia/', agenda: '/agenda-para-barbearia/', app: '/aplicativo-para-barbearia/', nome: 'barbearia' },
-  { label: 'Clínicas de estética', href: '/sistema-para-clinica-de-estetica/', app: '/aplicativo-para-clinica-de-estetica/', nome: 'clínica de estética' },
+  { label: 'Clínicas de estética', href: '/sistema-para-clinica-de-estetica/', agenda: '/agenda-para-clinica-de-estetica/', app: '/aplicativo-para-clinica-de-estetica/', nome: 'clínica de estética' },
   { label: 'Clínicas odontológicas', href: '/agenda-para-clinica-odontologica/', app: '/aplicativo-para-dentista/', nome: 'dentista' },
   { label: 'Consultórios médicos', href: '/agenda-para-consultorio-medico/' },
   { label: 'Esmalterias', href: '/sistema-para-esmalteria/', agenda: '/agenda-para-manicure/', app: '/aplicativo-para-manicure/', nome: 'manicure' },
   { label: 'Designers de sobrancelha', href: '/agenda-para-designer-de-sobrancelhas/', app: '/aplicativo-para-designer-de-sobrancelhas/', nome: 'designer de sobrancelhas' },
-  { label: 'Spas', href: '/sistema-para-spa/' },
+  { label: 'Spas', href: '/sistema-para-spa/', agenda: '/agenda-para-spa/', nome: 'spa' },
   { label: 'Clínicas veterinárias', href: '/sistema-para-clinica-veterinaria/', agenda: '/agenda-veterinaria/', app: '/aplicativo-para-clinica-veterinaria/', nome: 'clínica veterinária', agendaLabel: 'Agenda veterinária' },
   { label: 'Pet shops', href: '/sistema-para-pet-shop/', agenda: '/agenda-para-banho-e-tosa/', app: '/aplicativo-para-pet-shop/', nome: 'pet shop', agendaLabel: 'Agenda para banho e tosa' },
 ];

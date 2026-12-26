@@ -1,6 +1,6 @@
 {
   "/": "2026-11-29",
-  "/modulos/": "2026-12-01",
+  "/modulos/": "2026-12-26",
   "/diferenciais/": "2026-11-29",
   "/faq/": "2026-10-26",
   "/blog/": "2026-10-20",
@@ -9,12 +9,12 @@
   "/sistema-para-salao-de-beleza/": "2026-11-30",
   "/planos/": "2026-10-21",
   "/sistema-para-barbearia/": "2026-12-01",
-  "/sistema-para-clinica-de-estetica/": "2026-12-01",
+  "/sistema-para-clinica-de-estetica/": "2026-12-26",
   "/agenda-para-clinica-odontologica/": "2026-12-01",
   "/agenda-para-consultorio-medico/": "2026-12-26",
   "/sistema-para-esmalteria/": "2026-12-01",
   "/agenda-para-designer-de-sobrancelhas/": "2026-12-01",
-  "/sistema-para-spa/": "2026-12-01",
+  "/sistema-para-spa/": "2026-12-26",
   "/sistema-para-clinica-veterinaria/": "2026-12-01",
   "/sistema-para-pet-shop/": "2026-12-01",
   "/sistema-para-rede-de-saloes-e-clinicas/": "2026-11-29",
@@ -44,8 +44,10 @@
   "/agenda-para-banho-e-tosa/": "2026-12-01",
   "/aplicativo-para-clinica-veterinaria/": "2026-12-01",
   "/aplicativo-para-pet-shop/": "2026-12-01",
-  "/aplicativo-para-clinica-de-estetica/": "2026-12-01",
+  "/aplicativo-para-clinica-de-estetica/": "2026-12-26",
   "/aplicativo-para-dentista/": "2026-12-24",
   "/aplicativo-para-designer-de-sobrancelhas/": "2026-12-01",
-  "/segmentos/": "2026-12-12"
+  "/segmentos/": "2026-12-12",
+  "/agenda-para-clinica-de-estetica/": "2026-12-26",
+  "/agenda-para-spa/": "2026-12-26"
 }
