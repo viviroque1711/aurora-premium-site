@@ -44,7 +44,7 @@ APP = {
             'id': 'diferenca', 'menu': 'Celular e recepção',
             'h2': 'O que fica no aplicativo e o que fica no computador',
             'lead': 'Na recepção ficam a grade completa por profissional e sala, o cadastro de procedimentos e pacotes, o estoque e os relatórios. No celular ficam o dia da profissional, a ficha e as fotos da cliente. É a mesma conta, então a sessão concluída no celular já desconta do pacote e entra no caixa.',
-            'links': [('/sistema-para-clinica-de-estetica/', 'Veja o sistema para clínica de estética'), ('/lembrete-de-agendamento-whatsapp/', 'Lembrete das sessões pelo WhatsApp')],
+            'links': [('/sistema-para-clinica-de-estetica/', 'Veja o sistema para clínica de estética'), ('/agenda-para-clinica-de-estetica/', 'Agenda para clínica de estética, com salas e sessões do pacote'), ('/lembrete-de-agendamento-whatsapp/', 'Lembrete das sessões pelo WhatsApp')],
         },
         {
             'id': 'baixar', 'menu': 'Como baixar',
