@@ -69,7 +69,7 @@ APP = {
         'lead': 'Agenda, pacientes e prontuário são os mesmos no celular e no computador.',
         'cards': [
             ('Agenda odontológica', 'Agenda por dentista e cadeira, odontograma, prontuário e convênios.', '/agenda-para-clinica-odontologica/', 'Ver o sistema para clínica odontológica'),
-            ('Lembrete pelo WhatsApp', 'O paciente confirma a consulta com um toque.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
+            ('Lembrete pelo WhatsApp', 'O paciente confirma a presença pela mensagem.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
             ('Planos', 'O aplicativo vem em todos os planos, a partir de R$ 39,90 por mês.', '/planos/', 'Ver os planos'),
         ],
     },

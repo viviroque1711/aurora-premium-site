@@ -64,7 +64,7 @@ APP = {
         'lead': 'Agenda, fichas, fotos e retornos são os mesmos no celular e no computador.',
         'cards': [
             ('Agenda para designer de sobrancelhas', 'Agenda por profissional, lembrete pelo WhatsApp e retorno no intervalo de cada cliente.', '/agenda-para-designer-de-sobrancelhas/', 'Ver a agenda para designer de sobrancelhas'),
-            ('Lembrete pelo WhatsApp', 'A cliente confirma o horário com um toque.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
+            ('Lembrete pelo WhatsApp', 'A cliente confirma a presença pela mensagem.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
             ('Planos', 'O aplicativo vem em todos os planos, a partir de R$ 39,90 por mês.', '/planos/', 'Ver os planos'),
         ],
     },
