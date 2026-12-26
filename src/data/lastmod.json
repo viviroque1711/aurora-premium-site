@@ -14,7 +14,7 @@
   "/agenda-para-consultorio-medico/": "2026-12-26",
   "/sistema-para-esmalteria/": "2026-12-01",
   "/agenda-para-designer-de-sobrancelhas/": "2026-12-01",
-  "/sistema-para-spa/": "2026-12-01",
+  "/sistema-para-spa/": "2026-12-26",
   "/sistema-para-clinica-veterinaria/": "2026-12-01",
   "/sistema-para-pet-shop/": "2026-12-01",
   "/sistema-para-rede-de-saloes-e-clinicas/": "2026-11-29",
@@ -47,5 +47,6 @@
   "/aplicativo-para-clinica-de-estetica/": "2026-12-01",
   "/aplicativo-para-dentista/": "2026-12-24",
   "/aplicativo-para-designer-de-sobrancelhas/": "2026-12-01",
-  "/segmentos/": "2026-12-12"
+  "/segmentos/": "2026-12-12",
+  "/aplicativo-para-spa/": "2026-12-26"
 }

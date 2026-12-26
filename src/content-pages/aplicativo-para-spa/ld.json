@@ -1,0 +1,216 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aurorapremium.com/#org",
+      "name": "Aurora Premium",
+      "alternateName": [
+        "Aurora Premium sistema de agendamento",
+        "Aurora Premium Agendamento CRM"
+      ],
+      "url": "https://aurorapremium.com/",
+      "logo": "https://aurorapremium.com/android-chrome-512x512.png",
+      "email": "contato@aurorapremium.com",
+      "telephone": "+55-11-97396-7161",
+      "foundingDate": "2025",
+      "description": "Sistema de agendamento online e gestão para negócios de serviço: salões de beleza, barbearias, clínicas, spas, pet shops e estúdios.",
+      "founder": {
+        "@id": "https://viviroque.com.br/#viviane-roque"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
+        "name": "Roque Business Evolution",
+        "url": "https://roquebusinessevolution.com/",
+        "legalName": "Roque Business Evolution Serviços Ltda.",
+        "taxID": "47.308.584/0001-20",
+        "founder": {
+          "@id": "https://viviroque.com.br/#viviane-roque"
+        },
+        "sameAs": [
+          "https://www.instagram.com/roquebusinessevolution/",
+          "https://www.youtube.com/@roquebusinessevolution"
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55-11-97396-7161",
+        "email": "contato@aurorapremium.com",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/aurorapremium.oficial/",
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Aurora Premium",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Aplicativo para spa",
+      "description": "Aplicativo para spa e day spa no Android e no iPhone: agenda por sala e por terapeuta, rituais de day spa, histórico da cliente, saldo de pacotes, comissões, ocupação e caixa no celular, com permissões por perfil.",
+      "operatingSystem": "Android, iOS",
+      "inLanguage": "pt-BR",
+      "url": "https://aurorapremium.com/aplicativo-para-spa/",
+      "dateModified": "2026-12-26",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "BRL",
+        "lowPrice": "39.90",
+        "url": "https://aurorapremium.com/planos/"
+      },
+      "featureList": [
+        "Agenda por sala e terapeuta no celular",
+        "Ritual de day spa em sequência",
+        "Saldo de pacotes de sessões",
+        "Tela Minhas comissões",
+        "Visão geral com receita e fluxo de caixa",
+        "Permissões por perfil"
+      ],
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
+      "installUrl": [
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+        "https://apps.apple.com/br/app/aurora-premium/id6835588984"
+      ],
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/sistema-para-spa-visao-geral-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/sistema-para-spa-visao-geral-aurora-premium.webp",
+          "width": 1536,
+          "height": 1024,
+          "caption": "Visão geral do sistema para spa com agendamentos do dia, receita, clientes ativos, fluxo de caixa e serviços mais realizados no notebook e no celular",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/sistema-para-spa-lembrete-whatsapp-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/sistema-para-spa-lembrete-whatsapp-aurora-premium.webp",
+          "width": 1092,
+          "height": 1440,
+          "caption": "Lembrete de agendamento de massagem relaxante pelo WhatsApp para cliente de spa, com data, horário, unidade e o botão Confirmar presença",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://aurorapremium.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistema para spa",
+          "item": "https://aurorapremium.com/sistema-para-spa/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Aplicativo",
+          "item": "https://aurorapremium.com/aplicativo-para-spa/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual é o melhor aplicativo para spa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É o que mostra no celular a agenda por sala e por terapeuta, controla o saldo dos pacotes e confirma os horários pelo WhatsApp. O Aurora Premium faz isso no Android e no iPhone, com 14 dias de teste grátis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O aplicativo para spa é cobrado à parte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Ele vem em todos os planos do Aurora Premium, que começam em R$ 39,90 por mês."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tem aplicativo para spa no iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O Aurora Premium está na App Store e no Google Play. No iPhone, a conta do spa é criada pelo site e a equipe entra no app com o e-mail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A cliente do spa precisa instalar o aplicativo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Ela agenda pelo site do spa no navegador e recebe a confirmação e o lembrete no WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A terapeuta vê a agenda das colegas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende do perfil. Nas permissões, você define se cada profissional vê só a própria agenda ou a do spa inteiro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O aplicativo serve para day spa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Serve. O ritual de day spa aparece com as etapas em sequência, cada uma na sua sala e com a sua terapeuta."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/aplicativo-para-spa/#webpage",
+      "url": "https://aurorapremium.com/aplicativo-para-spa/",
+      "name": "Aplicativo para Spa: Agenda e Gestão no Celular | Aurora Premium",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/sistema-para-spa-visao-geral-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/sistema-para-spa-visao-geral-aurora-premium.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Visão geral do sistema para spa com agendamentos do dia, receita, clientes ativos, fluxo de caixa e serviços mais realizados no notebook e no celular",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
+    }
+  ]
+}

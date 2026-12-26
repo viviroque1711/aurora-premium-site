@@ -9,7 +9,7 @@ export const SEGMENTOS = [
   { label: 'Consultórios médicos', href: '/agenda-para-consultorio-medico/' },
   { label: 'Esmalterias', href: '/sistema-para-esmalteria/', agenda: '/agenda-para-manicure/', app: '/aplicativo-para-manicure/', nome: 'manicure' },
   { label: 'Designers de sobrancelha', href: '/agenda-para-designer-de-sobrancelhas/', app: '/aplicativo-para-designer-de-sobrancelhas/', nome: 'designer de sobrancelhas' },
-  { label: 'Spas', href: '/sistema-para-spa/' },
+  { label: 'Spas', href: '/sistema-para-spa/', app: '/aplicativo-para-spa/', nome: 'spa' },
   { label: 'Clínicas veterinárias', href: '/sistema-para-clinica-veterinaria/', agenda: '/agenda-veterinaria/', app: '/aplicativo-para-clinica-veterinaria/', nome: 'clínica veterinária', agendaLabel: 'Agenda veterinária' },
   { label: 'Pet shops', href: '/sistema-para-pet-shop/', agenda: '/agenda-para-banho-e-tosa/', app: '/aplicativo-para-pet-shop/', nome: 'pet shop', agendaLabel: 'Agenda para banho e tosa' },
 ];
