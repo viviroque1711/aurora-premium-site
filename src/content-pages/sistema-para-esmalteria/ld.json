@@ -247,6 +247,14 @@
             "@type": "Answer",
             "text": "Sim. A Central de Migração traz clientes, serviços, atendimentos e profissionais de outro sistema ou planilha, e cada migração pode ser revisada ou desfeita."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como organizar a agenda da esmalteria nos dias mais cheios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Troque a lista de horários mandada pelo WhatsApp por um link de agendamento, cadastre o tempo real de cada serviço e deixe o lembrete avisar a cliente. No Aurora Premium, a cliente escolhe o serviço, a manicure e um horário livre pelo link da esmalteria; mão, pé, gel e alongamento têm duração própria, com intervalo para limpar a mesa; e o lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, incluído em todos os planos. Quem tem pacote de manutenção do gel já sai com a próxima manutenção na agenda, contada da última visita."
+          }
         }
       ]
     },
