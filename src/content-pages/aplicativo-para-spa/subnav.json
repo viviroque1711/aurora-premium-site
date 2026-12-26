@@ -1,0 +1,26 @@
+[
+ {
+  "href": "#terapeuta",
+  "label": "Para a terapeuta"
+ },
+ {
+  "href": "#gestao",
+  "label": "Para quem administra"
+ },
+ {
+  "href": "#lembrete",
+  "label": "Lembrete"
+ },
+ {
+  "href": "#computador",
+  "label": "Celular e recepção"
+ },
+ {
+  "href": "#baixar",
+  "label": "Como baixar"
+ },
+ {
+  "href": "#faq",
+  "label": "Dúvidas"
+ }
+]

@@ -7,7 +7,10 @@ Estas páginas **não** foram criadas. Cada uma só entra quando a página-mãe 
 |---|---|---|---|
 | 11 | `/agenda-para-clinica-de-estetica/` | agenda para clínica de estética | `/sistema-para-clinica-de-estetica/` |
 | 13 | `/agenda-para-spa/` | agenda para spa | `/sistema-para-spa/` |
-| 14 | `/aplicativo-para-spa/` | aplicativo para spa | `/sistema-para-spa/` |
 | 15 | `/aplicativo-para-consultorio-medico/` | aplicativo para consultório médico | `/agenda-para-consultorio-medico/` |
 
 Gerador pronto: `scripts/paginas-trio/gerar.py` (um arquivo `seg_<segmento>.py` por segmento).
+
+## Já criadas
+
+- `/aplicativo-para-spa/` — criada em 26/12/2026 (critério atendido: "aplicativo de spa" e "aplicativo de gerenciamento de spa" com impressões Web em 27/11–24/12). Usa as artes de spa da página-mãe; fotos reais do app de spa no celular entram depois.
