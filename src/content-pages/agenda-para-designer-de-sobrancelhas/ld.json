@@ -165,7 +165,7 @@
           "name": "Quanto custa um sistema para designer de sobrancelhas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Os planos do Aurora Premium começam em R$ 39,90 por mês para a designer que atende sozinha e em R$ 157 por mês para estúdios com equipe, com 14 dias de teste grátis, sem cartão. Comissão completa e metas da equipe estão a partir do plano Growth. Veja todos os planos (https://aurorapremium.com/planos/)."
+            "text": "Para a designer que atende sozinha, o Aurora Premium custa a partir de R$ 39,90 por mês; para o estúdio com equipe, a partir de R$ 157. Antes de assinar, são 14 dias de uso grátis sem cartão, e o cálculo completo de comissão com metas entra no plano Growth. Compare os planos."
           }
         },
         {
@@ -245,7 +245,7 @@
           "name": "Consigo trazer as clientes do sistema que uso hoje?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. A Central de Migração traz clientes, serviços, atendimentos e profissionais de outro sistema ou planilha, e cada migração pode ser revisada ou desfeita."
+            "text": "Consegue. Pela Central de Migração, a lista de clientes, os serviços do estúdio, o histórico de atendimentos e as designers chegam da planilha ou do sistema antigo, e você confere tudo antes de confirmar; se algo vier errado, a importação pode ser desfeita."
           }
         }
       ]
