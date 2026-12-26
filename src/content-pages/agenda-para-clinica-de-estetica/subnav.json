@@ -1,0 +1,30 @@
+[
+ {
+  "href": "#agendamento-online",
+  "label": "Agendamento online"
+ },
+ {
+  "href": "#salas",
+  "label": "Salas e equipamentos"
+ },
+ {
+  "href": "#protocolos",
+  "label": "Sessões do pacote"
+ },
+ {
+  "href": "#lembrete",
+  "label": "Lembrete"
+ },
+ {
+  "href": "#primeira-visita",
+  "label": "Primeira visita"
+ },
+ {
+  "href": "#esteticista-autonoma",
+  "label": "Esteticista autônoma"
+ },
+ {
+  "href": "#faq",
+  "label": "Dúvidas"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "href": "#agendamento-online",
+  "label": "Agendamento online"
+ },
+ {
+  "href": "#salas",
+  "label": "Salas e terapeutas"
+ },
+ {
+  "href": "#day-spa",
+  "label": "Day spa"
+ },
+ {
+  "href": "#lembrete",
+  "label": "Lembrete"
+ },
+ {
+  "href": "#pacotes",
+  "label": "Pacotes"
+ },
+ {
+  "href": "#movimento",
+  "label": "Dias cheios"
+ },
+ {
+  "href": "#faq",
+  "label": "Dúvidas"
+ }
+]

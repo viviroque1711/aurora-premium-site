@@ -1,0 +1,224 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aurorapremium.com/#org",
+      "name": "Aurora Premium",
+      "alternateName": [
+        "Aurora Premium sistema de agendamento",
+        "Aurora Premium Agendamento CRM"
+      ],
+      "url": "https://aurorapremium.com/",
+      "logo": "https://aurorapremium.com/android-chrome-512x512.png",
+      "email": "contato@aurorapremium.com",
+      "telephone": "+55-11-97396-7161",
+      "foundingDate": "2025",
+      "description": "Sistema de agendamento online e gestão para negócios de serviço: salões de beleza, barbearias, clínicas, spas, pet shops e estúdios.",
+      "founder": {
+        "@id": "https://viviroque.com.br/#viviane-roque"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://roquebusinessevolution.com/#org",
+        "logo": "https://aurorapremium.com/img/roque-business-evolution-logo.webp",
+        "name": "Roque Business Evolution",
+        "url": "https://roquebusinessevolution.com/",
+        "legalName": "Roque Business Evolution Serviços Ltda.",
+        "taxID": "47.308.584/0001-20",
+        "founder": {
+          "@id": "https://viviroque.com.br/#viviane-roque"
+        },
+        "sameAs": [
+          "https://www.instagram.com/roquebusinessevolution/",
+          "https://www.youtube.com/@roquebusinessevolution"
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55-11-97396-7161",
+        "email": "contato@aurorapremium.com",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/aurorapremium.oficial/",
+        "https://play.google.com/store/apps/details?id=com.aurorapremium.app"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Aurora Premium",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Agenda para spa",
+      "description": "Agenda para spa e day spa com agendamento online pelo link, sala e terapeuta reservadas juntas, tempo de preparo da sala, rituais de day spa em sequência, pacotes de sessões e lembrete pelo WhatsApp 24 horas e cerca de 3 horas antes.",
+      "operatingSystem": "Web, Android, iOS",
+      "inLanguage": "pt-BR",
+      "url": "https://aurorapremium.com/agenda-para-spa/",
+      "dateModified": "2026-12-26",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "BRL",
+        "lowPrice": "39.90",
+        "url": "https://aurorapremium.com/planos/"
+      },
+      "featureList": [
+        "Link de agendamento do spa",
+        "Agenda por sala e por terapeuta",
+        "Tempo de preparo da sala",
+        "Ritual de day spa em sequência",
+        "Agendamentos recorrentes",
+        "Saldo do pacote de sessões",
+        "Lembrete pelo WhatsApp 24 horas e cerca de 3 horas antes"
+      ],
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.aurorapremium.app",
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/agenda-para-spa-sistema-para-spa-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/agenda-para-spa-sistema-para-spa-aurora-premium.webp",
+          "width": 1536,
+          "height": 1024,
+          "caption": "Agenda semanal de spa com massagem com pedras quentes, ofurô e aromaterapia por terapeuta, próximos agendamentos e resumo do dia no notebook",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/sistema-para-spa-site-com-agendamento-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/sistema-para-spa-site-com-agendamento-aurora-premium.webp",
+          "width": 1536,
+          "height": 1024,
+          "caption": "Site com agendamento online para spa com botão Agendar agora e vitrine de massagens e tratamentos no notebook e no celular",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://aurorapremium.com/img/sistema-para-spa-lembrete-whatsapp-aurora-premium.webp",
+          "url": "https://aurorapremium.com/img/sistema-para-spa-lembrete-whatsapp-aurora-premium.webp",
+          "width": 1092,
+          "height": 1440,
+          "caption": "Lembrete de agendamento de massagem relaxante pelo WhatsApp para cliente de spa, com data, horário, unidade e o botão Confirmar presença",
+          "creator": {
+            "@id": "https://aurorapremium.com/#org"
+          },
+          "creditText": "Aurora Premium",
+          "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://aurorapremium.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistema para spa",
+          "item": "https://aurorapremium.com/sistema-para-spa/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agenda para spa",
+          "item": "https://aurorapremium.com/agenda-para-spa/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como funciona a agenda de um spa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada serviço fica ligado à sala que usa e às terapeutas que o fazem, com duração e tempo de preparo. A agenda só oferece um horário quando a sala e a terapeuta estão livres juntas, e a cliente pode marcar sozinha pelo link do spa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para marcar um ritual de day spa com várias etapas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. As etapas entram em sequência na agenda, cada uma na sua sala e com a sua terapeuta, e a cliente recebe um único lembrete para a visita toda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A agenda para spa separa ofurô, cabine e sala de massagem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Separa. Cada espaço é cadastrado com os serviços que comporta, e a recepção pode ver a agenda por sala ou por terapeuta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A cliente consegue agendar massagem pelo Instagram?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O link de agendamento do spa vai na bio do Instagram e no status do WhatsApp, e a cliente marca pelo navegador do celular, sem instalar aplicativo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como agendar massagem para casal no mesmo horário?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cadastre a suíte de casal como uma sala e marque as duas clientes nela, no mesmo horário, cada uma com a sua terapeuta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A agenda para spa tem teste grátis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. São 14 dias grátis, sem cartão de crédito, com o link de agendamento e o lembrete pelo WhatsApp já funcionando."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://aurorapremium.com/agenda-para-spa/#webpage",
+      "url": "https://aurorapremium.com/agenda-para-spa/",
+      "name": "Agenda para Spa: Salas, Terapeutas e Day Spa | Aurora Premium",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://aurorapremium.com/#website"
+      },
+      "publisher": {
+        "@id": "https://aurorapremium.com/#org"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aurorapremium.com/img/agenda-para-spa-sistema-para-spa-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/agenda-para-spa-sistema-para-spa-aurora-premium.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Agenda semanal de spa com massagem com pedras quentes, ofurô e aromaterapia por terapeuta, próximos agendamentos e resumo do dia no notebook",
+        "creator": {
+          "@id": "https://aurorapremium.com/#org"
+        },
+        "creditText": "Aurora Premium",
+        "copyrightNotice": "© 2026 Roque Business Evolution Serviços Ltda."
+      }
+    }
+  ]
+}
