@@ -138,6 +138,14 @@
         },
         {
           "@type": "Question",
+          "name": "Como enviar lembrete de agendamento para clientes sem mandar mensagem um por um?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deixe o sistema de agendamento mandar. No Aurora Premium, cada horário marcado gera a confirmação na hora e o lembrete 24 horas e cerca de 3 horas antes, para todos os clientes, inclusive os que marcaram sozinhos pela página de agendamento. A recepção só acompanha na agenda quem confirmou."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Quando o lembrete é enviado?",
           "acceptedAnswer": {
             "@type": "Answer",
