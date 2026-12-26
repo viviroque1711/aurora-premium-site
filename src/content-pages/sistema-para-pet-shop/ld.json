@@ -252,6 +252,14 @@
             "@type": "Answer",
             "text": "Sim. A Central de Migração traz clientes, pets, serviços, atendimentos e profissionais, e cada migração pode ser revisada ou desfeita."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como fazer o tutor voltar todo mês para o banho e tosa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Marque o próximo banho antes de o pet ir embora e lembre o tutor na hora certa. Anote na ficha o ciclo de banho de cada pet, que muda com o porte, a pelagem e a rotina do tutor, ofereça pacote de banhos e chame de volta quem passou do ciclo. No Aurora Premium, o banho de toda semana fica no automático com agendamentos recorrentes, o pacote controla o saldo de sessões, o lembrete pelo WhatsApp sai cerca de 24 horas e de novo cerca de 3 horas antes de cada horário, em todos os planos, e os tutores aparecem separados por quem voltou há pouco, há 30 dias e há mais de 60, numa lista pronta para chamar de volta."
+          }
         }
       ]
     },
