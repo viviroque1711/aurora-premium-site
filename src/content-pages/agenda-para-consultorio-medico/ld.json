@@ -196,6 +196,14 @@
         },
         {
           "@type": "Question",
+          "name": "Qual o melhor programa de agenda médica para consultório?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É o que mostra a agenda de cada médico em uma coluna, deixa o paciente marcar pelo site, confirma a consulta pelo WhatsApp e guarda o prontuário junto da consulta. O Aurora Premium é um programa de agenda médica que faz isso no computador da recepção e no celular do médico, com 14 dias de teste grátis."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Como fazer encaixe de consulta sem atrasar a agenda?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -215,7 +223,7 @@
           "name": "Qual a diferença entre programa, software e aplicativo para clínica médica?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Na prática, são nomes diferentes para a mesma ferramenta. O Aurora Premium é um software médico que funciona no navegador do computador e do celular: serve como programa na recepção e como aplicativo no celular dos médicos, sem instalar nada."
+            "text": "Na prática, são nomes diferentes para a mesma ferramenta. O Aurora Premium é um software médico que serve como programa no computador da recepção e como aplicativo no celular dos médicos, para Android e iPhone. Quem preferir usa o mesmo sistema pelo navegador, sem instalar nada."
           }
         },
         {
