@@ -252,6 +252,14 @@
             "@type": "Answer",
             "text": "Sim. A Central de Migração traz tutores, pets, serviços, atendimentos e profissionais, e cada migração pode ser revisada ou desfeita."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como organizar a agenda da clínica veterinária em feriados e férias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Abra horários antes das viagens dos tutores, chame quem tem vacina para vencer e guarde espaço para encaixes nos feriados, quando chegam mais urgências. No Aurora Premium, os horários e as folgas de cada veterinário ficam na agenda e o link de agendamento mostra só os horários livres, o painel mostra as vacinas que vão vencer e o encaixe de urgência entra sem sobrepor outro horário. O lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, em todos os planos, e a lista de tutores com 30 e 60 dias sem voltar mostra quem chamar depois do feriado."
+          }
         }
       ]
     },

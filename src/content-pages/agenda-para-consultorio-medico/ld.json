@@ -265,6 +265,14 @@
             "@type": "Answer",
             "text": "Sim. A Central de Migração traz pacientes, serviços, atendimentos e profissionais, e cada migração pode ser revisada ou desfeita."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como evitar faltas de pacientes em feriados e férias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Abra a agenda dos meses de férias com antecedência, bloqueie os feriados e lembre cada consulta pelo WhatsApp. No Aurora Premium, a escala e as folgas de cada médico ficam na agenda, então o paciente só vê no site da clínica os horários que existem, e o lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, incluído em todos os planos. Na véspera, a recepção liga só para quem ainda não confirmou e, se o paciente não puder vir, o horário volta para a agenda na mesma ligação."
+          }
         }
       ]
     },

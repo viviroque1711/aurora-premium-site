@@ -256,6 +256,14 @@
             "@type": "Answer",
             "text": "Sim. A Central de Migração traz pacientes, procedimentos, atendimentos e profissionais, e cada migração pode ser revisada ou desfeita."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como confirmar consulta odontológica pelo WhatsApp sem ligar para cada paciente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deixe o lembrete sair sozinho pelo WhatsApp e ligue só para quem não respondeu. No Aurora Premium, o paciente recebe a mensagem cerca de 24 horas antes e de novo cerca de 3 horas antes da consulta, com o dentista, o dia e o horário, sem a recepção digitar nada. No fim da tarde, a recepção abre a agenda de amanhã e telefona apenas para quem não deu retorno; se o paciente não puder vir, a consulta muda de dia nessa ligação e o horário volta para a agenda. O lembrete pelo WhatsApp está incluído em todos os planos."
+          }
         }
       ]
     },
