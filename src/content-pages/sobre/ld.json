@@ -65,7 +65,14 @@
         "https://www.linkedin.com/in/vivianepereirambas/",
         "https://www.instagram.com/viviroqueoficial/"
       ],
-      "url": "https://viviroque.com.br/"
+      "url": "https://viviroque.com.br/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://aurorapremium.com/img/viviane-roque-fundadora-aurora-premium.webp",
+        "width": 600,
+        "height": 600,
+        "caption": "Viviane Roque, fundadora do Aurora Premium, de blazer preto, sentada à mesa diante de uma estante de livros"
+      }
     },
     {
       "@type": "AboutPage",
