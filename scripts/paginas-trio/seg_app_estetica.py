@@ -69,7 +69,7 @@ APP = {
         'lead': 'Agenda, pacotes, anamnese e fotos são os mesmos no celular e no computador.',
         'cards': [
             ('Sistema para clínica de estética', 'Agenda por profissional e sala, pacotes, anamnese e prontuário com fotos.', '/sistema-para-clinica-de-estetica/', 'Ver o sistema para clínica de estética'),
-            ('Lembrete pelo WhatsApp', 'A cliente confirma a sessão com um toque.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
+            ('Lembrete pelo WhatsApp', 'A cliente confirma a presença pela mensagem.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
             ('Planos', 'O aplicativo vem em todos os planos, a partir de R$ 39,90 por mês.', '/planos/', 'Ver os planos'),
         ],
     },
