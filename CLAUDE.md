@@ -27,6 +27,7 @@ Consult these guides before working on related tasks:
 `npm run build` e `node scripts/auditar-imagens.mjs`, os dois APROVADOS.
 O `node scripts/auditar-paginas.mjs` passa a ser portão quando entrar no `deploy.yml`. Até lá, nenhuma mudança pode aumentar o número de falhas dele.
 Não publique e não faça merge sem aprovação expressa da Viviane.
+Exceção aprovada pela Viviane em 27/12/2026: a rotina diária de melhoria das páginas publica sozinha mudanças de texto, title, meta, H1, perguntas frequentes, links internos e ALT em páginas que já existem, depois de todos os portões aprovados, seguindo `ROTINA.md` do repositório viviroque1711/painel-roque. Página nova, endereço, layout, animação, imagem nova, preço e fato não publicado continuam esperando o sim dela.
 
 **Lojas, selos, QR Code e menu (auditoria de 06/12/2026)**
 - `node scripts/auditar-lojas.mjs` (depois do build; também roda no `deploy.yml`) abre todas as páginas no computador e no celular e reprova: link de loja diferente de `stores.mjs`, selo que não é o oficial, selos fora de nível ou de tamanhos visíveis diferentes, selo saindo da tela, rolagem lateral, link interno quebrado, página fora do menu e do rodapé, página a mais de 2 cliques da inicial, QR Code que não leva a /app/ ou sem o texto, QR aparecendo no celular, `llms.txt` falando só de Android.
