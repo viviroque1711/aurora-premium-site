@@ -47,7 +47,7 @@ AGENDA = {
         {
             'id': 'lembrete', 'menu': 'Lembrete',
             'h2': 'Lembrete no WhatsApp com botão para confirmar o horário',
-            'lead': 'Além da confirmação na hora da marcação, a cliente recebe o lembrete 24 horas e cerca de 3 horas antes, com serviço, horário e manicure, e confirma num toque. A mensagem pode ser ajustada ao tom da sua esmalteria, e o lembrete vem em todos os planos. Ele só confirma a presença; mudança de horário continua sendo combinada com a esmalteria.',
+            'lead': 'Além da confirmação na hora da marcação, a cliente recebe o lembrete 24 horas e cerca de 3 horas antes, com serviço, horário e manicure, e confirma a presença pela mensagem. A mensagem pode ser ajustada ao tom da sua esmalteria, e o lembrete vem em todos os planos. Ele só confirma a presença; mudança de horário continua sendo combinada com a esmalteria.',
             'links': [('/lembrete-de-agendamento-whatsapp/', 'Detalhes do lembrete de agendamento pelo WhatsApp'), ('/blog/reduzir-faltas-no-show-agenda-online/', 'Como reduzir faltas na esmalteria')],
             'img': (I + 'sistema-para-esmalteria-lembrete-whatsapp-aurora-premium.webp', ''), 'rev': True,
         },

@@ -247,6 +247,14 @@
             "@type": "Answer",
             "text": "Sim. A Central de Migração traz clientes, serviços, atendimentos e profissionais, e cada migração pode ser revisada ou desfeita."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como encher a agenda da barbearia nos dias mais fracos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Marque o próximo corte enquanto o cliente ainda está na cadeira e deixe o cliente novo marcar sozinho. No Aurora Premium, quem corta a cada 15 dias fica com horário recorrente, o link de agendamento mostra só os horários livres de cada barbeiro, pela bio do Instagram ou pelo QR code no espelho, e a lista de quem passou de 30 ou 60 dias sem cortar mostra quem chamar primeiro nos dias de movimento menor. O lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, incluído em todos os planos."
+          }
         }
       ]
     },

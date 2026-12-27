@@ -247,6 +247,14 @@
             "@type": "Answer",
             "text": "Consegue. Pela Central de Migração, a lista de clientes, os serviços do estúdio, o histórico de atendimentos e as designers chegam da planilha ou do sistema antigo, e você confere tudo antes de confirmar; se algo vier errado, a importação pode ser desfeita."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como reduzir faltas na agenda de designer de sobrancelhas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lembre a cliente no momento certo e deixe o próximo horário marcado. No Aurora Premium, o lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, com o serviço, o horário e o endereço do estúdio, incluído em todos os planos. Também ajuda deixar a cliente marcar sozinha pelo link, registrar quem não compareceu e encerrar cada atendimento com o retorno da henna ou do design já na agenda. O sinal pelo Pix do estúdio é opcional: o mais equilibrado é pedir só de quem já faltou mais de uma vez."
+          }
         }
       ]
     },

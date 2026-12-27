@@ -268,6 +268,14 @@
             "@type": "Answer",
             "text": "Controla. O pacote guarda quantas sessões a cliente comprou e quantas já fez, e a falta não desconta sessão."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como organizar a agenda do spa sem conflito de sala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ligue cada serviço à sala que ele usa, mantenha a agenda de cada terapeuta com intervalos e folgas e reserve o tempo de preparo da sala entre um atendimento e outro. No day spa, marque as etapas em sequência, cada uma na sua sala e com a sua terapeuta. No Aurora Premium, a agenda só oferece horários em que a sala e a terapeuta estão livres juntas, e o lembrete pelo WhatsApp sai 24 horas e cerca de 3 horas antes, incluído em todos os planos."
+          }
         }
       ]
     },
