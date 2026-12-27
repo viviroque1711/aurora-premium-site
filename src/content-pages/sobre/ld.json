@@ -68,11 +68,12 @@
       "url": "https://viviroque.com.br/",
       "image": {
         "@type": "ImageObject",
-        "url": "https://aurorapremium.com/img/viviane-roque-fundadora-aurora-premium.webp",
+        "url": "https://aurorapremium.com/img/vivi-roque-fundadora-aurora-premium.webp",
         "width": 600,
         "height": 600,
-        "caption": "Viviane Roque, fundadora do Aurora Premium, de blazer preto, sentada à mesa diante de uma estante de livros"
-      }
+        "caption": "Vivi Roque, fundadora do Aurora Premium, de blazer preto, sentada à mesa diante de uma estante de livros"
+      },
+      "alternateName": "Vivi Roque"
     },
     {
       "@type": "AboutPage",
