@@ -9,7 +9,7 @@ A regra abaixo valia até essa data: Cada uma só entra quando a página-mãe do
 |---|---|---|---|
 | 11 (criada) | `/agenda-para-clinica-de-estetica/` | agenda para clínica de estética | `/sistema-para-clinica-de-estetica/` |
 | 13 (criada) | `/agenda-para-spa/` | agenda para spa | `/sistema-para-spa/` |
-| 14 | `/aplicativo-para-spa/` | aplicativo para spa | `/sistema-para-spa/` |
+| 14 (criada) | `/aplicativo-para-spa/` | aplicativo para spa | `/sistema-para-spa/` |
 | 15 | `/aplicativo-para-consultorio-medico/` | aplicativo para consultório médico | `/agenda-para-consultorio-medico/` |
 
 Gerador pronto: `scripts/paginas-trio/gerar.py` (um arquivo `seg_<segmento>.py` por segmento).

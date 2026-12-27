@@ -86,7 +86,7 @@ AGENDA = {
         'cards': [
             ('Sistema para spa', 'Pacotes, comissão das terapeutas, estoque de cosméticos, caixa e fidelização.', '/sistema-para-spa/', 'Ver o sistema para spa'),
             ('Lembrete pelo WhatsApp', 'Confirmação na marcação e lembrete antes de cada horário.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
-            ('Planos', 'A partir de R$ 39,90 por mês, com 14 dias grátis e o lembrete incluído.', '/planos/', 'Ver os planos'),
+            ('Aplicativo para spa', 'A agenda de cada sala e de cada terapeuta no celular, no Android e no iPhone.', '/aplicativo-para-spa/', 'Ver o aplicativo para spa'),
         ],
     },
     'faq_h2': 'Perguntas frequentes sobre a agenda para spa',
