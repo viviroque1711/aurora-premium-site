@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Primeiros passos | Aurora Premium</title>
+<meta name="description" content="Vídeo com o passo a passo para preparar a sua conta no Aurora Premium: serviços, horários, clientes, agenda, site, financeiro e marca.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0A0A0F">
+<link rel="canonical" href="https://aurorapremium.com/primeiros-passos/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:title" content="Primeiros passos no Aurora Premium">
+<meta property="og:description" content="Assista e deixe a sua conta pronta para receber agendamentos.">
+<meta property="og:image" content="https://aurorapremium.com/primeiros-passos/capa.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg-light:#FBF9FE;--border-light:#DDD6FE;--title-light:#1D1330;--text-light:#5B5170;--accent-on-light:#7C3AED}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg-light);color:var(--text-light);font:400 17px/1.55 Figtree,-apple-system,"Segoe UI",sans-serif;text-align:center}
+main{max-width:1000px;margin:0 auto;padding:28px 20px 48px}
+.marca{display:inline-flex;align-items:center;gap:10px;color:var(--title-light);font-weight:700;text-decoration:none}
+h1{font:700 30px/1.15 "Bricolage Grotesque",Figtree,sans-serif;color:var(--title-light);margin:22px 0 10px}
+p{margin:0 auto 20px;max-width:46ch}
+video{display:block;margin:0 auto;width:100%;height:auto;border-radius:16px;border:1px solid var(--border-light);background:#fff}
+#celular{max-width:400px;max-height:72vh;aspect-ratio:9/16}
+#computador{aspect-ratio:16/9;display:none}
+button{margin-top:16px;background:none;border:0;padding:12px;font:600 16px Figtree,sans-serif;color:var(--accent-on-light);text-decoration:underline;cursor:pointer}
+.botao{display:inline-block;margin-top:12px;min-height:48px;padding:13px 28px;border-radius:999px;background:#7C3AED;color:#fff;font-weight:700;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid #2563EB;outline-offset:2px}
+footer{margin-top:32px;font-size:15px}
+footer a{color:var(--accent-on-light)}
+@media (min-width:768px){h1{font-size:44px}#celular{display:none}#computador{display:block}}
+body.troca #celular{display:none}body.troca #computador{display:block}
+@media (min-width:768px){body.troca #celular{display:block}body.troca #computador{display:none}}
+</style>
+</head>
+<body>
+<main>
+  <a class="marca" href="https://aurorapremium.com/"><img src="/aurora-premium-logo-onda.png" width="36" height="36" alt="">Aurora Premium</a>
+  <h1>Primeiros passos</h1>
+  <p>Assista e deixe a sua conta pronta para receber agendamentos. Toque no vídeo para começar.</p>
+  <video id="celular" controls playsinline preload="none" poster="capa.jpg" src="celular.mp4">Seu navegador não toca vídeo. <a href="celular.mp4">Baixar o vídeo</a>.</video>
+  <video id="computador" controls playsinline preload="none" poster="capa-computador.jpg" src="computador.mp4">Seu navegador não toca vídeo. <a href="computador.mp4">Baixar o vídeo</a>.</video>
+  <button type="button" id="alternar">Ver a outra versão (celular ou computador)</button>
+  <div><a class="botao" href="https://app.aurorapremium.com/">Abrir o Aurora Premium</a></div>
+  <footer>Ficou com dúvida? <a href="https://wa.me/5511973967161">Chame no WhatsApp 11 97396-7161</a></footer>
+</main>
+<script>
+document.getElementById('alternar').addEventListener('click', function () {
+  document.querySelectorAll('video').forEach(function (v) { v.pause(); });
+  document.body.classList.toggle('troca');
+});
+</script>
+</body>
+</html>
