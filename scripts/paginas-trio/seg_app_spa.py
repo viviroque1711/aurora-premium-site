@@ -53,7 +53,7 @@ APP = {
             'id': 'computador', 'menu': 'Celular e recepção',
             'h2': 'O que fica no aplicativo e o que fica no computador do spa',
             'lead': 'No computador da recepção ficam a grade completa de salas, o cadastro de serviços e pacotes, o estoque de cosméticos e os relatórios para o contador. No celular ficam o dia de cada terapeuta e os números que a gestão precisa ver. Quando o atendimento é concluído no celular, a sessão sai do pacote, o óleo sai do estoque e o valor entra no caixa.',
-            'links': [('/sistema-para-spa/', 'Veja o sistema para spa completo'), ('/sistema-para-rede-de-spas/', 'Tem mais de uma unidade? Sistema para rede de spas')],
+            'links': [('/sistema-para-spa/', 'Veja o sistema para spa completo'), ('/sistema-para-rede-de-spas/', 'Tem mais de uma unidade? Sistema para rede de spas'), ('/planos/', 'O aplicativo vem em todos os planos')],
         },
         {
             'id': 'baixar', 'menu': 'Como baixar',
@@ -74,7 +74,7 @@ APP = {
         'cards': [
             ('Sistema para spa', 'Agenda por sala e terapeuta, day spa, pacotes, estoque e financeiro.', '/sistema-para-spa/', 'Ver o sistema para spa'),
             ('Lembrete pelo WhatsApp', 'Confirmação de presença pela mensagem, incluída em todos os planos.', '/lembrete-de-agendamento-whatsapp/', 'Ver o lembrete de agendamento'),
-            ('Planos', 'O aplicativo está em todos os planos, a partir de R$ 39,90 por mês.', '/planos/', 'Ver os planos'),
+            ('Agenda para spa', 'Como a cliente marca a massagem ou o day spa pelo site, com a sala e a terapeuta livres.', '/agenda-para-spa/', 'Ver a agenda para spa'),
         ],
     },
     'faq_h2': 'Perguntas frequentes sobre o aplicativo para spa',
