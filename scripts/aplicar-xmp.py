@@ -3,6 +3,8 @@ uso: python3 scripts/aplicar-xmp.py <caminho do exiftool>"""
 import json,os,re,sys,subprocess
 ET=sys.argv[1]; B=json.load(open('scripts/alts.json'))
 TELA=set(json.load(open('scripts/telas-reais.json'))) if os.path.exists('scripts/telas-reais.json') else set()
+# fotos de câmera (com ou sem retoque por IA): arquivo -> código IPTC (digitalCapture ou algorithmicallyEnhanced)
+FOTO=json.load(open('scripts/fotos-camera.json')) if os.path.exists('scripts/fotos-camera.json') else {}
 args=[]
 fs=sorted(os.listdir('public/img'))
 for f in fs:
@@ -10,7 +12,7 @@ for f in fs:
     if not m: continue
     base=m.group(1)+'.webp'
     if base not in B: continue
-    dst='screenCapture' if base in TELA else 'compositeWithTrainedAlgorithmicMedia'
+    dst=FOTO.get(base) or ('screenCapture' if base in TELA else 'compositeWithTrainedAlgorithmicMedia')
     args+=['-all=','-XMP-dc:Creator=Roque Business Evolution',
       '-XMP-dc:Rights=© 2026 Roque Business Evolution Serviços Ltda. Todos os direitos reservados.',
       '-XMP-photoshop:Credit=Aurora Premium','-XMP-dc:Description='+B[base],
