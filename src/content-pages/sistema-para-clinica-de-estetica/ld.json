@@ -54,7 +54,7 @@
       "operatingSystem": "Web, Android, iOS",
       "inLanguage": "pt-BR",
       "url": "https://aurorapremium.com/sistema-para-clinica-de-estetica/",
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-12-28",
       "description": "Sistema de gestão para clínica de estética com agenda online, pacotes de sessões, ficha de anamnese, prontuário com fotos de antes e depois, lembrete pelo WhatsApp, comissão, estoque e financeiro. Funciona como programa no computador e aplicativo no celular, pelo navegador.",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#software"
@@ -180,6 +180,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Chame a cliente antes que o pacote esfrie: marque a próxima sessão antes de ela sair, confirme cada horário pelo WhatsApp e veja toda semana quem tem sessões pagas e nenhum horário marcado. No Aurora Premium, o CRM mostra essa lista de pacotes parados pronta para chamar pelo WhatsApp, a falta não desconta sessão e o sistema avisa quando o pacote está no fim, para a recepção oferecer a renovação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como manter a agenda da clínica de estética cheia em janeiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comece em dezembro, antes de a cliente sair: marque a próxima sessão na recepção e respeite o intervalo de cada protocolo. Em janeiro, chame quem tem sessões pagas e nenhum horário marcado e quem está há 30 ou 60 dias sem voltar, com uma mensagem pelo nome que lembre o último tratamento. Deixe o lembrete pelo WhatsApp sair 24 horas e cerca de 3 horas antes de cada sessão, para a cliente confirmar a presença, e abra no link de agendamento os horários de férias da equipe. No Aurora Premium, o CRM separa essas clientes em listas prontas para chamar pelo WhatsApp, e o lembrete vem incluído em todos os planos."
           }
         },
         {
