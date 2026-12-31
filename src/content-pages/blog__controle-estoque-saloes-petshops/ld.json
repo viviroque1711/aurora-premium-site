@@ -53,7 +53,7 @@
       "description": "Controle de estoque para salão de beleza e pet shop: estoque de uso e de revenda, consumo por serviço, ponto de reposição e como evitar que o produto acabe.",
       "image": "https://aurorapremium.com/og-blog-controle-estoque-saloes-petshops.jpg",
       "datePublished": "2026-09-20",
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-31",
       "inLanguage": "pt-BR",
       "author": {
         "@type": "Person",
@@ -134,7 +134,7 @@
       "@type": "WebPage",
       "@id": "https://aurorapremium.com/blog/controle-estoque-saloes-petshops/#webpage",
       "url": "https://aurorapremium.com/blog/controle-estoque-saloes-petshops/",
-      "name": "Controle de Estoque para Salão e Pet Shop | Aurora Premium",
+      "name": "Controle de Estoque para Salão de Beleza | Aurora Premium",
       "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://aurorapremium.com/#website"
