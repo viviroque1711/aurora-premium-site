@@ -189,10 +189,10 @@
         },
         {
           "@type": "Question",
-          "name": "Serve para franquia de pet shop?",
+          "name": "Serve para franquia de pet shop e de banho e tosa?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. O franqueador acompanha todas as lojas na mesma conta, com o acesso de cada pessoa definido pelo papel."
+            "text": "Sim. Serve para franquia de pet shop e para franquia de banho e tosa: o franqueador acompanha todas as lojas na mesma conta, com a agenda de banho e tosa de cada unidade e o acesso de cada pessoa definido pelo papel."
           }
         },
         {
